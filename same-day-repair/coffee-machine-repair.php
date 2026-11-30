@@ -25,6 +25,8 @@ $city_names = [
     'scarborough' => 'Scarborough',
     'hamilton' => 'Hamilton',
     'kitchener' => 'Kitchener-Waterloo',
+    'guelph' => 'Guelph',
+    'caledon' => 'Caledon',
     'oshawa' => 'Oshawa / Durham'
 ];
 
