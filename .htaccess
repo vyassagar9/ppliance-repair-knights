@@ -171,6 +171,13 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^same-day-repair/(?:coffee-machine|coffee|espresso)(?:-repair)?/?$ same-day-repair/coffee-machine-repair.php [L,QSA]
 
+  # Demo friendly URLs e.g. /same-day-repair/demo/dryer-repair-kitchener
+  RewriteRule ^same-day-repair/(css|img|js)/(.*)$ $1/$2 [L,NC]
+  RewriteRule ^same-day-repair/demo/demo\.html$ same-day-repair/demo.html [L,QSA]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^same-day-repair/demo/([a-z0-9\-]+)/?$ same-day-repair/demo.html [L,QSA]
+
   # All other PPC service, city, and brand clean slugs route to ultra-fast index.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
