@@ -10,22 +10,15 @@
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
   <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M7B6FLPR"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    (function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-M7B6FLPR');
-    function loadGTM() {}
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
     // Fail-safe Early Call & WhatsApp Click Tracking (Declared in <head> so it's always ready)
     function trackGtmCall(location) {
       try {
-        if (typeof loadGTM === 'function') loadGTM();
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           'event': 'click_phone_ppc',
@@ -47,7 +40,6 @@
 
     function trackGtmWhatsApp(location) {
       try {
-        if (typeof loadGTM === 'function') loadGTM();
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           'event': 'click_whatsapp_ppc',
@@ -1601,11 +1593,6 @@
 </head>
 
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-brandOrange selection:text-white">
-
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M7B6FLPR" height="0" width="0"
-      style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
 
   <!-- TOP DISPATCH ANNOUNCEMENT BAR (FULL WIDTH ROTATING MICRO-CTA SLIDER) -->
   <aside
