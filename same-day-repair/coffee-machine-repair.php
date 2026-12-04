@@ -554,6 +554,11 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
       flex-direction: column;
       gap: 0.875rem;
     }
+  
+    /* Ensure GTM Click - Just Links trigger captures the exact anchor element & tel: URL */
+    a[href^="tel:"] * {
+      pointer-events: none;
+    }
   </style>
 </head>
 
@@ -570,7 +575,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
       </div>
       <div class="hidden sm:flex items-center gap-3 text-xs text-slate-300">
         <span class="text-slate-400 font-normal">Standby Dispatch:</span>
-        <a href="tel:9057178905" onclick="trackGtmCall('topbar');" class="text-amber-400 hover:text-white font-bold transition-colors">
+        <a href="tel:+19057178905" onclick="trackGtmCall('topbar');" class="gtm-ppc-call text-amber-400 hover:text-white font-bold transition-colors">
           (905) 717-8905
         </a>
       </div>
@@ -600,7 +605,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
       <div class="flex items-center gap-2 sm:gap-3">
         
         <!-- Direct Phone CTA (Dark Navy Pill - Exact Match to Screenshot 1) -->
-        <a href="tel:9057178905" onclick="trackGtmCall('header');"
+        <a href="tel:+19057178905" onclick="trackGtmCall('header');"
           class="gtm-ppc-call gtm-ppc-call-header btn-header-phone text-white font-black px-4 py-2.5 sm:px-6 sm:py-2.5 rounded-full text-xs sm:text-base transition-all flex items-center gap-1.5 sm:gap-2 shadow-md">
           <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white fill-current flex-shrink-0" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
@@ -751,7 +756,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
                 Skip the depot lines. Speak directly with a local <?php echo htmlspecialchars($city_name); ?> technician for prompt on-site appointment scheduling.
               </p>
               
-              <a href="tel:9057178905" onclick="trackGtmCall('hero_primary');"
+              <a href="tel:+19057178905" onclick="trackGtmCall('hero_primary');"
                  class="gtm-ppc-call w-full btn-call-orange text-white font-black py-3.5 sm:py-4 px-6 rounded-2xl text-lg sm:text-xl shadow-xl transition-all flex items-center justify-center gap-3 cursor-pointer hover:scale-[1.02]">
                 <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current animate-pulse text-white" viewBox="0 0 20 20">
                   <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
@@ -1018,7 +1023,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
           </div>
 
           <div class="p-6 pt-0">
-            <a href="tel:9057178905" onclick="trackGtmCall('service_commercial');" class="inline-flex items-center justify-center gap-2 w-full bg-brandOrange hover:bg-brandOrangeHover text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-xl shadow-md transition-all hover:-translate-y-0.5 active:translate-y-0">
+            <a href="tel:+19057178905" onclick="trackGtmCall('service_commercial');" class="gtm-ppc-call inline-flex items-center justify-center gap-2 w-full bg-brandOrange hover:bg-brandOrangeHover text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-xl shadow-md transition-all hover:-translate-y-0.5 active:translate-y-0">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
               </svg>
@@ -1066,7 +1071,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
           </div>
 
           <div class="p-6 pt-0">
-            <a href="tel:9057178905" onclick="trackGtmCall('service_luxury');" class="inline-flex items-center justify-center gap-2 w-full bg-brandOrange hover:bg-brandOrangeHover text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-xl shadow-md transition-all hover:-translate-y-0.5 active:translate-y-0">
+            <a href="tel:+19057178905" onclick="trackGtmCall('service_luxury');" class="gtm-ppc-call inline-flex items-center justify-center gap-2 w-full bg-brandOrange hover:bg-brandOrangeHover text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-xl shadow-md transition-all hover:-translate-y-0.5 active:translate-y-0">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
               </svg>
@@ -1167,8 +1172,8 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
           </div>
 
           <div class="pt-6 mt-6 border-t border-slate-100">
-            <a href="tel:9057178905" onclick="trackGtmCall('comparison_cta');"
-               class="btn-call-orange text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 w-full shadow-md">
+            <a href="tel:+19057178905" onclick="trackGtmCall('comparison_cta');"
+               class="gtm-ppc-call btn-call-orange text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 w-full shadow-md">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
               </svg>
@@ -1340,8 +1345,8 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
             <strong class="text-slate-900">100% On-Site Assurance:</strong> You never have to lift, box, or haul your coffee equipment. We come directly to you with mobile tooling.
           </p>
         </div>
-        <a href="tel:9057178905" onclick="trackGtmCall('gallery_cta');"
-           class="whitespace-nowrap btn-call-orange text-white text-xs font-bold uppercase tracking-wider py-2.5 px-5 rounded-lg shadow-sm hover:scale-102 transition-transform">
+        <a href="tel:+19057178905" onclick="trackGtmCall('gallery_cta');"
+           class="gtm-ppc-call whitespace-nowrap btn-call-orange text-white text-xs font-bold uppercase tracking-wider py-2.5 px-5 rounded-lg shadow-sm hover:scale-102 transition-transform">
           Call 905-717-8905
         </a>
       </div>
@@ -1478,7 +1483,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
             Schedule Dispatch
           </h3>
           <p class="text-xs text-slate-600 leading-relaxed">
-            Call <a href="tel:9057178905" onclick="trackGtmCall('process_step');" class="text-brandOrange font-bold hover:underline">905-717-8905</a> or submit our quick online form. Our coordinator confirms your location and dispatches a certified technician.
+            Call <a href="tel:+19057178905" onclick="trackGtmCall('process_step');" class="gtm-ppc-call text-brandOrange font-bold hover:underline">905-717-8905</a> or submit our quick online form. Our coordinator confirms your location and dispatches a certified technician.
           </p>
         </div>
 
@@ -1589,8 +1594,8 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
 
       <!-- INLINE FAQ CTA -->
       <div class="mt-10 sm:mt-12 text-center">
-        <a href="tel:9057178905" onclick="trackGtmCall('faq_cta');"
-           class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white text-sm sm:text-[15px] font-black uppercase tracking-wide px-8 py-4 sm:py-4.5 rounded-xl shadow-lg transition-all hover:-translate-y-0.5 active:translate-y-0">
+        <a href="tel:+19057178905" onclick="trackGtmCall('faq_cta');"
+           class="gtm-ppc-call inline-flex items-center justify-center gap-2.5 w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white text-sm sm:text-[15px] font-black uppercase tracking-wide px-8 py-4 sm:py-4.5 rounded-xl shadow-lg transition-all hover:-translate-y-0.5 active:translate-y-0">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
           </svg>
@@ -1620,7 +1625,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
         Don't let a broken office breakroom or luxury kitchen espresso system disrupt your routine. Call our local dispatch team or book online — the diagnostic fee is waived when you proceed with the repair.
       </p>
       <div class="flex flex-wrap items-center justify-center gap-3 pt-3">
-        <a href="tel:9057178905" onclick="trackGtmCall('bottom_cta');"
+        <a href="tel:+19057178905" onclick="trackGtmCall('bottom_cta');"
           class="gtm-ppc-call btn-call-orange text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-2xl shadow-lg transition-all flex items-center gap-2">
           <svg class="w-4 h-4 fill-current text-white flex-shrink-0" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
@@ -1714,7 +1719,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
 
           <!-- Direct Dual Conversion Buttons -->
           <div class="pt-1 flex flex-wrap items-center gap-2.5">
-            <a href="tel:9057178905" onclick="trackGtmCall('footer')" class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-white font-black px-4 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all shadow-md active:scale-95">
+            <a href="tel:+19057178905" onclick="trackGtmCall('footer')" class="gtm-ppc-call inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-white font-black px-4 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all shadow-md active:scale-95">
               <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
               <span>905-717-8905</span>
             </a>
@@ -1822,7 +1827,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
     <a href="#book-form" class="shrink-0 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-bold py-3 px-3.5 rounded-xl text-[11px] text-center uppercase tracking-tight shadow-xs active:scale-95 transition-transform flex items-center justify-center">
       <span>BOOK</span>
     </a>
-    <a href="tel:9057178905" onclick="trackGtmCall('sticky_bar');" class="flex-grow bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3 px-3 rounded-xl text-xs sm:text-sm text-center uppercase tracking-wide shadow-md flex items-center justify-center gap-2 active:scale-95 transition-transform">
+    <a href="tel:+19057178905" onclick="trackGtmCall('sticky_bar');" class="gtm-ppc-call flex-grow bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3 px-3 rounded-xl text-xs sm:text-sm text-center uppercase tracking-wide shadow-md flex items-center justify-center gap-2 active:scale-95 transition-transform">
       <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
       <span>CALL 905-717-8905</span>
     </a>
@@ -1910,7 +1915,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
           btn.style.color = '#ffffff';
           msg.classList.remove('hidden', 'bg-rose-50', 'text-rose-800', 'border-rose-200');
           msg.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-200');
-          msg.innerHTML = '<strong>Request Received!</strong> A technician will call you within 15 minutes, or call <a href="tel:9057178905" onclick="trackGtmCall(\'form_success_call\')" class="underline font-bold">905-717-8905</a> now.';
+          msg.innerHTML = '<strong>Request Received!</strong> A technician will call you within 15 minutes, or call <a href="tel:+19057178905" onclick="trackGtmCall(\'form_success_call\')" class="gtm-ppc-call underline font-bold">905-717-8905</a> now.';
         } else {
           throw new Error(data.message || 'Server error');
         }
@@ -1993,7 +1998,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
         </div>
         <h3 class="font-heading font-extrabold text-2xl text-slate-900 mb-2">Need Priority Dispatch?</h3>
         <p class="text-sm text-slate-500 mb-6">Lock in your time slot now. Diagnostic fee is waived when you proceed with the repair.</p>
-        <a href="tel:9057178905" onclick="trackGtmCall('exit_popup'); closeExitPopup();" class="w-full inline-flex btn-call-orange text-white font-black py-3.5 px-6 rounded-2xl text-lg shadow-xl transition-all items-center justify-center gap-2 cursor-pointer hover:scale-[1.02] mb-4">
+        <a href="tel:+19057178905" onclick="trackGtmCall('exit_popup'); closeExitPopup();" class="gtm-ppc-call w-full inline-flex btn-call-orange text-white font-black py-3.5 px-6 rounded-2xl text-lg shadow-xl transition-all items-center justify-center gap-2 cursor-pointer hover:scale-[1.02] mb-4">
           <svg class="w-5 h-5 fill-current animate-pulse text-white" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
           </svg>
@@ -2020,7 +2025,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
     </a>
 
     <!-- Phone Call Floating Button -->
-    <a href="tel:9057178905" onclick="trackGtmCall('desktop_floating');" aria-label="Call Now" title="Call 905-717-8905"
+    <a href="tel:+19057178905" onclick="trackGtmCall('desktop_floating');" aria-label="Call Now" title="Call 905-717-8905"
        class="gtm-ppc-call transition-transform duration-200 hover:-translate-x-1 active:scale-95"
        style="width: 44px; height: 44px; background-color: #0A2E52; border-radius: 22px 0 0 22px; padding-left: 4px; display: flex; align-items: center; justify-content: center; box-shadow: -2px 2px 8px rgba(0,0,0,0.18);">
       <div style="width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.75); display: flex; align-items: center; justify-content: center;">

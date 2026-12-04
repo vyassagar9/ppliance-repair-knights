@@ -2456,48 +2456,6 @@
   <!-- SCRIPTS FOR REVIEWS, MODAL & LEAD HANDLING -->
   <script>
     window.dataLayer = window.dataLayer || [];
-    function trackGtmCall(location) {
-      try {
-        if (typeof loadGTM === 'function') loadGTM();
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          'event': 'click_phone_ppc',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-        window.dataLayer.push({
-          'event': 'ppc_phone_click',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-      } catch (err) {
-        console.warn('Call tracking error:', err);
-      }
-      return true;
-    }
-    function trackGtmWhatsApp(location) {
-      try {
-        if (typeof loadGTM === 'function') loadGTM();
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          'event': 'click_whatsapp_ppc',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-        window.dataLayer.push({
-          'event': 'ppc_whatsapp_click',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-      } catch (err) {
-        console.warn('WhatsApp tracking error:', err);
-      }
-      return true;
-    }
     function trackGtmFormSuccess(appliance, city) {
       if (typeof loadGTM === 'function') loadGTM();
       // Fires Google Ads Conversion Tag 19 (AW-18211585964/m_1yCPydo-AcEKz_-utD) & GA4 generate_lead

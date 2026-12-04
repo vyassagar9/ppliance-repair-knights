@@ -144,6 +144,11 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+  
+    /* Ensure GTM Click - Just Links trigger captures the exact anchor element & tel: URL */
+    a[href^="tel:"] * {
+      pointer-events: none;
+    }
   </style>
 </head>
 
@@ -1249,7 +1254,7 @@
 
             <div class="text-[11px] text-center text-slate-400 mt-2">
               Or call dispatch directly at
-              <a href="tel:+19057178905" onclick="trackGtmCall('modal_call_direct')" class="text-brandOrange font-bold hover:underline">
+              <a href="tel:+19057178905" onclick="trackGtmCall('modal_call_direct')" class="gtm-ppc-call text-brandOrange font-bold hover:underline">
                 905-717-8905
               </a>
             </div>
@@ -1266,7 +1271,7 @@
             Our local GTA dispatch team has received your request and will call you shortly to confirm technician arrival.
           </p>
           <a href="tel:+19057178905" onclick="trackGtmCall('modal_success_call')"
-            class="inline-block mt-2 bg-brandOrange text-white font-extrabold text-xs py-2.5 px-5 uppercase tracking-wide">
+            class="gtm-ppc-call inline-block mt-2 bg-brandOrange text-white font-extrabold text-xs py-2.5 px-5 uppercase tracking-wide">
             Call Dispatch: 905-717-8905
           </a>
         </div>
