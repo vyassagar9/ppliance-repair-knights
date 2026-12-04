@@ -1215,7 +1215,7 @@ $all_service_cities = [
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "5.0",
-          "reviewCount": "15"
+          "reviewCount": "21"
         },
         "areaServed": ["Toronto", "Mississauga", "Brampton", "Vaughan", "Markham", "Oakville", "Burlington", "Hamilton"]
       }
