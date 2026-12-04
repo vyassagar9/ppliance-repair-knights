@@ -15,49 +15,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
-    // Fail-safe Early Call & WhatsApp Click Tracking (Declared in <head> so it's always ready)
-    function trackGtmCall(location) {
-      try {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          'event': 'click_phone_ppc',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-        window.dataLayer.push({
-          'event': 'ppc_phone_click',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-      } catch (err) {
-        console.warn('Call tracking error:', err);
-      }
-      return true;
-    }
-
-    function trackGtmWhatsApp(location) {
-      try {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          'event': 'click_whatsapp_ppc',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-        window.dataLayer.push({
-          'event': 'ppc_whatsapp_click',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-      } catch (err) {
-        console.warn('WhatsApp tracking error:', err);
-      }
-      return true;
-    }
   </script>
   <!-- End Google Tag Manager -->
 
@@ -1668,7 +1625,7 @@
 
       <!-- Top Right Header CTA (Desktop/Tablet >= 768px) -->
       <div class="desktop-header-ctas items-center gap-2 sm:gap-3">
-        <a href="tel:+19057178905" onclick="trackGtmCall('header_call')"
+        <a href="tel:+19057178905"
           class="gtm-ppc-call gtm-ppc-call-header bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs sm:text-sm px-4 py-2 sm:px-5 sm:py-2.5 rounded-none transition-all flex items-center gap-1.5 shadow-sm hover:shadow-md active:scale-95 whitespace-nowrap">
           <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20">
             <path
@@ -1706,7 +1663,7 @@
 
     <!-- Mobile 2-Button Subheader Action Bar (< 768px) -->
     <div class="mobile-subheader-cta">
-      <a href="tel:+19057178905" onclick="trackGtmCall('mobile_subheader_call')"
+      <a href="tel:+19057178905"
         class="gtm-ppc-call gtm-ppc-call-header mobile-subheader-call">
         <svg class="w-5 h-5 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
           <rect x="6.5" y="2.5" width="11" height="19" rx="2" />
@@ -1863,7 +1820,7 @@
 
           <!-- Centered Dual CTA Buttons Below 6 Boxes -->
           <div class="hero-cta-row justify-center" style="margin-top: 32px; margin-bottom: 0; justify-content: center;">
-            <a href="tel:+19057178905" onclick="trackGtmCall('hero_call')"
+            <a href="tel:+19057178905"
               class="gtm-ppc-call gtm-ppc-call-hero hero-btn-call">
               <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                 <path
@@ -1911,7 +1868,7 @@
 
             <!-- Side-by-Side Action Buttons -->
             <div class="hero-cta-row">
-              <a href="tel:+19057178905" onclick="trackGtmCall('hero_call')"
+              <a href="tel:+19057178905"
                 class="gtm-ppc-call gtm-ppc-call-hero hero-btn-call">
                 <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                   <path
@@ -2301,7 +2258,7 @@
           </div>
 
           <div class="ref-book-btn-group">
-            <a href="tel:+19057178905" onclick="trackGtmCall('why_choose_call')"
+            <a href="tel:+19057178905"
               class="gtm-ppc-call ref-book-btn"
               style="background-color: #0F4C81; box-shadow: 0 2px 6px rgba(15, 76, 129, 0.22);">
               <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -2461,12 +2418,12 @@
           <!-- Single Direct Dispatch Line (Desktop/Tablet >= 640px) -->
           <div class="hidden sm:block text-left min-w-0">
             <div class="text-[11px] font-medium text-slate-400 leading-tight mb-0.5 truncate">GTA &amp; Southern Ontario</div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('banner_call_direct')" class="gtm-ppc-call font-heading font-extrabold text-slate-800 hover:text-brandOrange text-lg whitespace-nowrap transition-colors">905-717-8905</a>
+            <a href="tel:+19057178905" class="gtm-ppc-call font-heading font-extrabold text-slate-800 hover:text-brandOrange text-lg whitespace-nowrap transition-colors">905-717-8905</a>
           </div>
 
           <!-- Right Action Buttons -->
           <div class="ref-book-btn-group">
-            <a href="tel:+19057178905" onclick="trackGtmCall('banner_call_direct')"
+            <a href="tel:+19057178905"
               class="sm:hidden gtm-ppc-call ref-book-btn"
               style="background-color: #0F4C81; box-shadow: 0 2px 6px rgba(15, 76, 129, 0.22);">
               <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -2616,7 +2573,7 @@
           <div class="ref-book-regions">
             <div class="flex flex-wrap items-baseline gap-1.5">
               <span class="text-xs font-medium text-slate-400">GTA &amp; Ontario</span>
-              <a href="tel:+19057178905" onclick="trackGtmCall('footer_bar_call')" class="gtm-ppc-call font-heading font-bold text-white hover:text-brandOrange text-sm transition-colors">905-717-8905</a>
+              <a href="tel:+19057178905" class="gtm-ppc-call font-heading font-bold text-white hover:text-brandOrange text-sm transition-colors">905-717-8905</a>
             </div>
             <div class="flex flex-wrap items-baseline gap-1.5">
               <span class="text-xs font-medium text-slate-400">Dispatch</span>
@@ -2656,7 +2613,7 @@
           </p>
 
           <!-- Single Orange Call Button -->
-          <a href="tel:+19057178905" onclick="trackGtmCall('footer_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call inline-flex items-center justify-center gap-2.5 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-6 py-3.5 rounded-full text-sm sm:text-base tracking-wide transition-all shadow-md active:scale-95 whitespace-nowrap">
             <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current animate-bounce" viewBox="0 0 20 20">
               <path
@@ -2742,7 +2699,7 @@
   <div id="mobile-sticky-bar"
     class="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md px-5 py-2.5 border-t border-slate-200/90 flex items-center justify-center md:hidden shadow-2xl transition-all duration-300 transform translate-y-full opacity-0 pointer-events-none"
     style="padding-bottom: max(0.625rem, env(safe-area-inset-bottom)); box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.12);">
-    <a href="tel:+19057178905" onclick="trackGtmCall('mobile_bar')"
+    <a href="tel:+19057178905"
       class="gtm-ppc-call w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-5 py-3 rounded-full text-[15px] uppercase tracking-wider shadow-lg inline-flex items-center justify-center gap-2 active:scale-95 transition-all text-center whitespace-nowrap"
       style="box-shadow: 0 4px 14px rgba(255, 107, 0, 0.35);">
       <svg class="w-4 h-4 text-white shrink-0 animate-bounce" fill="currentColor" viewBox="0 0 20 20">
@@ -2846,7 +2803,7 @@
         class="hidden bg-blue-50 border border-brandBlue/30 p-6 rounded-none text-center space-y-2">
         <div class="text-2xl text-brandBlue font-bold">✓ Request Received!</div>
         <p class="text-xs text-brandNavy font-medium">A technician will call your number within 15 minutes.</p>
-        <a href="tel:+19057178905" onclick="trackGtmCall('modal_success_call')"
+        <a href="tel:+19057178905"
           class="gtm-ppc-call inline-block mt-2 bg-brandOrange hover:bg-brandOrangeHover text-white text-xs font-extrabold py-2 px-4 rounded-full">Call
           Dispatch: 905-717-8905</a>
       </div>

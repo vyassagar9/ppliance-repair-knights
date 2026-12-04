@@ -15,29 +15,8 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
-    // Fail-safe Early Call Tracking
-    function trackGtmCall(location) {
-      try {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          'event': 'click_phone_ppc',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-        window.dataLayer.push({
-          'event': 'ppc_phone_click',
-          'button_location': location,
-          'click_location': location,
-          'value': 1
-        });
-      } catch (err) {
-        console.warn('Call tracking error:', err);
-      }
-      return true;
-    }
   </script>
+  <!-- End Google Tag Manager -->
 
   <!-- Primary Meta Tags for Google Ads PPC -->
   <title id="meta-page-title">Same-Day Appliance Repair in Toronto &amp; GTA | Certified Technicians</title>
@@ -170,7 +149,7 @@
       </a>
 
       <!-- Header Single Solid Orange Call Button (Exact Claude UI Design) -->
-      <a href="tel:+19057178905" onclick="trackGtmCall('header_call')"
+      <a href="tel:+19057178905"
         class="gtm-ppc-call inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-2 px-4 sm:px-5 rounded-lg text-xs sm:text-sm tracking-wide transition-all shadow-sm active:scale-95 whitespace-nowrap">
         <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20">
           <path
@@ -218,7 +197,7 @@
             <!-- Dual Action CTAs -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-2.5 sm:gap-3 pt-0.5 w-full">
               <!-- Primary Solid Orange Call Button -->
-              <a href="tel:+19057178905" onclick="trackGtmCall('hero_call')"
+              <a href="tel:+19057178905"
                 class="gtm-ppc-call gtm-ppc-call-hero w-full sm:w-auto flex-1 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 sm:py-3.5 px-4 sm:px-6 rounded-lg text-base sm:text-sm xl:text-base uppercase tracking-wider transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 transform active:scale-95 text-center whitespace-nowrap">
                 <svg class="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 animate-bounce" fill="currentColor" viewBox="0 0 20 20">
                   <path
@@ -420,7 +399,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Fridge not cooling</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -432,7 +411,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Dryer not heating</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -444,7 +423,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Stove burner won't light</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -456,7 +435,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Washer drum not turning</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -468,7 +447,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Oven not heating</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -480,7 +459,7 @@
               <span class="w-5 h-5 rounded-full bg-orange-100 text-brandOrange flex items-center justify-center shrink-0 font-black text-xs">&#10003;</span>
               <span class="problem-text font-extrabold text-slate-900 text-xs sm:text-sm truncate">Dishwasher leaking</span>
             </div>
-            <a href="tel:+19057178905" onclick="trackGtmCall('problem_fix_today')"
+            <a href="tel:+19057178905"
                class="gtm-ppc-call bg-orange-50 hover:bg-brandOrange hover:text-white text-brandOrange border border-orange-200/80 text-[11px] font-extrabold px-3 py-1 rounded-full shrink-0 uppercase tracking-wide transition-colors">
               Fix today
             </a>
@@ -493,7 +472,7 @@
           <div class="text-xs sm:text-sm text-slate-800 font-semibold" id="problems-prompt-text">
             Spot your problem? Get a technician today.
           </div>
-          <a href="tel:+19057178905" onclick="trackGtmCall('problems_call_now')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs uppercase px-5 py-2.5 rounded-lg tracking-wider whitespace-nowrap shadow-xs active:scale-95 text-center">
             Call now
           </a>
@@ -689,7 +668,7 @@
           <div class="text-xs sm:text-sm text-slate-800 font-semibold" id="reviews-prompt-text">
             Need your appliance fixed today?
           </div>
-          <a href="tel:+19057178905" onclick="trackGtmCall('reviews_call_now')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs uppercase px-5 py-2.5 rounded-lg tracking-wider whitespace-nowrap shadow-xs active:scale-95 text-center">
             Call now
           </a>
@@ -714,7 +693,7 @@
             When you proceed with the repair.
           </p>
           <div class="flex justify-center">
-            <a href="tel:+19057178905" onclick="trackGtmCall('voucher_call')"
+            <a href="tel:+19057178905"
               class="gtm-ppc-call inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3 px-6 sm:px-8 rounded-lg text-sm uppercase tracking-wider shadow-md hover:shadow-lg transition-all active:scale-95">
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                 <path
@@ -794,7 +773,7 @@
           <div class="text-xs sm:text-sm text-slate-800 font-semibold">
             Average arrival: 2-4 hours today
           </div>
-          <a href="tel:+19057178905" onclick="trackGtmCall('how_it_works_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs uppercase px-5 py-2.5 rounded-lg tracking-wider whitespace-nowrap shadow-xs active:scale-95 text-center">
             Call now
           </a>
@@ -867,13 +846,13 @@
           <div class="text-xs sm:text-sm text-slate-800 font-semibold" id="service-prompt-text">
             Still deciding? Ask a technician directly
           </div>
-          <a href="tel:+19057178905" onclick="trackGtmCall('why_us_call_now')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs uppercase px-5 py-2.5 rounded-lg tracking-wider whitespace-nowrap shadow-xs active:scale-95 text-center">
             Call now
           </a>
         </div>
           </div>
-          <a href="tel:+19057178905" onclick="trackGtmCall('why_us_call_now')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold text-xs uppercase px-5 py-2.5 rounded-none tracking-wider whitespace-nowrap shadow-xs active:scale-95 text-center">
             Call now
           </a>
@@ -923,7 +902,7 @@
         <!-- Sub-CTA -->
         <div class="mt-4 text-xs sm:text-[13px] text-slate-600 font-medium">
           Brand not on the list?
-          <a href="tel:+19057178905" onclick="trackGtmCall('brand_confirm_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call text-brandOrange font-extrabold hover:underline ml-1">
             Call to confirm: 905-717-8905
           </a>
@@ -958,7 +937,7 @@
         <!-- Sub-CTA -->
         <div class="mt-4 text-xs sm:text-[13px] text-slate-600 font-medium">
           Find out if we service your area?
-          <a href="tel:+19057178905" onclick="trackGtmCall('area_confirm_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call text-brandOrange font-extrabold hover:underline ml-1">
             Call now or view all 20+ locations
           </a>
@@ -1048,7 +1027,7 @@
         <!-- Helper sub-link -->
         <div class="mt-4 text-center text-xs text-slate-500 font-medium">
           Still have a question?
-          <a href="tel:+19057178905" onclick="trackGtmCall('faq_call')" class="gtm-ppc-call text-brandOrange font-extrabold hover:underline ml-1">
+          <a href="tel:+19057178905" class="gtm-ppc-call text-brandOrange font-extrabold hover:underline ml-1">
             Call and speak to a tech
           </a>
         </div>
@@ -1079,7 +1058,7 @@
 
         <!-- Dual Action Buttons -->
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
-          <a href="tel:+19057178905" onclick="trackGtmCall('bottom_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call w-full sm:w-auto flex-1 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-6 rounded-lg text-sm uppercase tracking-wider transition-all shadow-md active:scale-95 text-center">
             CALL NOW: 905-717-8905
           </a>
@@ -1111,7 +1090,7 @@
           <div class="text-[11px] text-slate-400 mt-0.5">Toronto &amp; Greater Toronto Area, Ontario, Canada</div>
         </div>
         <div class="text-center sm:text-right">
-          <a href="tel:+19057178905" onclick="trackGtmCall('footer_phone')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call font-extrabold text-white hover:text-brandOrange text-sm">
             905-717-8905
           </a>
@@ -1147,7 +1126,7 @@
        ========================================================================= -->
   <div id="mobile-sticky-bar"
     class="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200/90 shadow-lg px-2 flex items-center justify-between gap-2 sm:hidden">
-    <a href="tel:+19057178905" onclick="trackGtmCall('sticky_call')"
+    <a href="tel:+19057178905"
       class="gtm-ppc-call flex-1 bg-brandOrange hover:bg-brandOrangeHover text-white rounded-lg active:scale-95 text-center flex items-center justify-center gap-1.5 shadow-xs">
       <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
         <path
@@ -1237,7 +1216,7 @@
 
             <div class="text-[11px] text-center text-slate-400 mt-2">
               Or call dispatch directly at
-              <a href="tel:+19057178905" onclick="trackGtmCall('modal_call_direct')" class="gtm-ppc-call text-brandOrange font-bold hover:underline">
+              <a href="tel:+19057178905" class="gtm-ppc-call text-brandOrange font-bold hover:underline">
                 905-717-8905
               </a>
             </div>
@@ -1253,7 +1232,7 @@
           <p class="text-xs text-slate-600 max-w-xs mx-auto">
             Our local GTA dispatch team has received your request and will call you shortly to confirm technician arrival.
           </p>
-          <a href="tel:+19057178905" onclick="trackGtmCall('modal_success_call')"
+          <a href="tel:+19057178905"
             class="gtm-ppc-call inline-block mt-2 bg-brandOrange text-white font-extrabold text-xs py-2.5 px-5 uppercase tracking-wide">
             Call Dispatch: 905-717-8905
           </a>
