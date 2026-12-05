@@ -714,14 +714,14 @@
           padding-bottom: 2rem !important;
         }
         .hero-frame-card {
-          max-width: 265px;
-          min-height: 205px;
-          padding: 14px;
+          max-width: 220px;
+          min-height: 170px;
+          padding: 12px;
           border: 1px solid #e2e8f0;
           border-radius: 4px;
         }
         #hero-service-img {
-          max-height: 195px;
+          max-height: 155px;
         }
         .hero-cta-row {
           display: grid !important;
@@ -1854,13 +1854,12 @@
               <span>Call 905-717-8905</span>
             </a>
 
-            <a href="#service-areas" class="hero-btn-areas">
-              <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
-                  d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                  clip-rule="evenodd"></path>
+            <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="hero-btn-areas">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
               </svg>
-              <span>See Service Areas</span>
+              <span>Book Online</span>
             </a>
           </div>
         </div>
@@ -1906,13 +1905,12 @@
                 <span>Call 905-717-8905</span>
               </a>
 
-              <a href="#service-areas" class="hero-btn-areas">
-                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd"
-                    d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                    clip-rule="evenodd"></path>
+              <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="hero-btn-areas">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                 </svg>
-                <span>See Service Areas</span>
+                <span>Book Online</span>
               </a>
             </div>
 
@@ -2756,51 +2754,24 @@
           schedule and upfront quote.</p>
       </div>
 
-      <form id="ppc-modal-form" onsubmit="event.preventDefault(); submitLeadForm('modal');" class="space-y-3">
-        <div>
-          <input type="text" id="modal-name" required placeholder="Full Name *"
-            class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <input type="tel" id="modal-phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
-              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+      <form id="ppc-modal-form" onsubmit="event.preventDefault(); submitLeadForm('modal');" class="space-y-3" novalidate>
+        <!-- 3-Step Progress Indicator -->
+        <div class="mb-3">
+          <div class="flex items-center justify-between text-[11px] font-bold text-slate-500 mb-1.5">
+            <span id="modal-step-label">Step 1 of 3: Appliance &amp; City</span>
+            <span id="modal-step-pct" class="text-brandBlue">33%</span>
           </div>
-          <div>
-            <input type="email" id="modal-email" placeholder="Email Address (Optional)"
-              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+          <div class="grid grid-cols-3 gap-1.5">
+            <div id="modal-prog-1" class="h-1.5 rounded-full bg-brandBlue transition-all"></div>
+            <div id="modal-prog-2" class="h-1.5 rounded-full bg-slate-200 transition-all"></div>
+            <div id="modal-prog-3" class="h-1.5 rounded-full bg-slate-200 transition-all"></div>
           </div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+        <!-- STEP 1: Appliance & City -->
+        <div id="modal-step-1" class="space-y-3">
           <div>
-            <select id="modal-city" required
-              class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
-              <option value="" selected>Select City *</option>
-              <option value="Toronto">Toronto</option>
-              <option value="Mississauga">Mississauga</option>
-              <option value="Brampton">Brampton</option>
-              <option value="Vaughan">Vaughan</option>
-              <option value="Markham">Markham</option>
-              <option value="Richmond Hill">Richmond Hill</option>
-              <option value="Oakville">Oakville</option>
-              <option value="Burlington">Burlington</option>
-              <option value="Hamilton">Hamilton</option>
-              <option value="Milton">Milton</option>
-              <option value="Oshawa">Oshawa</option>
-              <option value="Barrie">Barrie</option>
-              <option value="Kitchener">Kitchener</option>
-              <option value="Guelph">Guelph</option>
-              <option value="Caledon">Caledon</option>
-              <option value="Waterloo">Waterloo</option>
-              <option value="Cambridge">Cambridge</option>
-              <option value="Newmarket">Newmarket</option>
-              <option value="Brantford">Brantford</option>
-              <option value="Scarborough">Scarborough</option>
-              <option value="Pickering">Pickering</option>
-              <option value="Georgetown">Georgetown</option>
-            </select>
-          </div>
-          <div>
+            <label for="modal-appliance" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Which Appliance Needs Repair? *</label>
             <select id="modal-appliance" required
               class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
               <option value="Refrigerator" selected>Refrigerator</option>
@@ -2811,12 +2782,71 @@
               <option value="Microwave">Microwave</option>
             </select>
           </div>
+          <div>
+            <label for="modal-city" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Your City / Area (Optional)</label>
+            <select id="modal-city"
+              class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
+              <option value="" selected>Select City (Optional)</option>
+              <option value="Kitchener">Kitchener</option>
+              <option value="Guelph">Guelph</option>
+              <option value="Caledon">Caledon</option>
+              <option value="Markham">Markham</option>
+              <option value="Mississauga">Mississauga</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <button type="button" onclick="nextModalStep(1)"
+            class="w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-sm transition-all uppercase tracking-wider cursor-pointer mt-2">
+            Next: Contact Details &rarr;
+          </button>
         </div>
 
-        <button type="submit" id="modal-submit-btn"
-          class="w-full bg-white hover:bg-blue-50/70 text-brandBlue border-2 border-brandBlue font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-2xs transition-all uppercase tracking-wider cursor-pointer mt-2">
-          <span>CHECK AVAILABILITY &amp; BOOK →</span>
-        </button>
+        <!-- STEP 2: Name & Phone -->
+        <div id="modal-step-2" class="hidden space-y-3">
+          <div>
+            <label for="modal-name" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Your Name *</label>
+            <input type="text" id="modal-name" required placeholder="Full Name *"
+              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+          </div>
+          <div>
+            <label for="modal-phone" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Callback Phone Number *</label>
+            <input type="tel" id="modal-phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
+              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <button type="button" onclick="goToModalStep(1)"
+              class="px-4 py-3.5 rounded-full border border-slate-300 text-slate-600 hover:bg-slate-50 font-bold text-xs uppercase tracking-wider cursor-pointer shrink-0">
+              &larr; Back
+            </button>
+            <button type="button" onclick="nextModalStep(2)"
+              class="flex-1 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-sm transition-all uppercase tracking-wider cursor-pointer">
+              Next: Final Step &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Email (Optional) & Submit -->
+        <div id="modal-step-3" class="hidden space-y-3">
+          <div id="modal-summary-pill" class="bg-blue-50 border border-brandBlue/20 px-3.5 py-2.5 text-xs text-brandNavy font-semibold flex items-center justify-between">
+            <span id="modal-summary-text">Refrigerator</span>
+            <button type="button" onclick="goToModalStep(1)" class="text-brandBlue underline text-[11px] font-bold cursor-pointer">Edit</button>
+          </div>
+          <div>
+            <label for="modal-email" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Email for Written Quote (Optional)</label>
+            <input type="email" id="modal-email" placeholder="Email Address (Optional)"
+              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <button type="button" onclick="goToModalStep(2)"
+              class="px-3 sm:px-4 py-3 sm:py-3.5 rounded-full border border-slate-300 text-slate-600 hover:bg-slate-50 font-bold text-[11px] sm:text-xs uppercase tracking-wider cursor-pointer shrink-0 whitespace-nowrap">
+              &larr; Back
+            </button>
+            <button type="submit" id="modal-submit-btn"
+              class="flex-1 bg-brandBlue hover:bg-brandDarkBlue text-white font-extrabold py-3 sm:py-3.5 px-3 sm:px-5 rounded-full text-[10.5px] sm:text-sm shadow-sm transition-all uppercase tracking-normal sm:tracking-wider cursor-pointer whitespace-nowrap">
+              <span>CHECK AVAILABILITY &amp; BOOK &rarr;</span>
+            </button>
+          </div>
+        </div>
 
         <p class="text-[11px] text-center text-slate-500 font-medium pt-1">
           ✓ Fee waived w/ repair • Upfront written quote • Quality parts
@@ -2899,14 +2929,60 @@
       openLeadModal();
     }
 
-    function openLeadModal() {
-      document.getElementById('ppc-quote-modal').classList.remove('hidden');
-      const nameInput = document.getElementById('modal-name');
-      if (nameInput) {
-        setTimeout(() => {
-          try { nameInput.focus({ preventScroll: true }); } catch (e) { nameInput.focus(); }
-        }, 120);
+    function goToModalStep(step) {
+      [1, 2, 3].forEach(function (n) {
+        const el = document.getElementById('modal-step-' + n);
+        const prog = document.getElementById('modal-prog-' + n);
+        if (el) el.classList.toggle('hidden', n !== step);
+        if (prog) {
+          prog.classList.toggle('bg-brandBlue', n <= step);
+          prog.classList.toggle('bg-slate-200', n > step);
+        }
+      });
+      const labels = {
+        1: ['Step 1 of 3: Appliance & City', '33%'],
+        2: ['Step 2 of 3: Your Contact Info', '67%'],
+        3: ['Step 3 of 3: Confirm Booking', '100%']
+      };
+      const lblEl = document.getElementById('modal-step-label');
+      const pctEl = document.getElementById('modal-step-pct');
+      if (lblEl && labels[step]) lblEl.textContent = labels[step][0];
+      if (pctEl && labels[step]) pctEl.textContent = labels[step][1];
+
+      if (step === 2) {
+        const nameInput = document.getElementById('modal-name');
+        if (nameInput) setTimeout(() => { try { nameInput.focus({ preventScroll: true }); } catch (e) { nameInput.focus(); } }, 80);
+      } else if (step === 3) {
+        const appVal = document.getElementById('modal-appliance')?.value || '';
+        const cityVal = document.getElementById('modal-city')?.value || '';
+        const sumEl = document.getElementById('modal-summary-text');
+        if (sumEl) sumEl.textContent = [appVal, cityVal].filter(Boolean).join(' • ');
       }
+    }
+
+    function nextModalStep(currentStep) {
+      if (currentStep === 1) {
+        const appEl = document.getElementById('modal-appliance');
+        if (appEl && !appEl.value) { appEl.reportValidity(); appEl.focus(); return; }
+        goToModalStep(2);
+      } else if (currentStep === 2) {
+        const nameEl = document.getElementById('modal-name');
+        const phoneEl = document.getElementById('modal-phone');
+        if (nameEl && !nameEl.value.trim()) { nameEl.reportValidity(); nameEl.focus(); return; }
+        if (phoneEl && phoneEl.value.replace(/\D/g, '').length < 10) {
+          phoneEl.setCustomValidity('Please enter a valid 10-digit phone number.');
+          phoneEl.reportValidity();
+          phoneEl.setCustomValidity('');
+          phoneEl.focus();
+          return;
+        }
+        goToModalStep(3);
+      }
+    }
+
+    function openLeadModal() {
+      goToModalStep(1);
+      document.getElementById('ppc-quote-modal').classList.remove('hidden');
     }
     function closeLeadModal() {
       document.getElementById('ppc-quote-modal').classList.add('hidden');
@@ -2945,7 +3021,7 @@
       const appliance = document.getElementById(formPrefix + '-appliance').value;
       const submitBtn = document.getElementById(formPrefix + '-submit-btn');
 
-      if (!name || !phone || !city) return;
+      if (!name || !phone) return;
       submitBtn.disabled = true;
       submitBtn.innerText = "SENDING REQUEST...";
 
