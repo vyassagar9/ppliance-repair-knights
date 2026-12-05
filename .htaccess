@@ -22,6 +22,9 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Block public access to backup directory & test location file
+  RewriteRule ^same-day-repair-backup(/|$) - [F,L,NC]
+  RewriteRule ^locations/test-location\.php$ - [F,L,NC]
   # RewriteBase is intentionally omitted so rules work seamlessly both
   # in local subdirectory environments (e.g. /canada/) and on production domain root.
   # RewriteBase /

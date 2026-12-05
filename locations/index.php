@@ -162,10 +162,8 @@ $custom_head_schema = '<script type="application/ld+json">' . "\n" . json_encode
       ],
       'address' => [
         '@type' => 'PostalAddress',
-        'streetAddress' => '100 King St W',
         'addressLocality' => 'Toronto',
         'addressRegion' => 'ON',
-        'postalCode' => 'M5X 1A9',
         'addressCountry' => 'CA'
       ],
       'geo' => [

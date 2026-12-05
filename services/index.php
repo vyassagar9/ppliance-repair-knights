@@ -265,10 +265,8 @@ $custom_head_schema = '<script type="application/ld+json">' . "\n" . json_encode
             ],
             'address' => [
                 '@type' => 'PostalAddress',
-                'streetAddress' => '100 King St W',
                 'addressLocality' => 'Toronto',
                 'addressRegion' => 'ON',
-                'postalCode' => 'M5X 1A9',
                 'addressCountry' => 'CA'
             ],
             'geo' => [
@@ -532,7 +530,7 @@ require_once __DIR__ . '/../head.php';
         $brands = [
             ['name' => 'Samsung', 'color' => '#1428A0', 'url' => 'brands/samsung-appliance-repair'],
             ['name' => 'LG', 'color' => '#A50034', 'url' => 'brands/lg-appliance-repair'],
-            ['name' => 'Whirlpool', 'color' => '#00529B'],
+            ['name' => 'Whirlpool', 'color' => '#00529B', 'url' => 'brands/whirlpool-appliance-repair'],
             ['name' => 'Bosch', 'color' => '#EA1A24', 'url' => 'brands/bosch-appliance-repair'],
             ['name' => 'GE Appliances', 'color' => '#005EA6'],
             ['name' => 'Maytag', 'color' => '#003366'],

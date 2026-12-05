@@ -62,10 +62,8 @@ $custom_head_schema = <<<HTML
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "100 King St W",
           "addressLocality": "Toronto",
           "addressRegion": "ON",
-          "postalCode": "M5X 1A9",
           "addressCountry": "CA"
         },
         "geo": {

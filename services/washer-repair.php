@@ -41,10 +41,8 @@ $custom_head_schema = <<<HTML
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "100 King St W",
           "addressLocality": "Toronto",
           "addressRegion": "ON",
-          "postalCode": "M5X 1A9",
           "addressCountry": "CA"
         },
         "geo": {
@@ -372,7 +370,7 @@ include __DIR__ . '/../head.php';
             <a href="<?php echo $base_url; ?>brands/lg-appliance-repair" class="brand-link-pill brand-link-lg" title="LG Washing Machine Repair">LG</a>
             <a href="<?php echo $base_url; ?>brands/bosch-appliance-repair" class="brand-link-pill brand-link-bosch" title="Bosch Washing Machine Repair">Bosch</a>
             <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">Maytag</span>
-            <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">Whirlpool</span>
+            <a href="<?php echo $base_url; ?>brands/whirlpool-appliance-repair" class="brand-link-pill brand-link-whirlpool" title="Whirlpool Washing Machine Repair">Whirlpool</a>
             <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">Kenmore</span>
           </div>
           <a href="<?php echo $base_url; ?>brands" class="text-[11px] font-bold text-brandOrange hover:underline block text-center pt-2 border-t border-slate-100">All Appliance Brands &rarr;</a>

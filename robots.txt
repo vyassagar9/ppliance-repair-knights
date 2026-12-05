@@ -25,6 +25,7 @@ Disallow: /blog/blog-data.php
 Disallow: /blog/blog-drafts.php
 Disallow: /blog/post.php
 Disallow: /locations/test-location.php
+Disallow: /same-day-repair-backup/
 Disallow: /*.bak$
 Disallow: /*.bak
 

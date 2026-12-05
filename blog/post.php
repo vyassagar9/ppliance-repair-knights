@@ -69,10 +69,8 @@ $schema_graph = [
         'priceRange' => '$$',
         'address' => [
             '@type' => 'PostalAddress',
-            'streetAddress' => '100 King St W',
             'addressLocality' => 'Toronto',
             'addressRegion' => 'ON',
-            'postalCode' => 'M5X 1A9',
             'addressCountry' => 'CA'
         ],
         'geo' => [
@@ -359,7 +357,7 @@ require_once __DIR__ . '/../head.php';
           <!-- E-E-A-T AUTHOR CREDENTIALS SIGN-OFF -->
           <div class="bg-slate-50 border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-8 my-8">
             <div class="author-box-logo-badge">
-              <img src="<?php echo $base_url; ?>img/logo.webp" alt="Appliance Repair Knights Team" class="h-11 w-auto object-contain">
+              <img src="<?php echo $base_url; ?>img/logo.webp" alt="Appliance Repair Knights Team" width="440" height="176" loading="lazy" class="h-11 w-auto object-contain">
             </div>
             <div class="space-y-2 flex-grow text-center sm:text-left">
               <div class="flex items-center justify-center sm:justify-start gap-2.5 flex-wrap">
@@ -426,6 +424,9 @@ require_once __DIR__ . '/../head.php';
                   <img src="<?php echo $base_url . htmlspecialchars($g_post['featured_image']); ?>" 
                        alt="<?php echo htmlspecialchars($g_post['primary_keyword']); ?>" 
                        title="<?php echo htmlspecialchars($g_post['primary_keyword']); ?>" 
+                       width="1200" 
+                       height="675" 
+                       loading="lazy" 
                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                 </div>
                 <div class="p-5 flex flex-col flex-grow">
@@ -518,6 +519,9 @@ require_once __DIR__ . '/../head.php';
                   <img src="<?php echo $base_url . htmlspecialchars($sb_post['featured_image']); ?>" 
                        alt="<?php echo htmlspecialchars($sb_post['primary_keyword']); ?>" 
                        title="<?php echo htmlspecialchars($sb_post['primary_keyword']); ?>" 
+                       width="64" 
+                       height="64" 
+                       loading="lazy" 
                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                 </div>
                 <div class="flex-grow min-w-0">

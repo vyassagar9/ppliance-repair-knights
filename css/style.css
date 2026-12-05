@@ -155,3 +155,14 @@ h1, h2, h3, h4, h5, h6, .font-heading {
   border-color: #0f172a !important;
   box-shadow: 0 4px 10px rgba(15, 23, 42, 0.25) !important;
 }
+.brand-link-whirlpool {
+  color: #00529b !important;
+  background-color: #eef6fc !important;
+  border-color: #bae0fd !important;
+}
+.brand-link-whirlpool:hover {
+  background-color: #00529b !important;
+  color: #ffffff !important;
+  border-color: #00529b !important;
+  box-shadow: 0 4px 10px rgba(0, 82, 155, 0.25) !important;
+}

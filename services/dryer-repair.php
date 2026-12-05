@@ -41,10 +41,8 @@ $custom_head_schema = <<<HTML
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "100 King St W",
           "addressLocality": "Toronto",
           "addressRegion": "ON",
-          "postalCode": "M5X 1A9",
           "addressCountry": "CA"
         },
         "geo": {
@@ -367,7 +365,7 @@ include __DIR__ . '/../head.php';
             <a href="<?php echo $base_url; ?>brands/samsung-appliance-repair" class="brand-link-pill brand-link-samsung" title="Samsung Dryer Repair">Samsung</a>
             <a href="<?php echo $base_url; ?>brands/lg-appliance-repair" class="brand-link-pill brand-link-lg" title="LG Dryer Repair">LG</a>
             <a href="<?php echo $base_url; ?>brands/bosch-appliance-repair" class="brand-link-pill brand-link-bosch" title="Bosch Dryer Repair">Bosch</a>
-            <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">Whirlpool</span>
+            <a href="<?php echo $base_url; ?>brands/whirlpool-appliance-repair" class="brand-link-pill brand-link-whirlpool" title="Whirlpool Dryer Repair">Whirlpool</a>
             <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">Kenmore</span>
             <span class="p-2 border border-slate-100 rounded text-slate-500 bg-slate-50/50 flex items-center justify-center">GE Profile</span>
           </div>
