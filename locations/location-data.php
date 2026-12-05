@@ -387,19 +387,19 @@ return [
     ],
     'hamilton-appliance-repair' => [
         'slug' => 'hamilton-appliance-repair',
-        'date_modified' => '2026-11-24',
+        'date_modified' => '2026-12-05',
         'city_name' => 'Hamilton',
         'region' => 'Greater Hamilton Area',
         'meta_title' => 'Appliance Repair Hamilton | Fridge, Washer & Dishwasher Fix',
-        'meta_description' => 'Trusted appliance repair in Hamilton, Ancaster, Stoney Creek & Dundas. Same-day service for dishwashers, washers, fridges & stoves. Written warranty!',
+        'meta_description' => 'Trusted appliance repair in Hamilton, Ancaster, Stoney Creek & Dundas. Same-day dishwasher, fridge & washer fix—waived diagnostic fee! Call 905-717-8905.',
         'keywords' => 'appliance repair near me hamilton, appliance repair hamilton, dishwasher repair hamilton, refrigerator repair hamilton, fridge repair hamilton, washing machine repair hamilton, ancaster appliance repair, stoney creek appliance service',
-        'h1_title' => 'Reliable Appliance Repair Services in Hamilton',
+        'h1_title' => 'Same-Day Appliance Repair in Hamilton — Dishwasher, Fridge & Washer',
         'cta_text' => 'Book Hamilton Service',
         'badge_text' => 'SAME-DAY HAMILTON SERVICE',
         'card_desc' => 'Reliable appliance service for Hamilton homes, helping with breakdowns affecting essential kitchen and laundry appliances.',
         'intro_text' => 'Looking for dependable appliance repair near you in Hamilton? Appliance Repair Knights delivers prompt same-day diagnostics across Hamilton, Ancaster, Stoney Creek, and Dundas. From leaking dishwashers and non-draining washers to refrigerators failing to cool, our certified technicians provide upfront written quotes and solid written warranty protection on all repairs.',
         'postal_codes' => ['L8E', 'L8G', 'L8H', 'L8K', 'L8L', 'L8M', 'L8N', 'L8P', 'L8R', 'L8S', 'L8T', 'L8V', 'L8W', 'L9A', 'L9B', 'L9C', 'L9H', 'L9K'],
-        'neighborhoods' => ['Downtown Hamilton', 'Ancaster', 'Stoney Creek', 'Dundas', 'Mountain', 'Westdale', 'Hamilton East'],
+        'neighborhoods' => ['Downtown Hamilton', 'Ancaster', 'Stoney Creek', 'Dundas', 'Mountain', 'Westdale', 'Hamilton East', 'Waterdown', 'Binbrook', 'Mount Hope', 'West Harbour'],
         'geo' => ['latitude' => 43.2557, 'longitude' => -79.8711],
         'faqs' => [
             [
