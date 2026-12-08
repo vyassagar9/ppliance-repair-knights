@@ -60,7 +60,7 @@
           }
           var knownBrands = ['sub-zero', 'subzero', 'kitchenaid', 'frigidaire', 'samsung', 'whirlpool', 'bosch', 'maytag', 'miele', 'kenmore', 'panasonic', 'lg', 'ge'];
           var knownCities = ['richmond-hill', 'north-york', 'toronto', 'mississauga', 'brampton', 'vaughan', 'markham', 'oakville', 'burlington', 'etobicoke', 'scarborough', 'pickering', 'ajax', 'whitby', 'oshawa', 'milton', 'newmarket', 'hamilton', 'caledon', 'kitchener', 'waterloo', 'cambridge', 'guelph', 'barrie', 'brantford', 'georgetown'];
-          var knownServices = ['washing-machine', 'clothes-dryer', 'refrigerator', 'fridge', 'freezer', 'washer', 'dryer', 'dishwasher', 'stove', 'oven', 'range', 'cooktop', 'microwave', 'appliance', 'repair'];
+          var knownServices = ['washing-machine', 'clothes-dryer', 'coffee-machine', 'refrigerator', 'fridge', 'freezer', 'washer', 'dryer', 'dishwasher', 'stove', 'oven', 'range', 'cooktop', 'microwave', 'coffee', 'espresso', 'appliance', 'repair'];
 
           if (!bVal) {
             for (var k = 0; k < knownBrands.length; k++) {
@@ -399,6 +399,16 @@
       width: 100%;
       margin: 0 !important;
       padding: 0 !important;
+    }
+    @media (max-width: 767px) {
+      #site-header-bar {
+        height: 58px !important;
+        min-height: 58px !important;
+      }
+      #site-header-logo {
+        height: 42px !important;
+        max-height: 42px !important;
+      }
     }
     .mobile-subheader-center-badge {
       position: absolute;
@@ -3514,6 +3524,36 @@
           'Commercial Breakroom Microwaves',
           'Built-In Trim-Kit Microwaves'
         ]
+      },
+      coffee: {
+        key: 'coffee',
+        name: 'Coffee Machine',
+        titleName: 'Coffee Machine',
+        serviceLabel: 'Coffee or Espresso Machine Not Brewing, Leaking or Losing Pressure?',
+        typesTitle: 'Types of Coffee Machines We Repair',
+        problemsTitle: 'Common Coffee Machine Problems',
+        heroImg: '../img/coffee-machine-repair-service.webp',
+        heroProductImg: '../img/coffee-machine-repair-service.webp',
+        licensedHeading: 'LICENSED COFFEE & ESPRESSO REPAIR SERVICE',
+        heroParagraph: 'Appliance Repair Knights services built-in, commercial, and automatic espresso and coffee machines on-site. When you contact our team, we arrange prompt dispatch so a certified technician can test boilers, brew groups, rotary pumps, and solenoids without guesswork. Every repair includes an upfront written quote, genuine quality parts, and a waived diagnostic fee with repair.',
+        desc: '<ul class="space-y-1.5 pt-1"><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">All Machine Types:</strong> Built-in plumbed units, super-automatic &amp; commercial espresso systems.</span></li><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">All Major Brands:</strong> Breville, Jura, DeLonghi, Miele, Saeco, Gaggia, Bunn &amp; more.</span></li><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">On-Site &amp; Pickup Service:</strong> Boilers, pumps, grinders &amp; brew groups repaired with factory-grade parts.</span></li></ul>',
+        ctaText: 'Book Coffee Repair',
+        problems: [
+          'Machine Not Heating or Low Brew Temperature',
+          'Water Leaking Under Unit or Around Portafilter',
+          'Low Brew Pressure or Weak Extraction',
+          'Built-In Grinder Jammed or Not Grinding',
+          'Steam Wand Not Frothing or Blocked',
+          'Error Codes, Descale Lockout or Won’t Power On'
+        ],
+        types: [
+          'Built-In Plumbed Espresso Systems',
+          'Super-Automatic Bean-to-Cup Machines',
+          'Commercial Office & Cafe Espresso Machines',
+          'Semi-Automatic Dual-Boiler Espresso Units',
+          'Drip Brewers & Commercial Pour-Over Systems',
+          'Under-Counter & Luxury Kitchen Coffee Makers'
+        ]
       }
     };
 
@@ -3603,6 +3643,7 @@
       else if (serviceParam === 'oven') matchedService = DYNAMIC_SERVICES.oven;
       else if (['stove', 'range', 'cooktop'].includes(serviceParam)) matchedService = DYNAMIC_SERVICES.stove;
       else if (['microwave'].includes(serviceParam)) matchedService = DYNAMIC_SERVICES.microwave;
+      else if (['coffee', 'coffee-machine', 'espresso'].includes(serviceParam)) matchedService = DYNAMIC_SERVICES.coffee;
       else if (['appliance', 'all', 'repair'].includes(serviceParam)) matchedService = DYNAMIC_SERVICES.appliance;
 
       const CITY_NAMES = {
@@ -3733,6 +3774,10 @@
               covQ.textContent = 'Microwave not heating food or sparking inside?';
               covTypes.innerHTML = '<strong class="font-bold text-slate-900">All microwave types:</strong> <span class="text-slate-600">Over-the-range, built-in drawer, countertop</span>';
               covBrands.innerHTML = `<strong class="font-bold text-slate-900">All major brands:</strong> <span class="text-slate-600">${bp}Panasonic, Samsung, LG, Whirlpool and more</span>`;
+            } else if (matchedService.key === 'coffee') {
+              covQ.textContent = 'Coffee or espresso machine not heating, leaking or losing pressure?';
+              covTypes.innerHTML = '<strong class="font-bold text-slate-900">All machine types:</strong> <span class="text-slate-600">Built-in, super-automatic &amp; commercial espresso units</span>';
+              covBrands.innerHTML = `<strong class="font-bold text-slate-900">All major brands:</strong> <span class="text-slate-600">${bp}Breville, Jura, DeLonghi, Miele, Saeco and more</span>`;
             } else if (matchedService.key === 'fridge') {
               covQ.textContent = 'Fridge not cooling, leaking or making noise?';
               covTypes.innerHTML = '<strong class="font-bold text-slate-900">All fridge types:</strong> <span class="text-slate-600">French door, side-by-side, bottom-freezer</span>';
@@ -3812,14 +3857,60 @@
 
         const brandsH2 = document.querySelector('#brands h2');
         if (brandsH2) {
-          brandsH2.textContent = `${sShortName.toUpperCase()} BRANDS`;
+          brandsH2.textContent = (matchedService && matchedService.key === 'coffee')
+            ? 'BRANDS AVAILABLE FOR SERVICE AND REPAIR'
+            : `${sShortName.toUpperCase()} BRANDS`;
         }
 
         const brandsSub = document.getElementById('brands-subtitle');
         if (brandsSub) {
-          brandsSub.textContent = brandName
-            ? `${brandName} & All Major ${sShortName} Brands We Repair`
-            : `${sShortName} Appliance Brands We Repair`;
+          if (matchedService && matchedService.key === 'coffee') {
+            brandsSub.textContent = brandName
+              ? `${brandName} & all leading residential, prosumer, and commercial espresso brands we repair`
+              : 'All leading residential, prosumer, and commercial espresso & coffee brands we repair';
+          } else {
+            brandsSub.textContent = brandName
+              ? `${brandName} & All Major ${sShortName} Brands We Repair`
+              : `${sShortName} Appliance Brands We Repair`;
+          }
+        }
+
+        const brandsGrid = document.getElementById('brands-list-grid');
+        if (brandsGrid && matchedService && matchedService.key === 'coffee') {
+          const coffeeBrands = [
+            { name: 'Bosch', highlight: true },
+            { name: 'Ascaso' },
+            { name: 'Bezzera' },
+            { name: 'Bravilor Bonamat' },
+            { name: 'Breville', highlight: true },
+            { name: 'Bunn', highlight: true },
+            { name: "De'Longhi", highlight: true },
+            { name: 'ECM' },
+            { name: 'Faema' },
+            { name: 'Gaggia' },
+            { name: 'Jura', highlight: true },
+            { name: 'Keurig' },
+            { name: 'La Marzocco' },
+            { name: 'Lelit' },
+            { name: 'Mastrena' },
+            { name: 'Miele', highlight: true },
+            { name: 'Nespresso' },
+            { name: 'Nuova Simonelli' },
+            { name: 'Philips' },
+            { name: 'Profitec' },
+            { name: 'Quick Mill' },
+            { name: 'Rancilio' },
+            { name: 'Rocket Espresso' },
+            { name: 'Saeco Professional', highlight: true },
+            { name: 'VKI' },
+            { name: 'and more...', muted: true }
+          ];
+          brandsGrid.innerHTML = coffeeBrands.map(b => {
+            const cls = b.highlight
+              ? 'text-brandBlue font-semibold'
+              : (b.muted ? 'text-slate-600 font-medium' : 'text-slate-700 font-medium');
+            return `<div class="ref-brand-item"><span class="w-1.5 h-1.5 rounded-full bg-brandOrange shrink-0"></span><span class="${cls}">${b.name}</span></div>`;
+          }).join('');
         }
 
         const techH2 = document.querySelector('#technicians-at-work h2');
@@ -3863,9 +3954,25 @@
           : '';
         if (mappedAppliance && mappedAppliance !== 'Appliance') {
           const modalAppliance = document.getElementById('modal-appliance');
-          if (modalAppliance) modalAppliance.value = mappedAppliance;
+          if (modalAppliance) {
+            if (!Array.from(modalAppliance.options).some(o => o.value === mappedAppliance)) {
+              const opt = document.createElement('option');
+              opt.value = mappedAppliance;
+              opt.textContent = mappedAppliance;
+              modalAppliance.appendChild(opt);
+            }
+            modalAppliance.value = mappedAppliance;
+          }
           const inlineAppliance = document.getElementById('inline-appliance');
-          if (inlineAppliance) inlineAppliance.value = mappedAppliance;
+          if (inlineAppliance) {
+            if (!Array.from(inlineAppliance.options).some(o => o.value === mappedAppliance)) {
+              const opt = document.createElement('option');
+              opt.value = mappedAppliance;
+              opt.textContent = mappedAppliance;
+              inlineAppliance.appendChild(opt);
+            }
+            inlineAppliance.value = mappedAppliance;
+          }
         }
 
         const inlineBookingTitle = document.getElementById('inline-booking-title');

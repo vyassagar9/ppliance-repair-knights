@@ -164,15 +164,11 @@ ErrorDocument 404 /404.html
   # ----------------------------------------------------------------------------
   # 4C. PPC SAME-DAY REPAIR SERVICE + LOCATION ROUTER
   # Supports clean URLs e.g. /same-day-repair/fridge-brampton, /same-day-repair/refrigerator-toronto
-  # Dedicated 100% Coffee Machine & Espresso PPC landing page routing
-  # ----------------------------------------------------------------------------
+  # Coffee / Espresso PPC slugs route through same-day-repair/index.html (like microwave-repair)
+  # Dedicated Custom Coffee & Espresso PPC UI accessible at /same-day-repair/espresso-machine-repair
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^same-day-repair/(?:coffee-machine|coffee|espresso)(?:-repair)?-([a-z0-9\-]+)(\.html)?/?$ same-day-repair/coffee-machine-repair.php?city=$1 [L,QSA]
-
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^same-day-repair/(?:coffee-machine|coffee|espresso)(?:-repair)?/?$ same-day-repair/coffee-machine-repair.php [L,QSA]
+  RewriteRule ^same-day-repair/espresso-machine-repair(?:-([a-z0-9\-]+))?/?$ same-day-repair/coffee-machine-repair.php?city=$1 [L,QSA]
 
   # Demo friendly URLs e.g. /same-day-repair/demo/dryer-repair-kitchener
   RewriteRule ^same-day-repair/(css|img|js)/(.*)$ $1/$2 [L,NC]

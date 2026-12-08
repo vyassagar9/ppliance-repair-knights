@@ -915,7 +915,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
   </section>
 
   <!-- SECTION: INFINITE MARQUEE BRAND SLIDER (100% COFFEE & ESPRESSO BRANDS) -->
-  <section class="py-12 bg-white border-b border-slate-200 overflow-hidden">
+  <section id="brands" class="py-12 bg-white border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 mb-8 text-center">
       <div
         class="inline-flex items-center gap-1.5 bg-blue-50 text-blue-700 font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-2.5 border border-blue-200">
@@ -965,7 +965,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
   </section>
 
   <!-- 2 PILLARS OF SERVICE (MINIMALIST 2-COLUMN BENTO) -->
-  <section class="py-12 sm:py-16 bg-white border-b border-slate-200">
+  <section id="commercial-repair" class="py-12 sm:py-16 bg-white border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4">
       
       <div class="max-w-2xl mx-auto text-center mb-10">
@@ -1084,7 +1084,7 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
   </section>
 
   <!-- ON-SITE VS DROP-OFF DEPOT COMPARISON SECTION (PROVEN CRO VALUE PROP) -->
-  <section class="py-12 sm:py-16 bg-slate-50 border-b border-slate-200">
+  <section id="onsite-service" class="py-12 sm:py-16 bg-slate-50 border-b border-slate-200">
     <div class="max-w-5xl mx-auto px-4">
 
       <div class="max-w-2xl mx-auto text-center mb-10">
@@ -1509,102 +1509,6 @@ $canonical_url = "https://www.appliancerepairknights.com/same-day-repair/coffee-
           </p>
         </div>
 
-      </div>
-
-    </div>
-  </section>
-
-  <!-- OBJECTION-BUSTING FAQ ACCORDION -->
-  <section class="py-12 sm:py-16 bg-white border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4">
-      
-      <div class="text-center mb-10">
-        <h2 class="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
-          Frequently Asked Questions
-        </h2>
-        <p class="text-slate-500 text-xs sm:text-sm mt-1">
-          Everything you need to know about our commercial and residential coffee machine diagnostics.
-        </p>
-      </div>
-
-      <div class="space-y-3">
-        
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors">
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>How fast can a technician arrive for coffee machine repair in <?php echo htmlspecialchars($city_name); ?>?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            We provide priority same-day dispatch across <?php echo htmlspecialchars($city_name); ?> and the Greater Toronto Area. When you call or submit a booking enquiry, our espresso and coffee technician is dispatched promptly with a mobile inventory of common pumps, valves, and gaskets.
-          </p>
-        </details>
-
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors">
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>Do I need to disconnect and bring my coffee machine to a repair shop?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            <strong>No, never.</strong> Unlike retail depots where you must unmount plumbing, haul heavy 30kg equipment across town, and wait in long queue lines, Appliance Repair Knights is a <strong>100% mobile on-site service</strong>. Our certified technicians travel directly to your corporate office, cafe, or private residence in <?php echo htmlspecialchars($city_name); ?> with fully equipped vans to diagnose and repair your machine right where it sits.
-          </p>
-        </details>
-
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors" open>
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>How does your diagnostic service call fee work?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            We believe in complete pricing transparency. Our diagnostic service call fee is completely waived when you proceed with the authorized repair. You receive a firm, upfront written quote before any work begins, with zero hidden travel charges or surprise fees.
-          </p>
-        </details>
-
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors">
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>Do you repair commercial office brewers as well as luxury built-in machines?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            Yes. We service commercial workplace equipment (Bunn batch brewers, corporate bean-to-cup espresso systems, breakroom stations) as well as residential luxury built-in cabinetry units (Miele, Jura, Gaggenau, Thermador, Bosch) and premium prosumer countertop units (Breville, De'Longhi, Rocket).
-          </p>
-        </details>
-
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors">
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>Do your technicians use genuine factory parts?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            Yes. We install genuine manufacturer factory replacement parts, food-grade silicone seals, and certified high-pressure hydraulic components to ensure your machine brews safely and maintains factory specifications.
-          </p>
-        </details>
-
-        <details class="group border border-slate-200 rounded-xl p-4 sm:p-5 bg-white open:bg-slate-50/40 transition-colors">
-          <summary class="flex justify-between items-center font-heading font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none">
-            <span>Is there a written warranty on your repairs?</span>
-            <span class="transition group-open:rotate-180 text-slate-400">▼</span>
-          </summary>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-            Every repair completed by Appliance Repair Knights is backed by our comprehensive written warranty on parts and labour, giving you complete peace of mind.
-          </p>
-        </details>
-      </div>
-
-      <!-- INLINE FAQ CTA -->
-      <div class="mt-10 sm:mt-12 text-center">
-        <a href="tel:+19057178905" onclick="trackGtmCall('faq_cta');"
-           class="gtm-ppc-call inline-flex items-center justify-center gap-2.5 w-full sm:w-auto bg-brandOrange hover:bg-brandOrangeHover text-white text-sm sm:text-[15px] font-black uppercase tracking-wide px-8 py-4 sm:py-4.5 rounded-xl shadow-lg transition-all hover:-translate-y-0.5 active:translate-y-0">
-          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
-            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
-          </svg>
-          <span>STILL HAVE QUESTIONS? CALL 905-717-8905</span>
-        </a>
-        <div class="mt-4 sm:mt-5 text-center text-[14px] sm:text-[15px] font-bold text-slate-600 leading-relaxed sm:leading-loose">
-          <span class="inline-block whitespace-nowrap"><span class="inline-flex items-center align-middle"><span class="text-base mr-1.5">🛡️</span> Diagnostic Fee Waived With Repairs</span> <span class="text-slate-300 mx-2 sm:mx-3">•</span></span>
-          <span class="inline-block">Speak Directly With a Technician</span>
-          <span class="text-slate-300 mx-2 sm:mx-3 inline-block">•</span>
-          <span class="inline-block">Same-Day Availability</span>
-        </div>
       </div>
 
     </div>
