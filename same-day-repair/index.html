@@ -2709,7 +2709,7 @@
           <h4 class="font-heading font-extrabold text-white text-xs sm:text-sm uppercase tracking-wider mb-4">
             COVERAGE
           </h4>
-          <ul class="space-y-2.5 text-xs sm:text-[13px] text-slate-300 font-medium">
+          <ul id="footer-coverage-list" class="space-y-2.5 text-xs sm:text-[13px] text-slate-300 font-medium">
             <li>Toronto, North York &amp; Scarborough</li>
             <li>Mississauga, Brampton &amp; Caledon</li>
             <li>Vaughan, Markham &amp; Richmond Hill</li>
@@ -3988,21 +3988,15 @@
               `<div class="ref-brand-item"><span class="w-1.5 h-1.5 rounded-full bg-brandOrange shrink-0"></span><span class="text-brandBlue font-semibold">${c}</span></div>`
             ).join('');
           }
+          const footerCoverage = document.getElementById('footer-coverage-list');
+          if (footerCoverage) {
+            footerCoverage.innerHTML = '<li>Toronto &amp; GTA</li>';
+          }
           const modalCity = document.getElementById('modal-city');
           if (modalCity) {
             modalCity.innerHTML = `
-              <option value="" selected>Select City (Optional)</option>
-              <option value="Toronto">Toronto</option>
-              <option value="Mississauga">Mississauga</option>
-              <option value="Brampton">Brampton</option>
-              <option value="Vaughan">Vaughan</option>
-              <option value="Markham">Markham</option>
-              <option value="Richmond Hill">Richmond Hill</option>
-              <option value="Oakville">Oakville</option>
-              <option value="North York">North York</option>
-              <option value="Etobicoke">Etobicoke</option>
-              <option value="Scarborough">Scarborough</option>
-              <option value="Other">Other GTA</option>
+              <option value="Toronto" selected>Toronto</option>
+              <option value="Other">Other</option>
             `;
           }
         }
