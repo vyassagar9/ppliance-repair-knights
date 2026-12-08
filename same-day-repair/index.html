@@ -22,7 +22,7 @@
   <title>Same-Day Appliance Repair in Southern Ontario | Local Certified Technicians</title>
   <meta name="title" content="Same-Day Appliance Repair in Southern Ontario | Local Certified Technicians">
   <meta name="description"
-    content="Need fast appliance repair across Southern Ontario, Kitchener, Guelph, Caledon, Markham &amp; the GTA? Certified technicians repair all 6 major appliances today. Diagnostic fee waived with repair.">
+    content="Need fast appliance repair across Southern Ontario, Kitchener-Waterloo, Guelph, Caledon, Mississauga, Oakville &amp; the GTA? Certified technicians repair all 6 major appliances today. Diagnostic fee waived with repair.">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="googlebot" content="noindex, nofollow">
 
@@ -58,7 +58,7 @@
           if (/near[-_]?me/i.test(slug)) {
             isNearMe = true;
           }
-          var knownBrands = ['sub-zero', 'subzero', 'kitchenaid', 'frigidaire', 'samsung', 'whirlpool', 'bosch', 'maytag', 'miele', 'kenmore', 'panasonic', 'lg', 'ge'];
+          var knownBrands = ['sub-zero', 'subzero', 'kitchenaid', 'frigidaire', 'samsung', 'whirlpool', 'bosch', 'maytag', 'miele', 'kenmore', 'panasonic', 'lg', 'ge', 'breville', 'delonghi', 'jura', 'bunn', 'saeco', 'gaggia'];
           var knownCities = ['richmond-hill', 'north-york', 'toronto', 'mississauga', 'brampton', 'vaughan', 'markham', 'oakville', 'burlington', 'etobicoke', 'scarborough', 'pickering', 'ajax', 'whitby', 'oshawa', 'milton', 'newmarket', 'hamilton', 'caledon', 'kitchener', 'waterloo', 'cambridge', 'guelph', 'barrie', 'brantford', 'georgetown'];
           var knownServices = ['washing-machine', 'clothes-dryer', 'coffee-machine', 'refrigerator', 'fridge', 'freezer', 'washer', 'dryer', 'dishwasher', 'stove', 'oven', 'range', 'cooktop', 'microwave', 'coffee', 'espresso', 'appliance', 'repair'];
 
@@ -339,6 +339,23 @@
       width: 100%;
       object-fit: contain;
       display: block;
+    }
+    .is-coffee-hero .hero-frame-card {
+      padding: 10px;
+      min-height: 0;
+      max-width: 460px;
+      border: none;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: none;
+    }
+    .is-coffee-hero #hero-service-img {
+      max-height: none;
+      height: 290px;
+      width: 100%;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 6px;
     }
     .hero-cta-row {
       display: flex;
@@ -732,6 +749,18 @@
         }
         #hero-service-img {
           max-height: 155px;
+        }
+        .is-coffee-hero .hero-frame-card {
+          max-width: 340px;
+          min-height: 0;
+          padding: 10px;
+          border: none;
+          border-radius: 6px;
+          box-shadow: none;
+        }
+        .is-coffee-hero #hero-service-img {
+          height: 205px;
+          max-height: 205px;
         }
         .hero-cta-row {
           display: grid !important;
@@ -1732,7 +1761,7 @@
             </h1>
             <p id="hero-appliance-subtitle"
               class="text-brandBlue font-semibold text-[13.5px] sm:text-[15px] leading-relaxed mt-2.5 mb-0">
-              <span>Kitchener <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Markham <span class="text-brandOrange mx-1">&#9670;</span> Mississauga</span>
+              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville</span>
             </p>
           </div>
 
@@ -1900,7 +1929,7 @@
 
             <p id="hero-subtitle"
               class="text-brandBlue font-semibold text-[14px] sm:text-[15px] leading-relaxed mt-2 mb-0">
-              <span>Kitchener <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Markham <span class="text-brandOrange mx-1">&#9670;</span> Mississauga</span>
+              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville</span>
             </p>
 
             <!-- Side-by-Side Action Buttons -->
@@ -2709,7 +2738,7 @@
         </div>
 
         <p class="text-xs text-slate-400 font-normal m-0">
-          We accept Interac &bull; Visa &bull; MasterCard &bull; Amex &bull; Cash
+          We accept Cash &bull; E-Transfer &bull; Card
         </p>
 
         <p class="text-[11px] text-slate-500 leading-relaxed font-normal m-0 pt-1">
@@ -2797,11 +2826,11 @@
             <select id="modal-city"
               class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
               <option value="" selected>Select City (Optional)</option>
-              <option value="Kitchener">Kitchener</option>
+              <option value="Kitchener-Waterloo">Kitchener-Waterloo</option>
               <option value="Guelph">Guelph</option>
               <option value="Caledon">Caledon</option>
-              <option value="Markham">Markham</option>
               <option value="Mississauga">Mississauga</option>
+              <option value="Oakville">Oakville</option>
               <option value="Other">Other</option>
             </select>
           </div>
@@ -3547,6 +3576,7 @@
           'Error Codes, Descale Lockout or Won’t Power On'
         ],
         types: [
+          'Residential Coffee Machines',
           'Built-In Plumbed Espresso Systems',
           'Super-Automatic Bean-to-Cup Machines',
           'Commercial Office & Cafe Espresso Machines',
@@ -3631,7 +3661,13 @@
         'subzero': 'Sub-Zero',
         'sub-zero': 'Sub-Zero',
         'kenmore': 'Kenmore',
-        'panasonic': 'Panasonic'
+        'panasonic': 'Panasonic',
+        'breville': 'Breville',
+        'delonghi': "De'Longhi",
+        'jura': 'Jura',
+        'bunn': 'Bunn',
+        'saeco': 'Saeco',
+        'gaggia': 'Gaggia'
       };
       const brandName = BRAND_NAMES[brandParam] || (brandParam ? (brandParam.charAt(0).toUpperCase() + brandParam.slice(1)) : '');
 
@@ -3656,10 +3692,17 @@
       if (matchedService || brandName || params.isNearMe) {
         const srvName = matchedService ? matchedService.name : 'Appliance';
         const srvTitle = matchedService ? matchedService.titleName : 'APPLIANCE';
+        const isCoffeeService = matchedService && matchedService.key === 'coffee';
+        if (isCoffeeService) {
+          document.documentElement.classList.add('is-coffee-hero');
+        } else {
+          document.documentElement.classList.remove('is-coffee-hero');
+        }
+        const defaultRegion = isCoffeeService ? 'Toronto & the GTA' : 'Across Southern Ontario';
         if (params.isNearMe && !cityName) {
           document.title = `Same-Day ${brandPrefix}${srvName} Repair Near You | Local Certified Technicians`;
         } else {
-          document.title = `Same-Day ${brandPrefix}${srvName} Repair ${cityName ? 'in ' + cityName : 'Across Southern Ontario'} | Local Certified Technicians`;
+          document.title = `Same-Day ${brandPrefix}${srvName} Repair ${cityName ? 'in ' + cityName : (isCoffeeService ? 'in Toronto & the GTA' : 'Across Southern Ontario')} | Local Certified Technicians`;
         }
 
         const isApplianceHero = !matchedService || matchedService.key === 'appliance';
@@ -3692,7 +3735,7 @@
           } else if (cityName) {
             appSub.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
           } else {
-            appSub.innerHTML = `<span>Kitchener${sep}Guelph${sep}Caledon${sep}Markham${sep}Mississauga</span>`;
+            appSub.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville</span>`;
           }
         }
 
@@ -3721,8 +3764,10 @@
             subTitle.innerHTML = `<span>Fast Local Dispatch${sep}Certified Local Technicians${sep}Diagnostic Fee Waived w/ Repair</span>`;
           } else if (cityName) {
             subTitle.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
+          } else if (isCoffeeService) {
+            subTitle.innerHTML = `<span>Toronto &amp; GTA${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
           } else {
-            subTitle.innerHTML = `<span>Kitchener${sep}Guelph${sep}Caledon${sep}Markham${sep}Mississauga</span>`;
+            subTitle.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville</span>`;
           }
         }
 
@@ -3915,10 +3960,50 @@
 
         const techH2 = document.querySelector('#technicians-at-work h2');
         if (techH2) {
+          const regionLabel = cityName ? (cityName + ' &amp; Surrounding Areas') : (isCoffeeService ? 'Toronto &amp; the GTA' : 'Southern Ontario');
           if (matchedService && matchedService.key !== 'appliance') {
-            techH2.innerHTML = `Our ${sShortName} Technicians at Work Across <span class="text-brandBlue">${cityName ? (cityName + ' &amp; Surrounding Areas') : 'Southern Ontario'}</span>`;
+            techH2.innerHTML = `Our ${sShortName} Technicians at Work Across <span class="text-brandBlue">${regionLabel}</span>`;
           } else {
-            techH2.innerHTML = `Our Technicians at Work Across <span class="text-brandBlue">${cityName ? (cityName + ' &amp; Surrounding Areas') : 'Southern Ontario'}</span>`;
+            techH2.innerHTML = `Our Technicians at Work Across <span class="text-brandBlue">${regionLabel}</span>`;
+          }
+        }
+
+        if (isCoffeeService) {
+          const saSub = document.getElementById('service-areas-subtitle');
+          if (saSub) {
+            saSub.textContent = 'Our coffee & espresso technicians service Toronto and the Greater Toronto Area (GTA), including:';
+          }
+          const citiesContainer = document.getElementById('cities-pill-container');
+          if (citiesContainer) {
+            const gtaCities = [
+              'Toronto', 'North York', 'Etobicoke', 'Scarborough',
+              'Mississauga', 'Brampton', 'Vaughan', 'Markham',
+              'Richmond Hill', 'Oakville', 'Burlington', 'Pickering',
+              'Ajax', 'Whitby', 'Oshawa', 'Milton',
+              'Newmarket', 'Aurora', 'Caledon', 'King City',
+              'Kleinburg', 'Halton Hills', 'Georgetown', 'York Region',
+              'Peel Region', 'Halton Region'
+            ];
+            citiesContainer.innerHTML = gtaCities.map(c =>
+              `<div class="ref-brand-item"><span class="w-1.5 h-1.5 rounded-full bg-brandOrange shrink-0"></span><span class="text-brandBlue font-semibold">${c}</span></div>`
+            ).join('');
+          }
+          const modalCity = document.getElementById('modal-city');
+          if (modalCity) {
+            modalCity.innerHTML = `
+              <option value="" selected>Select City (Optional)</option>
+              <option value="Toronto">Toronto</option>
+              <option value="Mississauga">Mississauga</option>
+              <option value="Brampton">Brampton</option>
+              <option value="Vaughan">Vaughan</option>
+              <option value="Markham">Markham</option>
+              <option value="Richmond Hill">Richmond Hill</option>
+              <option value="Oakville">Oakville</option>
+              <option value="North York">North York</option>
+              <option value="Etobicoke">Etobicoke</option>
+              <option value="Scarborough">Scarborough</option>
+              <option value="Other">Other GTA</option>
+            `;
           }
         }
 
