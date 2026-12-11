@@ -8,6 +8,12 @@
 require_once __DIR__ . '/../config.php';
 
 $all_posts = require __DIR__ . '/blog-data.php';
+$all_posts = array_filter($all_posts, function ($p) {
+    return ($p['status'] ?? 'published') !== 'draft';
+});
+uasort($all_posts, function ($a, $b) {
+    return strtotime($b['date_published'] ?? '1970-01-01') <=> strtotime($a['date_published'] ?? '1970-01-01');
+});
 
 // Category filter
 $selected_cat = isset($_GET['category']) ? strtolower(trim($_GET['category'])) : 'all';

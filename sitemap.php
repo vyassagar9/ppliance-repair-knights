@@ -219,6 +219,9 @@ if (file_exists($blogDataFile)) {
     $blogPosts = require $blogDataFile;
     if (is_array($blogPosts)) {
         foreach ($blogPosts as $bSlug => $bData) {
+            if (($bData['status'] ?? 'published') === 'draft') {
+                continue;
+            }
             $specificBlogFile = $rootDir . '/blog/' . $bSlug . '.php';
             $modTime = $blogBaseMod;
             if (file_exists($specificBlogFile)) {

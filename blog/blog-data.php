@@ -455,7 +455,7 @@ HTML
     'date_modified' => '2026-09-17',
     'author' => 'Appliance Repair Knights Certified Technicians',
     'author_role' => 'Licensed Diagnostic & Field Team',
-    'read_time' => '6 min read',
+    'read_time' => '5 min read',
     'featured_image' => 'img/appliance-repair-tips-toronto-gta.webp',
     'featured_image_alt' => 'Collage of appliance repair services — refrigerator, washer, dryer, dishwasher, oven and stove',
     'featured_image_title' => 'Collage of appliance repair services — refrigerator, washer, dryer, dishwasher, oven and stove',
@@ -1564,6 +1564,407 @@ HTML
       </h3>
       <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-lg">
         Stop using it for now and let our certified technicians diagnose and resolve the issue on-site. Diagnostic fee is waived when you repair.
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center gap-2.5 w-full sm:w-auto shrink-0">
+      <a href="tel:9057178905" 
+         class="gtm-web-call w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm shadow-md shadow-brandOrange/20 transition-all uppercase tracking-wide cursor-pointer whitespace-nowrap">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+        <span>Call (905) 717-8905</span>
+      </a>
+
+      <a href="../schedule" 
+         class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brandDarkBlue border border-slate-300 font-bold px-5 py-3.5 rounded-xl text-sm shadow-2xs transition-all whitespace-nowrap">
+        <span>Book Online &rarr;</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+HTML
+  ],
+
+  'dishwasher-leaking-water-kitchen-floor' => [
+    'status' => 'draft',
+    'slug' => 'dishwasher-leaking-water-kitchen-floor',
+    'title' => 'Dishwasher Leaking Water Onto Your Kitchen Floor? Why It Happens & What to Do',
+    'meta_title' => 'Dishwasher Leaking Water? Causes & Safe Steps',
+    'meta_description' => 'Dishwasher leaking water onto your kitchen floor in Toronto or the GTA? Learn the common mechanical causes, floor-damage risks, and what to do safely.',
+    'primary_keyword' => 'dishwasher leaking water',
+    'related_keywords' => 'dishwasher leaking from bottom, dishwasher leaking water onto floor, dishwasher repair Toronto, Bosch dishwasher E15 leak, dishwasher door seal leak GTA',
+    'category' => 'Dishwasher Repair',
+    'category_slug' => 'dishwasher',
+    'service_link' => 'services/dishwasher-repair',
+    'date_published' => '2026-12-10',
+    'date_modified' => '2026-12-10',
+    'author' => 'Appliance Repair Knights Certified Technicians',
+    'author_role' => 'Licensed Diagnostic & Field Team',
+    'read_time' => '5 min read',
+    'featured_image' => 'img/dishwasher-repair-in-a-bright-kitchen.webp',
+    'featured_image_alt' => 'Certified technician inspecting a leaking built-in dishwasher in a bright Toronto kitchen',
+    'featured_image_title' => 'Dishwasher Leak Diagnostic & Repair Service in Toronto',
+    'summary' => "Finding a puddle of water in front of your dishwasher can quickly turn into warped hardwood flooring or subfloor moisture damage. Here is why dishwashers leak onto kitchen floors, the immediate steps you should take to protect your home, and how our certified technicians resolve leaks on-site.",
+    'quick_answer' => "A dishwasher leaking onto your kitchen floor is typically caused by a worn door gasket, a cracked circulation pump seal, a failing water inlet valve, a stuck float switch, or a split drain hose. Turn off the cycle, shut off the water supply valve under your sink, and switch off the breaker before calling a certified technician to prevent floor damage and electrical hazards.",
+    'faqs' => [
+      [
+        'q' => 'Why is my dishwasher leaking water from the bottom of the door?',
+        'a' => 'Water escaping from the bottom of the door usually points to a flattened or torn perimeter door gasket, a misaligned door latch, or excess suds from using regular dish soap. It can also occur if the spray arm splits and directs high-pressure water straight at the door seam.'
+      ],
+      [
+        'q' => 'Is it safe to keep running a dishwasher that leaks slightly?',
+        'a' => 'No, you should stop running a leaking dishwasher immediately. Even a slow drip can seep beneath hardwood planks, laminate, or cabinetry toe-kicks, causing swelling and mould, while water reaching the lower 120V junction box creates a serious electrical short risk.'
+      ],
+      [
+        'q' => 'What does error code E15 mean on a Bosch dishwasher?',
+        'a' => 'Error code E15 on a Bosch dishwasher indicates that the AquaStop float sensor in the lower basepan has detected leaked water. The machine locks into a drain-only safety state until a technician locates the internal leak, dries the basepan, and replaces the failed seal or valve.'
+      ],
+      [
+        'q' => 'How quickly can a technician fix a leaking dishwasher in Toronto and the GTA?',
+        'a' => 'We are available daily for prompt dispatch with flexible same-day appointment scheduling across Toronto and the GTA. Our service vans carry genuine quality door gaskets, inlet valves, and drain pumps to complete most leak repairs in a single visit.'
+      ],
+      [
+        'q' => 'Do you charge a diagnostic fee if I proceed with the dishwasher repair?',
+        'a' => 'Our diagnostic service call fee is completely waived when you proceed with the repair. You receive a transparent, upfront written quote before any repair begins, backed by a comprehensive written warranty on parts and labour.'
+      ]
+    ],
+    'content_html' => <<<HTML
+<div class="space-y-8 text-slate-700 leading-relaxed text-base sm:text-lg">
+
+  <!-- Introduction -->
+  <div class="space-y-4">
+    <p class="text-lg sm:text-xl text-slate-800 font-normal leading-relaxed">
+      Spotting a puddle spreading across your kitchen floor mid-cycle is frustrating—especially when you have hardwood, engineered flooring, or finished basement ceilings directly below.
+    </p>
+
+    <p>
+      Because modern dishwashers pump hot, pressurized water through dozens of hidden hoses and seals, even a minor component failure can release litres of water onto your floor in minutes. Understanding what causes a leak helps you act quickly to protect your kitchen and book the right <a href="../services/dishwasher-repair" class="text-brandBlue font-semibold hover:underline">dishwasher repair service</a>.
+    </p>
+  </div>
+
+  <!-- Immediate Safety Steps -->
+  <div class="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-5 sm:p-6 space-y-3">
+    <h3 class="text-lg font-heading font-bold text-slate-900 flex items-center gap-2">
+      <span class="w-2.5 h-2.5 rounded-full bg-brandBlue"></span>
+      <span>What to Do Right Away When Your Dishwasher Leaks</span>
+    </h3>
+    <ul class="space-y-2 text-sm sm:text-base text-slate-700">
+      <li class="flex items-start gap-2">
+        <span class="text-brandOrange font-bold font-mono">1.</span>
+        <span><strong>Cancel the cycle:</strong> Press and hold the Cancel or Drain button to stop water circulation right away.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-brandOrange font-bold font-mono">2.</span>
+        <span><strong>Cut power at the breaker:</strong> Switch off the dedicated dishwasher breaker in your electrical panel—never reach under a wet appliance while it is energized.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-brandOrange font-bold font-mono">3.</span>
+        <span><strong>Close the water supply valve:</strong> Turn the hot water shut-off valve under your kitchen sink clockwise to stop fresh water from entering the unit.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-brandOrange font-bold font-mono">4.</span>
+        <span><strong>Mop up standing water:</strong> Place dry towels along the toe-kick and cabinetry edges to protect your subfloor until a technician arrives.</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Common Causes -->
+  <div class="space-y-5">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 tracking-tight">
+      5 Common Reasons a Dishwasher Leaks Onto the Floor
+    </h2>
+
+    <div class="space-y-4">
+      <div>
+        <h3 class="text-lg sm:text-xl font-heading font-bold text-slate-900">
+          1. Worn Door Gasket or Lower Door Seal
+        </h3>
+        <p class="mt-1 text-sm sm:text-base">
+          Repeated exposure to hot water and detergent gradually hardens, cracks, or flattens the rubber perimeter gasket and lower door sweep. When the seal loses elasticity, pressurized water from the lower spray arm pushes past the door frame and drips onto your floor.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg sm:text-xl font-heading font-bold text-slate-900">
+          2. Failing Water Inlet Valve
+        </h3>
+        <p class="mt-1 text-sm sm:text-base">
+          The electric water inlet valve opens to fill the tub and snaps shut once the cycle reaches the proper level. If mineral scale or a worn solenoid prevents the valve from sealing fully, water continues seeping into the tub—even when the dishwasher is off—until it overflows onto the floor.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg sm:text-xl font-heading font-bold text-slate-900">
+          3. Cracked Circulation Pump or Sump Seal
+        </h3>
+        <p class="mt-1 text-sm sm:text-base">
+          Beneath the tub sits the main circulation motor and sump assembly that drives water through the spray arms. When the shaft seal or rubber housing O-ring deteriorates, pressurized water drips directly into the lower pan and spreads out from under the machine.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg sm:text-xl font-heading font-bold text-slate-900">
+          4. Stuck Float Switch or Overfilling Sensor
+        </h3>
+        <p class="mt-1 text-sm sm:text-base">
+          Your dishwasher relies on a mechanical float dome or pressure sensor to tell the control board when to stop filling. Food debris or grease buildup can jam the float switch in the down position, causing the tub to overfill and spill over the front lip.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg sm:text-xl font-heading font-bold text-slate-900">
+          5. Split Drain Hose or Loose Clamp Under the Tub
+        </h3>
+        <p class="mt-1 text-sm sm:text-base">
+          Corrugated drain hoses flex slightly every time the drain pump engages. Over time, vibration and heat can crack the plastic hose or loosen a factory clamp, sending dirty wash water onto the floor during the drain phase.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Professional Diagnosis Matters -->
+  <div class="space-y-4">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 tracking-tight">
+      Why You Should Leave Dishwasher Leak Diagnostics to a Pro
+    </h2>
+
+    <p class="text-sm sm:text-base">
+      Tracking down a dishwasher leak often requires pulling the built-in unit from its cabinetry bay, elevating it safely, and running live fill-and-drain tests while inspecting the underside. Because 120-volt wiring, heating elements, and plumbing lines sit inches apart beneath the tub, guessing or disassembling internal seals yourself carries real flood and electrical shock hazards.
+    </p>
+
+    <p class="text-sm sm:text-base">
+      Our certified technicians test the inlet valve, circulation pump seals, float switch, and drain lines with precision diagnostic tools. We replace failing components using genuine quality parts, give you transparent, upfront written quotes before any repair begins, and waive the diagnostic service call fee completely when you proceed with the repair. Every job is backed by our comprehensive written warranty on parts and labour.
+    </p>
+  </div>
+
+  <!-- Callout Box -->
+  <div class="bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/30 rounded-2xl p-6 sm:p-7 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4 shadow-2xs">
+    <div>
+      <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase tracking-wider bg-brandOrange text-white mb-2">
+        Same-Day GTA Dispatch
+      </span>
+      <h3 class="text-xl sm:text-2xl font-heading font-extrabold text-slate-900 leading-tight">
+        Dishwasher Leaking on Your Floor?
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-lg">
+        Protect your kitchen flooring. Our technicians diagnose and fix dishwasher leaks on-site—with our diagnostic fee waived when you repair.
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center gap-2.5 w-full sm:w-auto shrink-0">
+      <a href="tel:9057178905" 
+         class="gtm-web-call w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm shadow-md shadow-brandOrange/20 transition-all uppercase tracking-wide cursor-pointer whitespace-nowrap">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+        <span>Call (905) 717-8905</span>
+      </a>
+
+      <a href="../schedule" 
+         class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brandDarkBlue border border-slate-300 font-bold px-5 py-3.5 rounded-xl text-sm shadow-2xs transition-all whitespace-nowrap">
+        <span>Book Online &rarr;</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+HTML
+  ],
+
+  'preparing-kitchen-appliances-winter-holiday-hosting-gta' => [
+    'slug' => 'preparing-kitchen-appliances-winter-holiday-hosting-gta',
+    'title' => 'Preparing Your Kitchen Appliances for Winter & Holiday Hosting in the GTA',
+    'meta_title' => 'Winter Appliance Prep Guide | GTA',
+    'meta_description' => 'Hosting this winter in Toronto or the GTA? Prepare your oven, fridge, dishwasher, and dryer for heavy holiday loads and prevent sudden breakdowns.',
+    'primary_keyword' => 'preparing kitchen appliances for winter',
+    'related_keywords' => 'holiday appliance preparation Toronto, winter appliance maintenance GTA, oven not heating before holidays, garage fridge winter cold, appliance repair GTA',
+    'category' => 'Appliance Repair Tips',
+    'category_slug' => 'tips',
+    'service_link' => 'schedule',
+    'date_published' => '2026-12-11',
+    'date_modified' => '2026-12-11',
+    'author' => 'Appliance Repair Knights Certified Technicians',
+    'author_role' => 'Licensed Diagnostic & Field Team',
+    'read_time' => '5 min read',
+    'featured_image' => 'img/winter-holiday-kitchen-appliances-gta.webp',
+    'featured_image_alt' => 'Modern Canadian kitchen with stainless-steel oven, French-door refrigerator, and built-in dishwasher prepared for winter holiday hosting in the GTA',
+    'featured_image_title' => 'Winter & Holiday Kitchen Appliance Prep Guide for GTA Homes',
+    'summary' => "Winter cold snaps and back-to-back holiday dinners put peak strain on your refrigerator, oven, dishwasher, and laundry machines. Here is how Toronto and GTA homeowners can spot early warning signs and keep every appliance running smoothly before guests arrive.",
+    'quick_answer' => "To prepare your appliances for winter and holiday hosting in the GTA, test your oven bake and broil temperatures early, keep refrigerator air vents clear, rinse your dishwasher filter, and keep outdoor dryer vents free of snow and ice. If you notice uneven oven heat, warm fridge compartments, or slow draining, book a certified technician before peak hosting days.",
+    'faqs' => [
+      [
+        'q' => 'Why do ovens and stoves break down so often right before holiday dinners?',
+        'a' => 'High-heat self-cleaning cycles and extended multi-hour roasting push aging thermal fuses, temperature sensors, and bake elements past their limit. Testing your oven ahead of time lets a technician catch weak heating elements or faulty igniters before your dinner schedule is disrupted.'
+      ],
+      [
+        'q' => 'Why does my garage refrigerator stop cooling properly during a Toronto winter?',
+        'a' => 'Standard indoor refrigerators rely on ambient kitchen warmth to trigger the compressor thermostat. When unheated GTA garage temperatures drop near or below 4°C, the compressor stops cycling, allowing freezer food to thaw.'
+      ],
+      [
+        'q' => 'Can snow or ice outside affect my clothes dryer in winter?',
+        'a' => 'Yes, packed snow or frozen condensation can block the exterior dryer vent flap and trap moist, hot air inside the duct. Restricted airflow forces the dryer to overheat, trips thermal cutoffs, and creates a serious lint fire hazard.'
+      ],
+      [
+        'q' => 'What should I avoid doing to my oven right before guests arrive?',
+        'a' => 'Avoid running the high-temperature self-clean cycle right before hosting. Self-cleaning locks the door at extreme heat and frequently blows thermal fuses or damages electronic control boards, leaving you without a working oven.'
+      ],
+      [
+        'q' => 'How quickly can Appliance Repair Knights dispatch a technician during the winter holidays?',
+        'a' => 'We are available daily for prompt dispatch with flexible same-day appointment scheduling across Toronto, Mississauga, Brampton, Vaughan, Markham, Oakville, and the Halton, Peel, and York regions. Our diagnostic service call fee is waived when you proceed with the repair, and every repair includes a comprehensive written warranty on parts and labour.'
+      ]
+    ],
+    'content_html' => <<<HTML
+<div class="space-y-10 text-slate-700 leading-relaxed text-base sm:text-lg">
+
+  <!-- Introduction -->
+  <div class="space-y-5 text-slate-700 leading-relaxed text-base sm:text-lg">
+    <p class="text-lg sm:text-xl text-slate-800 font-normal leading-relaxed">
+      Winter in Toronto and the Greater Toronto Area brings two major tests for household appliances: freezing outdoor temperatures and back-to-back holiday hosting.
+    </p>
+
+    <p>
+      From packed refrigerators and marathon roasting sessions to double loads of dishes and guest bedding, December pushes kitchen and laundry machines harder than any other time of year. Catching subtle warning signs early helps you avoid an unexpected breakdown right when guests arrive in your neighbourhood.
+    </p>
+  </div>
+
+  <!-- E-E-A-T Field Experience Callout -->
+  <section id="what-gta-technicians-see" class="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-6 sm:p-7 space-y-4 scroll-mt-24">
+    <h2 class="text-xl sm:text-2xl font-heading font-bold text-slate-900 flex items-center gap-2.5">
+      <span class="w-2.5 h-2.5 rounded-full bg-brandBlue flex-shrink-0"></span>
+      <span>What Our GTA Technicians See Most Every December</span>
+    </h2>
+    <p>
+      Across Toronto, Mississauga, Brampton, Vaughan, Markham, Oakville, and nearby communities from Hamilton to Oshawa and Barrie, our field team responds to the same preventable winter emergencies every holiday season: ovens shutting down mid-roast after a pre-party self-clean cycle, garage freezers thawing during sub-zero cold snaps, and dryers tripping thermal cutoffs behind snow-packed exterior vents. A quick pre-hosting check helps you catch these warning signs early.
+    </p>
+  </section>
+
+  <!-- Quick-Check Summary Table (Featured Snippet & Scannability) -->
+  <section id="winter-appliance-quick-check" class="space-y-5 mt-12 pt-8 border-t border-slate-200 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-bold text-slate-900 tracking-tight">
+      Winter &amp; Holiday Appliance Quick-Check Guide
+    </h2>
+    <div class="overflow-x-auto rounded-2xl border border-slate-200">
+      <table class="w-full text-left border-collapse text-sm sm:text-base">
+        <thead class="bg-slate-100 text-slate-900 font-heading">
+          <tr>
+            <th class="p-3.5 font-bold border-b border-slate-200">Appliance</th>
+            <th class="p-3.5 font-bold border-b border-slate-200">Safe Pre-Hosting Check</th>
+            <th class="p-3.5 font-bold border-b border-slate-200">Red Flag Warning Sign</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 bg-white">
+          <tr>
+            <td class="p-3.5 font-semibold text-slate-900">Oven &amp; Range</td>
+            <td class="p-3.5">Test bake at 350&deg;F early; skip self-clean</td>
+            <td class="p-3.5">Slow preheat, uneven baking, gas odour</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-semibold text-slate-900">Fridge &amp; Freezer</td>
+            <td class="p-3.5">Keep internal air vents clear; check door seals</td>
+            <td class="p-3.5">Warm fresh-food shelf, frost buildup, loud hum</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-semibold text-slate-900">Dishwasher</td>
+            <td class="p-3.5">Rinse bottom mesh filter; check spray arm spin</td>
+            <td class="p-3.5">Standing water, gurgling drain, floor dampness</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-semibold text-slate-900">Dryer &amp; Vent</td>
+            <td class="p-3.5">Clear snow/ice from outside exhaust hood</td>
+            <td class="p-3.5">Clothes take two cycles, hot cabinet, burnt odour</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Appliance Checklist -->
+  <section id="pre-hosting-appliance-checklist" class="space-y-8 mt-12 pt-8 border-t border-slate-200 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-bold text-slate-900 tracking-tight">
+      How to Check Each Appliance Before Holiday Guests Arrive
+    </h2>
+
+    <div class="space-y-8">
+      <div class="space-y-4">
+        <h3 class="text-xl sm:text-2xl font-heading font-bold text-slate-900">
+          1. Is Your Oven Ready for Multi-Hour Holiday Roasting?
+        </h3>
+        <p>
+          Preheat your oven to 350&deg;F and confirm it reaches temperature smoothly without endless clicking or an unburned gas odour. Most importantly, skip the high-temperature self-cleaning cycle right before hosting—extreme heat frequently blows thermal fuses and locks the oven door shut.
+        </p>
+        <ul class="list-disc pl-6 space-y-2.5 text-slate-700 leading-relaxed">
+          <li><strong>Watch for:</strong> Slow preheating, scorched edges on baked goods, or a tripped breaker.</li>
+          <li><strong>Why it matters:</strong> Weak bake elements, worn gas igniters, and drifting temperature sensors often fail completely under heavy holiday use. Book <a href="../services/stove-repair" class="text-brandBlue font-semibold hover:underline">professional stove and oven repair</a> before cooking begins.</li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-xl sm:text-2xl font-heading font-bold text-slate-900">
+          2. Will Your Fridge &amp; Garage Freezer Handle Extra Groceries?
+        </h3>
+        <p>
+          Holiday groceries fill every shelf, which can block internal air vents between the freezer and fresh-food compartment. Keep vents clear so cold air circulates evenly, and check that rubber door gaskets seal tightly without frost buildup along the edges.
+        </p>
+        <ul class="list-disc pl-6 space-y-2.5 text-slate-700 leading-relaxed">
+          <li><strong>Watch for:</strong> Soft ice cream, warm spots on top shelves, or frost along the back freezer wall.</li>
+          <li><strong>Garage fridge alert:</strong> When unheated GTA garage temperatures drop near or below 4&deg;C, standard thermostats stop triggering the compressor—causing frozen food to thaw. Schedule a <a href="../services/fridge-repair" class="text-brandBlue font-semibold hover:underline">refrigerator repair check</a> if temperatures drift.</li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-xl sm:text-2xl font-heading font-bold text-slate-900">
+          3. Can Your Dishwasher Keep Up With Double Loads?
+        </h3>
+        <p>
+          Before running back-to-back cycles, twist out and rinse the removable mesh filter at the bottom of the tub so grease and food scraps do not choke the drain pump. Make sure spray arms spin freely without hitting tall serving platters.
+        </p>
+        <ul class="list-disc pl-6 space-y-2.5 text-slate-700 leading-relaxed">
+          <li><strong>Watch for:</strong> Gurgling drain noises, standing water after a cycle, or dampness along the cabinetry toe-kick.</li>
+          <li><strong>Why it matters:</strong> A worn door gasket or blocked drain pump can flood hardwood kitchen floors during a dinner party. Book <a href="../services/dishwasher-repair" class="text-brandBlue font-semibold hover:underline">prompt dishwasher repair</a> at the first sign of a leak or slow drain.</li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-xl sm:text-2xl font-heading font-bold text-slate-900">
+          4. Is Your Exterior Dryer Vent Clear of Winter Snow and Ice?
+        </h3>
+        <p>
+          Extra guest towels and bedding mean heavier laundry loads, while Southern Ontario snowstorms and freezing rain can pack ice around your exterior exhaust hood. When outdoor flaps freeze shut, hot, moist air backs up into the dryer cabinet.
+        </p>
+        <ul class="list-disc pl-6 space-y-2.5 text-slate-700 leading-relaxed">
+          <li><strong>Watch for:</strong> Clothes taking two cycles to dry, an unusually hot laundry room, or a faint burning odour.</li>
+          <li><strong>Why it matters:</strong> Blocked airflow trips thermal safety cutoffs and creates a serious lint fire risk. If your <a href="../services/dryer-repair" class="text-brandBlue font-semibold hover:underline">dryer overheats or stops heating</a>, turn it off and call a technician.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Call Early -->
+  <section id="why-call-early" class="bg-slate-50 border border-slate-200/90 rounded-2xl p-6 sm:p-7 space-y-4 scroll-mt-24">
+    <h2 class="text-xl sm:text-2xl font-heading font-bold text-slate-900">
+      Spot a Red Flag? Do Not Risk a DIY Tear-Down Before Guests Arrive
+    </h2>
+    <p>
+      Modern kitchen appliances combine high-voltage 240V circuits, gas lines, and sensitive electronic control boards. Attempting internal disassembly yourself can turn a minor sensor or seal issue into a major electrical hazard, gas leak, or floor flood right before a family gathering.
+    </p>
+    <p>
+      Our certified technicians are available daily for prompt dispatch across Toronto, <a href="../locations/hamilton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Hamilton</a>, <a href="../locations/oshawa-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oshawa</a>, <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/milton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Milton</a>, <a href="../locations/barrie-appliance-repair" class="text-brandBlue font-semibold hover:underline">Barrie</a>, and the Halton, Peel, and York regions with flexible same-day appointment scheduling. We provide transparent, upfront written quotes before any repair begins, waive our diagnostic service call fee completely when you proceed with the repair, and use genuine quality parts backed by a comprehensive written warranty on parts and labour.
+    </p>
+  </section>
+
+  <!-- Callout Box -->
+  <div class="bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/30 rounded-2xl p-6 sm:p-7 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4 shadow-2xs">
+    <div>
+      <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase tracking-wider bg-brandOrange text-white mb-2">
+        Same-Day GTA Dispatch
+      </span>
+      <h3 class="text-xl sm:text-2xl font-heading font-extrabold text-slate-900 leading-tight">
+        Need an Appliance Checked Before Hosting?
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-lg">
+        Keep your winter gatherings stress-free. Call our certified GTA team for fast on-site diagnostics—with our diagnostic fee waived when you repair.
       </p>
     </div>
 

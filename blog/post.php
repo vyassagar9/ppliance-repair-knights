@@ -7,8 +7,10 @@
 
 require_once __DIR__ . '/../config.php';
 
-// Load master blog dataset
-$all_posts = require __DIR__ . '/blog-data.php';
+// Load master blog dataset (exclude drafts)
+$all_posts = array_filter(require __DIR__ . '/blog-data.php', function ($p) {
+    return ($p['status'] ?? 'published') !== 'draft';
+});
 
 // Get and sanitize requested slug
 $raw_slug = isset($_GET['slug']) ? strtolower(trim($_GET['slug'])) : '';

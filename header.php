@@ -165,70 +165,123 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   </div>
 
-  <!-- Mobile Nav Menu (Collapsible) -->
-  <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-brandBorder px-4 pt-3 pb-6 space-y-3">
-    <a href="<?php echo $base_url ? $base_url : './'; ?>" class="block font-bold text-brandBlue">Home</a>
-    
-    <div class="pl-2 space-y-1.5 border-l-2 border-brandOrange/30 my-2">
-      <span class="text-xs uppercase text-slate-400 font-bold tracking-wider">Services</span>
-      <a href="<?php echo $base_url; ?>services" class="block text-sm font-bold text-brandOrange">All Repair Services &rarr;</a>
-      <a href="<?php echo $base_url; ?>services/fridge-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Refrigerator Repair</a>
-      <a href="<?php echo $base_url; ?>services/washer-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Washing Machine Repair</a>
-      <a href="<?php echo $base_url; ?>services/coffee-machine-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Coffee Machine Repair</a>
-      <a href="<?php echo $base_url; ?>services/dishwasher-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Dishwasher Repair</a>
-      <a href="<?php echo $base_url; ?>services/dryer-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Dryer Repair</a>
-      <a href="<?php echo $base_url; ?>services/stove-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Oven &amp; Stove Repair</a>
-      <a href="<?php echo $base_url; ?>services/microwave-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Microwave Repair</a>
-    </div>
-
-    <div class="pl-2 space-y-1.5 border-l-2 border-brandBlue/30 my-2">
-      <span class="text-xs uppercase text-slate-400 font-bold tracking-wider">Service Areas</span>
-      <a href="<?php echo $base_url; ?>locations" class="block text-sm font-bold text-brandOrange">All Service Areas &amp; Locations &rarr;</a>
+  <!-- Mobile Nav Menu (Collapsible & Scrollable) -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-brandBorder shadow-xl px-4 pt-2 pb-5 max-h-[calc(100dvh-115px)] overflow-y-auto overscroll-contain">
+    <div class="divide-y divide-slate-100">
+      <a href="<?php echo $base_url ? $base_url : './'; ?>" class="flex items-center justify-between py-3 font-bold text-brandBlue">
+        <span>Home</span>
+      </a>
       
-      <!-- Top Mobile Locations -->
-      <a href="<?php echo $base_url; ?>locations/toronto-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Toronto</a>
-      <a href="<?php echo $base_url; ?>locations/mississauga-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Mississauga</a>
-      <a href="<?php echo $base_url; ?>locations/brampton-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Brampton</a>
-      <a href="<?php echo $base_url; ?>locations/caledon-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Caledon</a>
-      <a href="<?php echo $base_url; ?>locations/vaughan-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Vaughan</a>
-      <a href="<?php echo $base_url; ?>locations/markham-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Markham</a>
-      <a href="<?php echo $base_url; ?>locations/oakville-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Oakville</a>
-      <a href="<?php echo $base_url; ?>locations/scarborough-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Scarborough</a>
+      <!-- Mobile Services Accordion -->
+      <details name="mobile-nav" class="group py-1.5">
+        <summary class="flex items-center justify-between cursor-pointer list-none [&::-webkit-details-marker]:hidden font-semibold text-slate-800 hover:text-brandOrange py-2 min-h-[44px]">
+          <span class="flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brandOrange"></span>
+            <span>Services</span>
+            <span class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded-full">7</span>
+          </span>
+          <svg class="w-4 h-4 text-slate-400 transition-transform duration-200 group-open:rotate-180 group-open:text-brandOrange" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </summary>
+        <div class="mt-1 mb-2 pl-3.5 pr-2 py-2 bg-slate-50/80 rounded-xl border border-slate-100 space-y-1">
+          <a href="<?php echo $base_url; ?>services" class="block py-1.5 text-sm font-bold text-brandOrange">All Repair Services &rarr;</a>
+          <a href="<?php echo $base_url; ?>services/fridge-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Refrigerator Repair</a>
+          <a href="<?php echo $base_url; ?>services/washer-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Washing Machine Repair</a>
+          <a href="<?php echo $base_url; ?>services/coffee-machine-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Coffee Machine Repair</a>
+          <a href="<?php echo $base_url; ?>services/dishwasher-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Dishwasher Repair</a>
+          <a href="<?php echo $base_url; ?>services/dryer-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Dryer Repair</a>
+          <a href="<?php echo $base_url; ?>services/stove-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Oven &amp; Stove Repair</a>
+          <a href="<?php echo $base_url; ?>services/microwave-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Microwave Repair</a>
+        </div>
+      </details>
 
-      <button type="button" id="mobile-more-loc-btn" onclick="toggleMobileLocations()" class="text-xs font-bold text-brandOrange hover:underline pt-1 flex items-center gap-1">
-        <span>+ More Locations...</span>
-      </button>
+      <!-- Mobile Service Areas Accordion -->
+      <details name="mobile-nav" class="group py-1.5">
+        <summary class="flex items-center justify-between cursor-pointer list-none [&::-webkit-details-marker]:hidden font-semibold text-slate-800 hover:text-brandOrange py-2 min-h-[44px]">
+          <span class="flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brandBlue"></span>
+            <span>Service Areas</span>
+            <span class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded-full">20+</span>
+          </span>
+          <svg class="w-4 h-4 text-slate-400 transition-transform duration-200 group-open:rotate-180 group-open:text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </summary>
+        <div class="mt-1 mb-2 pl-3.5 pr-2 py-2 bg-slate-50/80 rounded-xl border border-slate-100 space-y-1">
+          <a href="<?php echo $base_url; ?>locations" class="block py-1.5 text-sm font-bold text-brandOrange">All Service Areas &amp; Locations &rarr;</a>
+          
+          <!-- Top Mobile Locations -->
+          <div class="grid grid-cols-2 gap-x-2">
+            <a href="<?php echo $base_url; ?>locations/toronto-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Toronto</a>
+            <a href="<?php echo $base_url; ?>locations/mississauga-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Mississauga</a>
+            <a href="<?php echo $base_url; ?>locations/brampton-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Brampton</a>
+            <a href="<?php echo $base_url; ?>locations/caledon-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Caledon</a>
+            <a href="<?php echo $base_url; ?>locations/vaughan-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Vaughan</a>
+            <a href="<?php echo $base_url; ?>locations/markham-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Markham</a>
+            <a href="<?php echo $base_url; ?>locations/oakville-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Oakville</a>
+            <a href="<?php echo $base_url; ?>locations/scarborough-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Scarborough</a>
+          </div>
 
-      <div id="mobile-more-loc-list" class="hidden space-y-1.5 pt-1 border-t border-slate-100">
-        <a href="<?php echo $base_url; ?>locations/richmond-hill-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Richmond Hill</a>
-        <a href="<?php echo $base_url; ?>locations/burlington-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Burlington</a>
-        <a href="<?php echo $base_url; ?>locations/hamilton-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Hamilton</a>
-        <a href="<?php echo $base_url; ?>locations/kitchener-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Kitchener</a>
-        <a href="<?php echo $base_url; ?>locations/waterloo-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Waterloo</a>
-        <a href="<?php echo $base_url; ?>locations/cambridge-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Cambridge</a>
-        <a href="<?php echo $base_url; ?>locations/guelph-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Guelph</a>
-        <a href="<?php echo $base_url; ?>locations/milton-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Milton</a>
-        <a href="<?php echo $base_url; ?>locations/barrie-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Barrie</a>
-        <a href="<?php echo $base_url; ?>locations/ajax-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Ajax</a>
-        <a href="<?php echo $base_url; ?>locations/pickering-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Pickering</a>
-        <a href="<?php echo $base_url; ?>locations/oshawa-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Oshawa</a>
-      </div>
+          <button type="button" id="mobile-more-loc-btn" onclick="toggleMobileLocations()" class="text-xs font-bold text-brandOrange hover:underline pt-1.5 pb-1 flex items-center gap-1">
+            <span>+ More Locations...</span>
+          </button>
+
+          <div id="mobile-more-loc-list" class="hidden grid grid-cols-2 gap-x-2 pt-1.5 border-t border-slate-200/70">
+            <a href="<?php echo $base_url; ?>locations/richmond-hill-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Richmond Hill</a>
+            <a href="<?php echo $base_url; ?>locations/burlington-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Burlington</a>
+            <a href="<?php echo $base_url; ?>locations/hamilton-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Hamilton</a>
+            <a href="<?php echo $base_url; ?>locations/kitchener-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Kitchener</a>
+            <a href="<?php echo $base_url; ?>locations/waterloo-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Waterloo</a>
+            <a href="<?php echo $base_url; ?>locations/cambridge-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Cambridge</a>
+            <a href="<?php echo $base_url; ?>locations/guelph-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Guelph</a>
+            <a href="<?php echo $base_url; ?>locations/milton-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Milton</a>
+            <a href="<?php echo $base_url; ?>locations/barrie-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Barrie</a>
+            <a href="<?php echo $base_url; ?>locations/ajax-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Ajax</a>
+            <a href="<?php echo $base_url; ?>locations/pickering-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Pickering</a>
+            <a href="<?php echo $base_url; ?>locations/oshawa-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Oshawa</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Mobile Brands Accordion -->
+      <details name="mobile-nav" class="group py-1.5">
+        <summary class="flex items-center justify-between cursor-pointer list-none [&::-webkit-details-marker]:hidden font-semibold text-slate-800 hover:text-brandOrange py-2 min-h-[44px]">
+          <span class="flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-emerald-500"></span>
+            <span>Brands</span>
+            <span class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded-full">6</span>
+          </span>
+          <svg class="w-4 h-4 text-slate-400 transition-transform duration-200 group-open:rotate-180 group-open:text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </summary>
+        <div class="mt-1 mb-2 pl-3.5 pr-2 py-2 bg-slate-50/80 rounded-xl border border-slate-100 space-y-1">
+          <a href="<?php echo $base_url; ?>brands" class="block py-1.5 text-sm font-bold text-brandOrange">All Major Brands &rarr;</a>
+          <a href="<?php echo $base_url; ?>brands/samsung-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Samsung Appliance Repair</a>
+          <a href="<?php echo $base_url; ?>brands/lg-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">LG Appliance Repair</a>
+          <a href="<?php echo $base_url; ?>brands/bosch-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Bosch Appliance Repair</a>
+          <a href="<?php echo $base_url; ?>brands/whirlpool-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">Whirlpool Appliance Repair</a>
+          <a href="<?php echo $base_url; ?>brands/ge-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">GE Appliance Repair</a>
+          <a href="<?php echo $base_url; ?>brands/kitchenaid-appliance-repair" class="block py-1.5 text-sm text-slate-700 hover:text-brandOrange">KitchenAid Appliance Repair</a>
+        </div>
+      </details>
+
+      <a href="<?php echo $base_url; ?>blog" class="flex items-center py-3 font-medium text-slate-700 hover:text-brandOrange min-h-[44px]">Blog &amp; Guides</a>
+      <a href="<?php echo $base_url; ?>about" class="flex items-center py-3 font-medium text-slate-700 hover:text-brandOrange min-h-[44px]">About Us</a>
+      <a href="<?php echo $base_url; ?>contact" class="flex items-center py-3 font-medium text-slate-700 hover:text-brandOrange min-h-[44px]">Contact</a>
     </div>
 
-    <!-- Mobile Brands Section -->
-    <div class="pl-2 space-y-1.5 border-l-2 border-emerald-500/40 my-2">
-      <span class="text-xs uppercase text-slate-400 font-bold tracking-wider">Brands</span>
-      <a href="<?php echo $base_url; ?>brands" class="block text-sm font-bold text-brandOrange">All Major Brands &rarr;</a>
-      <a href="<?php echo $base_url; ?>brands/samsung-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Samsung Appliance Repair</a>
-      <a href="<?php echo $base_url; ?>brands/lg-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">LG Appliance Repair</a>
-      <a href="<?php echo $base_url; ?>brands/bosch-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Bosch Appliance Repair</a>
-      <a href="<?php echo $base_url; ?>brands/whirlpool-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">Whirlpool Appliance Repair</a>
-      <a href="<?php echo $base_url; ?>brands/ge-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">GE Appliance Repair</a>
-      <a href="<?php echo $base_url; ?>brands/kitchenaid-appliance-repair" class="block text-sm text-slate-700 hover:text-brandOrange">KitchenAid Appliance Repair</a>
+    <div class="pt-3 mt-1 border-t border-slate-200 grid grid-cols-2 gap-2.5 sm:hidden">
+      <a href="tel:9057178905" class="gtm-web-call flex items-center justify-center gap-1.5 bg-brandBlue hover:bg-brandDarkBlue text-white font-bold px-3 py-3 rounded-xl text-xs shadow-sm">
+        <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+        <span>Call Now</span>
+      </a>
+      <a href="<?php echo $base_url; ?>schedule" class="gtm-web-lead-header flex items-center justify-center bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-3 py-3 rounded-xl text-xs shadow-md uppercase tracking-wide">
+        Book Online &rarr;
+      </a>
     </div>
-
-    <a href="<?php echo $base_url; ?>blog" class="block font-medium text-slate-700 hover:text-brandOrange">Blog &amp; Guides</a>
-    <a href="<?php echo $base_url; ?>about" class="block font-medium text-slate-700 hover:text-brandOrange">About Us</a>
-    <a href="<?php echo $base_url; ?>contact" class="block font-medium text-slate-700 hover:text-brandOrange">Contact</a>
   </div>
 </header>
