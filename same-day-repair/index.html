@@ -124,6 +124,15 @@
     })();
   </script>
   <style>
+    /* Offset anchor scroll position so sticky topbar + header never cover section headings */
+    html {
+      scroll-padding-top: 140px;
+    }
+    @media (min-width: 768px) {
+      html {
+        scroll-padding-top: 116px;
+      }
+    }
     html.hide-six-services #all-six-services {
       display: none !important;
     }
@@ -469,6 +478,32 @@
     }
     .mobile-subheader-call:hover {
       background-color: #E05E00;
+    }
+    @keyframes subtlePhonePulse {
+      0%, 100% {
+        transform: rotate(0deg) scale(1);
+      }
+      12% {
+        transform: rotate(-10deg) scale(1.08);
+      }
+      24% {
+        transform: rotate(10deg) scale(1.08);
+      }
+      36% {
+        transform: rotate(-6deg) scale(1.04);
+      }
+      48% {
+        transform: rotate(0deg) scale(1);
+      }
+    }
+    .mobile-subheader-call svg {
+      animation: subtlePhonePulse 2.4s ease-in-out infinite;
+      transform-origin: center;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mobile-subheader-call svg {
+        animation: none;
+      }
     }
     .mobile-subheader-call-label {
       display: block;
@@ -1612,6 +1647,7 @@
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-brandOrange selection:text-white">
 
   <!-- TOP DISPATCH ANNOUNCEMENT BAR (FULL WIDTH ROTATING MICRO-CTA SLIDER) -->
+  <div class="sticky top-0 z-50">
   <aside
     class="bg-brandDarkBlue text-white text-[11px] sm:text-xs py-1.5 px-3 sm:px-4 border-b border-brandBlue/30 relative overflow-hidden">
     <div class="max-w-7xl mx-auto flex items-center justify-center h-5">
@@ -1638,7 +1674,7 @@
   </aside>
 
   <!-- CLEAN MINIMAL HEADER (MATCHING CLIENT REFERENCE) -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brandBorder shadow-sm">
+  <header class="bg-white/95 backdrop-blur-md border-b border-brandBorder shadow-sm">
     <div id="site-header-bar" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex justify-between items-center" style="min-height: 68px;">
       <!-- Brand Logo -->
       <a href="./" class="flex items-center gap-2 focus:outline-none flex-shrink-0"
@@ -1650,30 +1686,13 @@
         </picture>
       </a>
 
-      <!-- Desktop Main Navigation Menu (>= 1024px) -->
+      <!-- Desktop One-Page Anchor Navigation (>= 1024px) -->
       <nav class="desktop-header-nav" aria-label="Main Navigation">
-        <div class="nav-dropdown-wrap" id="desktop-services-dropdown">
-          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false"
-            onclick="var p=this.parentElement; p.classList.toggle('is-open'); this.setAttribute('aria-expanded', p.classList.contains('is-open'));">
-            <span>Repair Service</span>
-            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="nav-dropdown-menu" role="menu">
-            <a href="./" role="menuitem">All Appliance Repair</a>
-            <a href="refrigerator-repair" role="menuitem">Refrigerator Repair</a>
-            <a href="stove-repair" role="menuitem">Stove &amp; Oven Repair</a>
-            <a href="washer-repair" role="menuitem">Washer Repair</a>
-            <a href="dryer-repair" role="menuitem">Dryer Repair</a>
-            <a href="dishwasher-repair" role="menuitem">Dishwasher Repair</a>
-            <a href="microwave-repair" role="menuitem">Microwave Repair</a>
-          </div>
-        </div>
-        <a href="#why-choose-us">About</a>
-        <a href="#service-areas">Service Areas</a>
+        <a href="#about-service">Services</a>
+        <a href="#why-choose-us">Why Choose Us</a>
         <a href="#reviews">Reviews</a>
-        <a href="#bottom-book-banner">Contact</a>
+        <a href="#brands">Brands</a>
+        <a href="#service-areas">Service Areas</a>
       </nav>
 
       <!-- Mobile Hamburger Menu Toggle (< 1024px) -->
@@ -1703,26 +1722,25 @@
 
     <!-- Mobile Menu Drawer (< 1024px) -->
     <div id="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
-      <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Repair Services</div>
-      <div class="mobile-nav-grid mb-3">
-        <a href="refrigerator-repair" class="mobile-nav-link">Refrigerator Repair</a>
-        <a href="stove-repair" class="mobile-nav-link">Stove &amp; Oven Repair</a>
-        <a href="washer-repair" class="mobile-nav-link">Washer Repair</a>
-        <a href="dryer-repair" class="mobile-nav-link">Dryer Repair</a>
-        <a href="dishwasher-repair" class="mobile-nav-link">Dishwasher Repair</a>
-        <a href="microwave-repair" class="mobile-nav-link">Microwave Repair</a>
-      </div>
-      <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Quick Links</div>
       <div class="mobile-nav-grid">
-        <a href="#why-choose-us" class="mobile-nav-link" onclick="toggleMobileMenu()">About</a>
-        <a href="#service-areas" class="mobile-nav-link" onclick="toggleMobileMenu()">Service Areas</a>
+        <a href="#about-service" class="mobile-nav-link" onclick="toggleMobileMenu()">Services</a>
+        <a href="#why-choose-us" class="mobile-nav-link" onclick="toggleMobileMenu()">Why Choose Us</a>
         <a href="#reviews" class="mobile-nav-link" onclick="toggleMobileMenu()">Reviews</a>
-        <a href="#bottom-book-banner" class="mobile-nav-link" onclick="toggleMobileMenu()">Contact</a>
+        <a href="#brands" class="mobile-nav-link" onclick="toggleMobileMenu()">Brands</a>
+        <a href="#service-areas" class="mobile-nav-link" onclick="toggleMobileMenu()">Service Areas</a>
+        <a href="#ppc-quote-modal" class="mobile-nav-link" style="background-color: #0F4C81; border-color: #0F4C81; color: #ffffff; text-align: center;" onclick="toggleMobileMenu(); openLeadModal(); return false;">Book Now</a>
       </div>
     </div>
 
     <!-- Mobile 2-Button Subheader Action Bar (< 768px) -->
     <div class="mobile-subheader-cta">
+      <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="mobile-subheader-book">
+        <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+        <span>Book An Appointment</span>
+      </a>
       <a href="tel:+19057178905"
         class="gtm-ppc-call gtm-ppc-call-header mobile-subheader-call">
         <svg class="w-5 h-5 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
@@ -1734,18 +1752,12 @@
           <span class="mobile-subheader-call-num">905-717-8905</span>
         </div>
       </a>
-      <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="mobile-subheader-book">
-        <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round"
-            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-        </svg>
-        <span>Book An Appointment</span>
-      </a>
       <span class="mobile-subheader-center-badge" aria-hidden="true">
         <img src="../img/apple-touch-icon.png" alt="" width="30" height="30">
       </span>
     </div>
   </header>
+  </div>
 
   <main>
     <!-- 1. HERO SECTION: 2-COLUMN FRAMED PRODUCT + RIGHT EDITORIAL COPY (REFERENCE STRUCTURE) -->
@@ -1755,6 +1767,15 @@
         <!-- APPLIANCE REPAIR HERO VIEW (6-Appliance Showcase) -->
         <div id="hero-appliance-view">
           <div class="text-center max-w-4xl mx-auto mb-5 sm:mb-7">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 mb-3">
+              <span class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+                SAME-DAY SERVICE
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+                <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>5.0 Verified Local Reviews</span>
+              </span>
+            </div>
             <h1 id="hero-appliance-title"
               class="text-[28px] sm:text-4xl lg:text-[42px] font-heading font-extrabold text-slate-900 uppercase tracking-tight leading-[1.15]">
               SAME-DAY, RELIABLE APPLIANCE REPAIR
@@ -1918,10 +1939,16 @@
 
           <!-- Right Column: Badge, Uppercase H1, Diamond Areas, Dual Buttons, Licensed Subheading & Paragraph -->
           <div id="hero-typography-col" class="order-2 lg:order-2 flex flex-col items-center lg:items-start text-center lg:text-left">
-            <span id="hero-service-badge"
-              class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full mb-3 shadow-xs">
-              SAME-DAY SERVICE
-            </span>
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-3">
+              <span id="hero-service-badge"
+                class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+                SAME-DAY SERVICE
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+                <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>5.0 Verified Local Reviews</span>
+              </span>
+            </div>
             <h1 id="hero-title"
               class="text-[30px] sm:text-4xl lg:text-[42px] font-heading font-extrabold text-slate-900 uppercase tracking-tight leading-[1.15]">
               APPLIANCE REPAIR
@@ -2600,18 +2627,18 @@
     </section>
 
     <!-- 9. BOTTOM CENTERED BOOKING BANNER + DARK DISPATCH STRIP -->
-    <section id="bottom-book-banner" class="py-12 sm:py-16 border-b border-slate-200/80 text-center"
+    <section id="bottom-book-banner" class="py-10 sm:py-16 border-b border-slate-200/80 text-center"
       style="background-color: #f3f5f8; background-image: linear-gradient(135deg, rgba(255,255,255,0.85) 28%, transparent 28%), linear-gradient(225deg, rgba(226,232,240,0.45) 32%, transparent 32%);">
       <div class="max-w-3xl mx-auto px-5 sm:px-6">
         <h2 id="bottom-book-title"
-          class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 uppercase tracking-wide leading-tight mb-4">
+          class="text-xl sm:text-3xl font-heading font-extrabold text-slate-900 uppercase tracking-wide leading-snug sm:leading-tight mb-3 sm:mb-4">
           BOOK YOUR APPLIANCE REPAIR TODAY
         </h2>
         <p id="bottom-book-copy"
-          class="text-xs sm:text-[15px] text-slate-600 leading-relaxed font-normal max-w-2xl mx-auto mb-7">
+          class="text-sm sm:text-[15px] text-slate-600 leading-relaxed font-normal max-w-2xl mx-auto mb-6 sm:mb-7">
           Appliance Repair Knights is your local residential repair specialist, offering prompt, dependable service. Major household appliances never seem to break down at a convenient time — usually right when your family needs them most. Contact us today for fast same-day repair with an upfront written quote.
         </p>
-        <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="ref-book-btn inline-flex">
+        <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="ref-book-btn inline-flex px-6 py-3 text-sm">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
@@ -2621,7 +2648,7 @@
     </section>
 
     <!-- 10. DARK DISPATCH BAR DIRECTLY ABOVE FOOTER -->
-    <section id="footer-dispatch-bar" class="py-4 sm:py-5 border-b border-slate-800/80" style="background-color: #243247;">
+    <section id="footer-dispatch-bar" class="py-5 sm:py-5 border-b border-slate-800/80" style="background-color: #243247;">
       <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div class="ref-book-inner">
 
@@ -2636,19 +2663,19 @@
 
           <!-- 4 Micro CTAs (Direct Line, Dispatch, Warranty, Diagnostic Fee) -->
           <div class="ref-book-regions">
-            <div class="flex flex-wrap items-baseline gap-1.5">
+            <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
               <span class="text-xs font-medium text-slate-400">GTA &amp; Surroundings</span>
               <a href="tel:+19057178905" class="gtm-ppc-call font-heading font-bold text-white hover:text-brandOrange text-sm transition-colors">905-717-8905</a>
             </div>
-            <div class="flex flex-wrap items-baseline gap-1.5">
+            <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
               <span class="text-xs font-medium text-slate-400">Dispatch</span>
               <span class="font-heading font-bold text-white text-sm">Same-Day Service</span>
             </div>
-            <div class="flex flex-wrap items-baseline gap-1.5">
+            <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
               <span class="text-xs font-medium text-slate-400">Parts &amp; Labour</span>
               <span class="font-heading font-bold text-white text-sm">Written Warranty</span>
             </div>
-            <div class="flex flex-wrap items-baseline gap-1.5">
+            <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
               <span class="text-xs font-medium text-slate-400">Diagnostic Fee</span>
               <span class="font-heading font-bold text-white text-sm">Waived w/ Repair</span>
             </div>
