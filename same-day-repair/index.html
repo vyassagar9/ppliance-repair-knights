@@ -2529,7 +2529,7 @@
             </p>
             <div class="text-amber-500 text-base tracking-widest mb-2.5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
             <div id="review-author" class="text-xs sm:text-[13px] transition-opacity duration-150">
-              <strong class="text-slate-900 font-bold">Michael Henderson</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span> <span class="text-slate-500 font-medium">&bull; Washing Machine Repair</span>
+              <strong class="text-slate-900 font-bold">Michael Henderson</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span>
             </div>
 
             <!-- Mobile Prev / Next Buttons -->
@@ -3260,9 +3260,7 @@
       if (!textEl || !authorEl) return;
 
       const rev = reviewsData[curRevIdx];
-      const authorHTML = rev.service
-        ? `<strong class="text-slate-900 font-bold">${rev.author}</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span> <span class="text-slate-500 font-medium">&bull; ${rev.service}</span>`
-        : `<strong class="text-slate-900 font-bold">${rev.author}</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span>`;
+      const authorHTML = `<strong class="text-slate-900 font-bold">${rev.author}</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span>`;
 
       if (smooth) {
         textEl.style.opacity = '0';
