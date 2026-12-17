@@ -301,9 +301,14 @@
     }
     .hero-split-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 2rem;
       align-items: center;
+    }
+    #hero-typography-col,
+    #hero-media-col {
+      min-width: 0;
+      max-width: 100%;
     }
     @media (min-width: 1024px) {
       #about-service {
@@ -505,6 +510,54 @@
         animation: none;
       }
     }
+    @keyframes feeHighlightPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.22);
+      }
+      50% {
+        box-shadow: 0 0 0 4px rgba(255, 107, 0, 0);
+      }
+    }
+    .ppc-fee-highlight {
+      display: inline-block;
+      margin-top: 0.25rem;
+      padding: 0.1rem 0.55rem;
+      font-size: 12.5px;
+      line-height: 1.35;
+      border-radius: 9999px;
+      background-color: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.28);
+      color: #C2410C;
+      font-weight: 700;
+      animation: feeHighlightPulse 2.6s ease-in-out infinite;
+    }
+    @media (min-width: 768px) {
+      .ppc-fee-highlight {
+        margin-top: 0.4rem;
+        padding: 0.15rem 0.7rem;
+        font-size: 13px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ppc-fee-highlight {
+        animation: none;
+      }
+    }
+    @media (max-width: 639px) {
+      .hero-badge-row {
+        flex-wrap: nowrap !important;
+        gap: 0.3rem !important;
+        max-width: 100% !important;
+      }
+      .hero-badge-row > span:first-child {
+        font-size: 9.5px !important;
+        padding: 0.22rem 0.5rem !important;
+        letter-spacing: 0.01em !important;
+      }
+      .hero-badge-row > span:last-child {
+        font-size: 10.5px !important;
+      }
+    }
     .mobile-subheader-call-label {
       display: block;
       font-size: 11px;
@@ -671,7 +724,7 @@
     }
     .hero-trust-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0;
       padding: 0.35rem 0;
     }
@@ -679,11 +732,14 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 0.85rem;
-      padding: 1.1rem 0.75rem;
+      gap: 0.55rem;
+      padding: 0.85rem 0.5rem;
     }
-    .hero-trust-item:not(:last-child) {
-      border-bottom: 1px dashed rgba(255, 255, 255, 0.35);
+    .hero-trust-item:nth-child(odd) {
+      border-right: 1px dashed rgba(255, 255, 255, 0.3);
+    }
+    .hero-trust-item:nth-child(-n+2) {
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
     }
     @media (min-width: 768px) {
       .hero-trust-grid {
@@ -692,20 +748,31 @@
         padding: 1.15rem 0;
       }
       .hero-trust-item {
+        gap: 0.85rem;
         padding: 0.35rem 0.75rem;
       }
-      .hero-trust-item:not(:last-child) {
+      .hero-trust-item:nth-child(-n+2) {
         border-bottom: none;
+      }
+      .hero-trust-item:nth-child(odd) {
+        border-right: none;
+      }
+      .hero-trust-item:not(:last-child) {
         border-right: 1px dashed rgba(255, 255, 255, 0.35);
       }
     }
     .hero-trust-label {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
       line-height: 1.25;
       color: #ffffff;
       text-align: left;
-      min-width: 112px;
+    }
+    @media (min-width: 768px) {
+      .hero-trust-label {
+        font-size: 14px;
+        min-width: 112px;
+      }
     }
 
     /* Google Ads Official Reference Typography Scale (Desktop & Mobile) */
@@ -728,21 +795,50 @@
       }
     }
 
-      /* Hero Centered Image-First Stack on Mobile & Tablet (< 1024px) */
+      /* Ideal Mobile Order (< 1024px): Headline + CTAs -> Image -> Paragraph */
       @media (max-width: 1023px) {
-        #about-service #hero-typography-col {
-          text-align: center !important;
+        #about-service #hero-grid {
+          display: flex !important;
+          flex-direction: column !important;
           align-items: center !important;
-          justify-content: center !important;
+          text-align: center !important;
+          gap: 0 !important;
         }
-        #about-service #hero-title,
-        #about-service #hero-subtitle,
-        #about-service #hero-service-eyebrow,
-        #about-service #hero-service-summary {
+        #about-service #hero-typography-col {
+          display: contents !important;
+        }
+        #about-service .hero-badge-row {
+          order: 1 !important;
+        }
+        #about-service #hero-title {
+          order: 2 !important;
+          text-align: center !important;
+        }
+        #about-service #hero-coffee-brands {
+          order: 3 !important;
+          text-align: center !important;
+        }
+        #about-service #hero-subtitle {
+          order: 4 !important;
           text-align: center !important;
         }
         #about-service .hero-cta-row {
+          order: 5 !important;
           justify-content: center;
+          margin-bottom: 1.25rem !important;
+        }
+        #about-service #hero-media-col {
+          order: 6 !important;
+          width: 100%;
+          margin-bottom: 1.35rem;
+        }
+        #about-service #hero-service-eyebrow {
+          order: 7 !important;
+          text-align: center !important;
+        }
+        #about-service #hero-service-summary {
+          order: 8 !important;
+          text-align: center !important;
         }
       }
 
@@ -1664,7 +1760,7 @@
             Comprehensive Written Warranty &bull; Genuine Quality Parts
           </span>
           <span
-            class="h-5 flex items-center justify-center gap-1.5 text-slate-100 font-semibold tracking-normal whitespace-nowrap text-[11px] sm:text-[13px]">
+            class="h-5 flex items-center justify-center gap-1.5 text-slate-100 font-semibold tracking-normal whitespace-nowrap text-[10px] sm:text-[13px]">
             <span class="w-2 h-2 rounded-full bg-brandOrange animate-pulse shrink-0"></span>
             Available Daily 8:00 AM – 8:00 PM &bull; Upfront Written Quotes
           </span>
@@ -1748,7 +1844,7 @@
           <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2" />
         </svg>
         <div>
-          <span class="mobile-subheader-call-label">GTA &amp; Surroundings</span>
+          <span class="mobile-subheader-call-label">Toronto &amp; GTA</span>
           <span class="mobile-subheader-call-num">905-717-8905</span>
         </div>
       </a>
@@ -1767,11 +1863,11 @@
         <!-- APPLIANCE REPAIR HERO VIEW (6-Appliance Showcase) -->
         <div id="hero-appliance-view">
           <div class="text-center max-w-4xl mx-auto mb-5 sm:mb-7">
-            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 mb-3">
-              <span class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+            <div class="hero-badge-row inline-flex flex-nowrap items-center justify-center gap-1.5 sm:gap-2.5 mb-2.5 sm:mb-3 whitespace-nowrap">
+              <span class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[10px] sm:text-xs uppercase tracking-wider px-2.5 py-1 sm:px-4 sm:py-1.5 rounded-full shadow-xs whitespace-nowrap shrink-0">
                 SAME-DAY SERVICE
               </span>
-              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+              <span class="inline-flex items-center gap-1 text-[10.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
                 <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
                 <span>5.0 Verified Local Reviews</span>
               </span>
@@ -1782,7 +1878,7 @@
             </h1>
             <p id="hero-appliance-subtitle"
               class="text-brandBlue font-semibold text-[13.5px] sm:text-[15px] leading-relaxed mt-2.5 mb-0">
-              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville</span>
+              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville<br><span class="ppc-fee-highlight">Diagnostic Fee Waived w/ Repair</span></span>
             </p>
           </div>
 
@@ -1939,12 +2035,12 @@
 
           <!-- Right Column: Badge, Uppercase H1, Diamond Areas, Dual Buttons, Licensed Subheading & Paragraph -->
           <div id="hero-typography-col" class="order-2 lg:order-2 flex flex-col items-center lg:items-start text-center lg:text-left">
-            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-3">
+            <div class="hero-badge-row inline-flex flex-nowrap items-center justify-center lg:justify-start gap-1.5 sm:gap-2.5 mb-2.5 sm:mb-3 whitespace-nowrap">
               <span id="hero-service-badge"
-                class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+                class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[10px] sm:text-xs uppercase tracking-wider px-2.5 py-1 sm:px-4 sm:py-1.5 rounded-full shadow-xs whitespace-nowrap shrink-0">
                 SAME-DAY SERVICE
               </span>
-              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+              <span class="inline-flex items-center gap-1 text-[10.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
                 <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
                 <span>5.0 Verified Local Reviews</span>
               </span>
@@ -1953,10 +2049,14 @@
               class="text-[30px] sm:text-4xl lg:text-[42px] font-heading font-extrabold text-slate-900 uppercase tracking-tight leading-[1.15]">
               APPLIANCE REPAIR
             </h1>
+            <p id="hero-coffee-brands"
+              class="hidden text-xs sm:text-[13.5px] font-bold text-slate-700 mt-1.5 mb-0">
+              Breville &bull; Jura &bull; DeLonghi &bull; Gaggia &bull; Nespresso &bull; Commercial &amp; Home
+            </p>
 
             <p id="hero-subtitle"
               class="text-brandBlue font-semibold text-[14px] sm:text-[15px] leading-relaxed mt-2 mb-0">
-              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville</span>
+              <span>Kitchener-Waterloo <span class="text-brandOrange mx-1">&#9670;</span> Guelph <span class="text-brandOrange mx-1">&#9670;</span> Caledon <span class="text-brandOrange mx-1">&#9670;</span> Mississauga <span class="text-brandOrange mx-1">&#9670;</span> Oakville<br><span class="ppc-fee-highlight">Diagnostic Fee Waived w/ Repair</span></span>
             </p>
 
             <!-- Side-by-Side Action Buttons -->
@@ -2226,12 +2326,9 @@
           <!-- Right Card: Types We Repair -->
           <div id="card-appliance-types" class="ref-problem-card">
             <h3 id="types-card-h3"
-              class="text-lg sm:text-xl font-heading font-extrabold text-slate-900 uppercase tracking-wide mb-3 leading-snug">
+              class="text-lg sm:text-xl font-heading font-extrabold text-slate-900 uppercase tracking-wide mb-5 leading-snug">
               TYPES OF APPLIANCES WE REPAIR
             </h3>
-            <p id="types-card-intro" class="text-[14.5px] text-slate-600 leading-relaxed font-normal mb-5">
-              We offer comprehensive residential appliance repairs, ensuring you always have access to prompt, reliable service.
-            </p>
             <ul class="ref-bullet-list">
               <li class="ref-bullet-item"><span class="ref-bullet-dot"></span><span class="bento-item-text">Refrigerators &amp; Freezers</span></li>
               <li class="ref-bullet-item"><span class="ref-bullet-dot"></span><span class="bento-item-text">Front-Load &amp; Top-Load Washing Machines</span></li>
@@ -2244,6 +2341,38 @@
 
         </div>
 
+      </div>
+    </section>
+
+    <!-- MID-PAGE CTA STRIP BELOW COMMON PROBLEMS & TYPES -->
+    <section id="problems-book-cta" class="ref-book-strip" aria-label="Book Same-Day Repair">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="ref-book-inner">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 text-center sm:text-left">
+            <span class="font-heading font-extrabold text-slate-900 text-sm sm:text-base leading-tight">
+              Experiencing One of These Issues?
+            </span>
+            <span class="text-xs sm:text-[13px] text-slate-500 font-medium">
+              Diagnostic fee waived w/ repair &bull; Upfront written quote
+            </span>
+          </div>
+          <div class="ref-book-btn-group">
+            <a href="tel:+19057178905"
+              class="gtm-ppc-call ref-book-btn"
+              style="background-color: #0F4C81; box-shadow: 0 2px 6px rgba(15, 76, 129, 0.22);">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+              </svg>
+              <span>Call 905-717-8905</span>
+            </a>
+            <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="ref-book-btn shrink-0">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>Book Online</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2400,7 +2529,7 @@
             </p>
             <div class="text-amber-500 text-base tracking-widest mb-2.5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
             <div id="review-author" class="text-xs sm:text-[13px] transition-opacity duration-150">
-              <strong class="text-slate-900 font-bold">Michael Henderson, Brampton,</strong> <span class="text-slate-500 font-medium">Washing Machine Repair</span>
+              <strong class="text-slate-900 font-bold">Michael Henderson</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span> <span class="text-slate-500 font-medium">&bull; Washing Machine Repair</span>
             </div>
 
             <!-- Mobile Prev / Next Buttons -->
@@ -2509,7 +2638,7 @@
 
           <!-- Single Direct Dispatch Line (Desktop/Tablet >= 640px) -->
           <div class="hidden sm:block text-left min-w-0">
-            <div class="text-[11px] font-medium text-slate-400 leading-tight mb-0.5 truncate">GTA &amp; Surroundings</div>
+            <div class="text-[11px] font-medium text-slate-400 leading-tight mb-0.5 truncate">Toronto &amp; GTA</div>
             <a href="tel:+19057178905" class="gtm-ppc-call font-heading font-extrabold text-slate-800 hover:text-brandOrange text-lg whitespace-nowrap transition-colors">905-717-8905</a>
           </div>
 
@@ -2664,7 +2793,7 @@
           <!-- 4 Micro CTAs (Direct Line, Dispatch, Warranty, Diagnostic Fee) -->
           <div class="ref-book-regions">
             <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
-              <span class="text-xs font-medium text-slate-400">GTA &amp; Surroundings</span>
+              <span class="text-xs font-medium text-slate-400">Toronto &amp; GTA</span>
               <a href="tel:+19057178905" class="gtm-ppc-call font-heading font-bold text-white hover:text-brandOrange text-sm transition-colors">905-717-8905</a>
             </div>
             <div class="flex flex-col items-center sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start gap-0.5 sm:gap-1.5">
@@ -2820,26 +2949,12 @@
           schedule and upfront quote.</p>
       </div>
 
-      <form id="ppc-modal-form" onsubmit="event.preventDefault(); submitLeadForm('modal');" class="space-y-3" novalidate>
-        <!-- 3-Step Progress Indicator -->
-        <div class="mb-3">
-          <div class="flex items-center justify-between text-[11px] font-bold text-slate-500 mb-1.5">
-            <span id="modal-step-label">Step 1 of 3: Appliance &amp; City</span>
-            <span id="modal-step-pct" class="text-brandBlue">33%</span>
-          </div>
-          <div class="grid grid-cols-3 gap-1.5">
-            <div id="modal-prog-1" class="h-1.5 rounded-full bg-brandBlue transition-all"></div>
-            <div id="modal-prog-2" class="h-1.5 rounded-full bg-slate-200 transition-all"></div>
-            <div id="modal-prog-3" class="h-1.5 rounded-full bg-slate-200 transition-all"></div>
-          </div>
-        </div>
-
-        <!-- STEP 1: Appliance & City -->
-        <div id="modal-step-1" class="space-y-3">
+      <form id="ppc-modal-form" onsubmit="event.preventDefault(); submitLeadForm('modal');" class="space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
-            <label for="modal-appliance" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Which Appliance Needs Repair? *</label>
+            <label for="modal-appliance" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Appliance *</label>
             <select id="modal-appliance" required
-              class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
+              class="w-full px-3.5 py-2.5 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
               <option value="Refrigerator" selected>Refrigerator</option>
               <option value="Washing Machine">Washing Machine</option>
               <option value="Clothes Dryer">Clothes Dryer</option>
@@ -2849,9 +2964,9 @@
             </select>
           </div>
           <div>
-            <label for="modal-city" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Your City / Area (Optional)</label>
+            <label for="modal-city" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">City / Area (Optional)</label>
             <select id="modal-city"
-              class="w-full px-3.5 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
+              class="w-full px-3.5 py-2.5 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none bg-white font-medium cursor-pointer">
               <option value="" selected>Select City (Optional)</option>
               <option value="Kitchener-Waterloo">Kitchener-Waterloo</option>
               <option value="Guelph">Guelph</option>
@@ -2861,58 +2976,31 @@
               <option value="Other">Other</option>
             </select>
           </div>
-          <button type="button" onclick="nextModalStep(1)"
-            class="w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-sm transition-all uppercase tracking-wider cursor-pointer mt-2">
-            Next: Contact Details &rarr;
-          </button>
         </div>
 
-        <!-- STEP 2: Name & Phone -->
-        <div id="modal-step-2" class="hidden space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label for="modal-name" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Your Name *</label>
-            <input type="text" id="modal-name" required placeholder="Full Name *"
-              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+            <input type="text" id="modal-name" name="name" autocomplete="name" required placeholder="Full Name *"
+              class="w-full px-3.5 py-2.5 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
           </div>
           <div>
-            <label for="modal-phone" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Callback Phone Number *</label>
-            <input type="tel" id="modal-phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
-              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
-          </div>
-          <div class="flex items-center gap-2 pt-1">
-            <button type="button" onclick="goToModalStep(1)"
-              class="px-4 py-3.5 rounded-full border border-slate-300 text-slate-600 hover:bg-slate-50 font-bold text-xs uppercase tracking-wider cursor-pointer shrink-0">
-              &larr; Back
-            </button>
-            <button type="button" onclick="nextModalStep(2)"
-              class="flex-1 bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-sm transition-all uppercase tracking-wider cursor-pointer">
-              Next: Final Step &rarr;
-            </button>
+            <label for="modal-phone" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Callback Phone *</label>
+            <input type="tel" id="modal-phone" name="phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
+              class="w-full px-3.5 py-2.5 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
           </div>
         </div>
 
-        <!-- STEP 3: Email (Optional) & Submit -->
-        <div id="modal-step-3" class="hidden space-y-3">
-          <div id="modal-summary-pill" class="bg-blue-50 border border-brandBlue/20 px-3.5 py-2.5 text-xs text-brandNavy font-semibold flex items-center justify-between">
-            <span id="modal-summary-text">Refrigerator</span>
-            <button type="button" onclick="goToModalStep(1)" class="text-brandBlue underline text-[11px] font-bold cursor-pointer">Edit</button>
-          </div>
-          <div>
-            <label for="modal-email" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Email for Written Quote (Optional)</label>
-            <input type="email" id="modal-email" placeholder="Email Address (Optional)"
-              class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
-          </div>
-          <div class="flex items-center gap-2 pt-1">
-            <button type="button" onclick="goToModalStep(2)"
-              class="px-3 sm:px-4 py-3 sm:py-3.5 rounded-full border border-slate-300 text-slate-600 hover:bg-slate-50 font-bold text-[11px] sm:text-xs uppercase tracking-wider cursor-pointer shrink-0 whitespace-nowrap">
-              &larr; Back
-            </button>
-            <button type="submit" id="modal-submit-btn"
-              class="flex-1 bg-brandBlue hover:bg-brandDarkBlue text-white font-extrabold py-3 sm:py-3.5 px-3 sm:px-5 rounded-full text-[10.5px] sm:text-sm shadow-sm transition-all uppercase tracking-normal sm:tracking-wider cursor-pointer whitespace-nowrap">
-              <span>CHECK AVAILABILITY &amp; BOOK &rarr;</span>
-            </button>
-          </div>
+        <div>
+          <label for="modal-email" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Email for Written Quote (Optional)</label>
+          <input type="email" id="modal-email" name="email" autocomplete="email" placeholder="Email Address (Optional)"
+            class="w-full px-3.5 py-2.5 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
         </div>
+
+        <button type="submit" id="modal-submit-btn"
+          class="w-full bg-brandBlue hover:bg-brandDarkBlue text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-sm transition-all uppercase tracking-wider cursor-pointer mt-1">
+          <span>CHECK AVAILABILITY &amp; BOOK &rarr;</span>
+        </button>
 
         <p class="text-[11px] text-center text-slate-500 font-medium pt-1">
           ✓ Fee waived w/ repair • Upfront written quote • Quality parts
@@ -2995,60 +3083,10 @@
       openLeadModal();
     }
 
-    function goToModalStep(step) {
-      [1, 2, 3].forEach(function (n) {
-        const el = document.getElementById('modal-step-' + n);
-        const prog = document.getElementById('modal-prog-' + n);
-        if (el) el.classList.toggle('hidden', n !== step);
-        if (prog) {
-          prog.classList.toggle('bg-brandBlue', n <= step);
-          prog.classList.toggle('bg-slate-200', n > step);
-        }
-      });
-      const labels = {
-        1: ['Step 1 of 3: Appliance & City', '33%'],
-        2: ['Step 2 of 3: Your Contact Info', '67%'],
-        3: ['Step 3 of 3: Confirm Booking', '100%']
-      };
-      const lblEl = document.getElementById('modal-step-label');
-      const pctEl = document.getElementById('modal-step-pct');
-      if (lblEl && labels[step]) lblEl.textContent = labels[step][0];
-      if (pctEl && labels[step]) pctEl.textContent = labels[step][1];
-
-      if (step === 2) {
-        const nameInput = document.getElementById('modal-name');
-        if (nameInput) setTimeout(() => { try { nameInput.focus({ preventScroll: true }); } catch (e) { nameInput.focus(); } }, 80);
-      } else if (step === 3) {
-        const appVal = document.getElementById('modal-appliance')?.value || '';
-        const cityVal = document.getElementById('modal-city')?.value || '';
-        const sumEl = document.getElementById('modal-summary-text');
-        if (sumEl) sumEl.textContent = [appVal, cityVal].filter(Boolean).join(' • ');
-      }
-    }
-
-    function nextModalStep(currentStep) {
-      if (currentStep === 1) {
-        const appEl = document.getElementById('modal-appliance');
-        if (appEl && !appEl.value) { appEl.reportValidity(); appEl.focus(); return; }
-        goToModalStep(2);
-      } else if (currentStep === 2) {
-        const nameEl = document.getElementById('modal-name');
-        const phoneEl = document.getElementById('modal-phone');
-        if (nameEl && !nameEl.value.trim()) { nameEl.reportValidity(); nameEl.focus(); return; }
-        if (phoneEl && phoneEl.value.replace(/\D/g, '').length < 10) {
-          phoneEl.setCustomValidity('Please enter a valid 10-digit phone number.');
-          phoneEl.reportValidity();
-          phoneEl.setCustomValidity('');
-          phoneEl.focus();
-          return;
-        }
-        goToModalStep(3);
-      }
-    }
-
     function openLeadModal() {
-      goToModalStep(1);
       document.getElementById('ppc-quote-modal').classList.remove('hidden');
+      const nameInput = document.getElementById('modal-name');
+      if (nameInput) setTimeout(() => { try { nameInput.focus({ preventScroll: true }); } catch (e) { nameInput.focus(); } }, 80);
     }
     function closeLeadModal() {
       document.getElementById('ppc-quote-modal').classList.add('hidden');
@@ -3222,8 +3260,9 @@
       if (!textEl || !authorEl) return;
 
       const rev = reviewsData[curRevIdx];
-      const cleanCity = (rev.city || '').replace(', ON', '');
-      const authorHTML = `<strong class="text-slate-900 font-bold">${rev.author}, ${cleanCity},</strong> <span class="text-slate-500 font-medium">${rev.service || 'Appliance Repair'}</span>`;
+      const authorHTML = rev.service
+        ? `<strong class="text-slate-900 font-bold">${rev.author}</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span> <span class="text-slate-500 font-medium">&bull; ${rev.service}</span>`
+        : `<strong class="text-slate-900 font-bold">${rev.author}</strong> <span class="text-emerald-700 font-semibold">&bull; &#10003; Verified Google Review</span>`;
 
       if (smooth) {
         textEl.style.opacity = '0';
@@ -3591,7 +3630,7 @@
         heroImg: '../img/coffee-machine-repair-service.webp',
         heroProductImg: '../img/coffee-machine-repair-service.webp',
         licensedHeading: 'LICENSED COFFEE & ESPRESSO REPAIR SERVICE',
-        heroParagraph: 'Appliance Repair Knights services built-in, commercial, and automatic espresso and coffee machines on-site. When you contact our team, we arrange prompt dispatch so a certified technician can test boilers, brew groups, rotary pumps, and solenoids without guesswork. Every repair includes an upfront written quote, genuine quality parts, and a waived diagnostic fee with repair.',
+        heroParagraph: 'Appliance Repair Knights services built-in, countertop, commercial, and automatic espresso and coffee machines on-site. When you contact our team, we arrange prompt dispatch so a certified technician can test boilers, brew groups, rotary pumps, and solenoids without guesswork. Every repair includes an upfront written quote, genuine quality parts, and a waived diagnostic fee with repair.',
         desc: '<ul class="space-y-1.5 pt-1"><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">All Machine Types:</strong> Built-in plumbed units, super-automatic &amp; commercial espresso systems.</span></li><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">All Major Brands:</strong> Breville, Jura, DeLonghi, Miele, Saeco, Gaggia, Bunn &amp; more.</span></li><li class="flex items-start gap-2"><span class="text-brandBlue font-bold text-sm shrink-0 leading-tight">✓</span><span><strong class="text-slate-900 font-bold">On-Site &amp; Pickup Service:</strong> Boilers, pumps, grinders &amp; brew groups repaired with factory-grade parts.</span></li></ul>',
         ctaText: 'Book Coffee Repair',
         problems: [
@@ -3720,6 +3759,10 @@
         const srvName = matchedService ? matchedService.name : 'Appliance';
         const srvTitle = matchedService ? matchedService.titleName : 'APPLIANCE';
         const isCoffeeService = matchedService && matchedService.key === 'coffee';
+        const coffeeBrandsEl = document.getElementById('hero-coffee-brands');
+        if (coffeeBrandsEl) {
+          coffeeBrandsEl.classList.toggle('hidden', !isCoffeeService);
+        }
         if (isCoffeeService) {
           document.documentElement.classList.add('is-coffee-hero');
         } else {
@@ -3757,12 +3800,14 @@
         const appSub = document.getElementById('hero-appliance-subtitle');
         if (appSub) {
           const sep = ' <span class="text-brandOrange mx-1">&#9670;</span> ';
+          const sepFee = '<br>';
+          const feeTag = '<span class="ppc-fee-highlight">Diagnostic Fee Waived w/ Repair</span>';
           if (params.isNearMe && !cityName) {
-            appSub.innerHTML = `<span>Fast Local Dispatch${sep}Certified Local Technicians${sep}Diagnostic Fee Waived w/ Repair</span>`;
+            appSub.innerHTML = `<span>Fast Local Dispatch${sep}Certified Local Technicians${sepFee}${feeTag}</span>`;
           } else if (cityName) {
-            appSub.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
+            appSub.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
           } else {
-            appSub.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville</span>`;
+            appSub.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville${sepFee}${feeTag}</span>`;
           }
         }
 
@@ -3787,14 +3832,16 @@
         const subTitle = document.querySelector('#hero-subtitle');
         if (subTitle) {
           const sep = ' <span class="text-brandOrange mx-1">&#9670;</span> ';
+          const sepFee = '<br>';
+          const feeTag = '<span class="ppc-fee-highlight">Diagnostic Fee Waived w/ Repair</span>';
           if (params.isNearMe && !cityName) {
-            subTitle.innerHTML = `<span>Fast Local Dispatch${sep}Certified Local Technicians${sep}Diagnostic Fee Waived w/ Repair</span>`;
+            subTitle.innerHTML = `<span>Fast Local Dispatch${sep}Certified Local Technicians${sepFee}${feeTag}</span>`;
           } else if (cityName) {
-            subTitle.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
+            subTitle.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
           } else if (isCoffeeService) {
-            subTitle.innerHTML = `<span>Toronto &amp; GTA${sep}Same-Day Dispatch${sep}Diagnostic Fee Waived w/ Repair</span>`;
+            subTitle.innerHTML = `<span>Toronto &amp; GTA${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
           } else {
-            subTitle.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville</span>`;
+            subTitle.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville${sepFee}${feeTag}</span>`;
           }
         }
 
@@ -3886,12 +3933,6 @@
           const typesH3 = document.getElementById('types-card-h3') || typesCard.querySelector('h3');
           if (typesH3) {
             typesH3.textContent = matchedService.typesTitle.toUpperCase();
-          }
-
-          const typesIntro = document.getElementById('types-card-intro');
-          if (typesIntro) {
-            const introLabel = matchedService.key === 'appliance' ? 'appliance' : matchedService.name.toLowerCase();
-            typesIntro.textContent = `We offer comprehensive ${introLabel} repairs, ensuring you always have access to the prompt, reliable service you require.`;
           }
 
           const typesUl = typesCard.querySelector('ul');
@@ -4277,6 +4318,50 @@
         const areasSub = document.getElementById('service-areas-subtitle');
         if (areasSub) {
           areasSub.textContent = 'Our certified local technicians service locations near you across Southern Ontario, including:';
+        }
+      }
+
+      // Use existing English-named reviews without Washing Machine/Dryer/Dishwasher or service labels on Coffee Machine page
+      if (typeof reviewsData !== 'undefined' && Array.isArray(reviewsData)) {
+        if (matchedService && matchedService.key === 'coffee') {
+          reviewsData.splice(0, reviewsData.length,
+            {
+              quote: "Outstanding same-day service! Called at 9 AM and by 12:30 PM the technician was at our home with the exact replacement part. Upfront pricing and very polite.",
+              author: "Emily Smith",
+              city: "Toronto, ON",
+              service: "",
+              initials: "ES",
+              color: "bg-brandNavy"
+            },
+            {
+              quote: "Sunny was prompt, professional, and diagnosed our appliance problem accurately. Had the replacement part on the truck and finished the repair in under an hour. Highly recommend!",
+              author: "Sarah Jenkins",
+              city: "Mississauga, ON",
+              service: "",
+              initials: "SJ",
+              color: "bg-emerald-700"
+            },
+            {
+              quote: "Very impressed with the transparent written quote. The diagnostic fee was completely waived once they fixed the machine. Will definitely call them again.",
+              author: "Dan Silverman",
+              city: "Vaughan, ON",
+              service: "",
+              initials: "DS",
+              color: "bg-slate-700"
+            },
+            {
+              quote: "Exceptional appliance repair service. Clear communication from the dispatch team and our appliance was running like brand new on the very same visit.",
+              author: "David Carter",
+              city: "Markham, ON",
+              service: "",
+              initials: "DC",
+              color: "bg-brandBlue"
+            }
+          );
+          curRevIdx = 0;
+          if (typeof updateReviewUI === 'function') {
+            updateReviewUI(false);
+          }
         }
       }
     }
