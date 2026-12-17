@@ -2667,18 +2667,82 @@
 
     <!-- 5A. FULL-WIDTH SERVICE AREA MAP BANNER -->
     <style>
+      #service-area-map {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 250px;
+      }
+      @media (min-width: 640px) {
+        #service-area-map {
+          height: 320px;
+        }
+      }
+      @media (min-width: 1024px) {
+        #service-area-map {
+          height: 390px;
+        }
+      }
+      .service-map-stage {
+        position: relative;
+        width: 100%;
+        flex-shrink: 0;
+      }
+      .service-map-stage img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
       @media (max-width: 639px) {
-        #service-area-map img {
+        .service-map-stage {
           transform: scale(1.45);
           transform-origin: 48% 52%;
         }
+        html.is-coffee-hero .service-map-stage {
+          transform-origin: 55.71% 58.9%;
+        }
+      }
+      @keyframes torontoRadarPing {
+        0% {
+          transform: translate(-50%, -50%) scale(0.75);
+          opacity: 0.85;
+        }
+        75%, 100% {
+          transform: translate(-50%, -50%) scale(2.6);
+          opacity: 0;
+        }
+      }
+      .coffee-toronto-pin-pulse {
+        display: none;
+      }
+      html.is-coffee-hero .coffee-toronto-pin-pulse {
+        display: block;
+        position: absolute;
+        left: 55.71%;
+        top: 58.9%;
+        width: 22px;
+        height: 22px;
+        border-radius: 9999px;
+        background: rgba(255, 107, 0, 0.32);
+        border: 2px solid #FF6B00;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        z-index: 5;
+        animation: torontoRadarPing 1.9s cubic-bezier(0, 0, 0.2, 1) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .coffee-toronto-pin-pulse {
+          animation: none;
+        }
       }
     </style>
-    <section id="service-area-map" class="w-full overflow-hidden border-b border-slate-200/80 bg-slate-100">
-      <img src="../img/service-area-map.webp"
-        alt="Appliance Repair Knights Service Area Coverage Map Across Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Hamilton, Milton, Guelph, Kitchener, Waterloo, Cambridge, Caledon, Barrie, Pickering, Ajax and Oshawa"
-        width="1024" height="524" loading="lazy" decoding="async"
-        class="w-full h-[250px] sm:h-[320px] lg:h-[390px] object-cover object-center block">
+    <section id="service-area-map" class="relative w-full overflow-hidden border-b border-slate-200/80 bg-slate-100">
+      <div class="service-map-stage">
+        <img src="../img/service-area-map-ontario.webp"
+          alt="Appliance Repair Knights Service Area Coverage Map Across Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Hamilton, Milton, Guelph, Kitchener, Waterloo, Cambridge, Caledon, Barrie, Pickering, Ajax and Oshawa"
+          width="1024" height="576" loading="lazy" decoding="async">
+        <span class="coffee-toronto-pin-pulse" aria-hidden="true"></span>
+      </div>
     </section>
 
     <!-- 5B. SERVICE AREAS (6-COLUMN ALPHABETICAL DIRECTORY) -->
@@ -3761,6 +3825,12 @@
         if (coffeeBrandsEl) {
           coffeeBrandsEl.classList.toggle('hidden', !isCoffeeService);
         }
+        const mapImgEl = document.querySelector('#service-area-map img');
+        if (mapImgEl) {
+          mapImgEl.src = isCoffeeService
+            ? '../img/service-area-map.webp?v=2'
+            : '../img/service-area-map-ontario.webp';
+        }
         if (isCoffeeService) {
           document.documentElement.classList.add('is-coffee-hero');
         } else {
@@ -4490,6 +4560,36 @@
       var open = drawer.classList.toggle('is-open');
       if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
+
+    document.addEventListener('click', function (e) {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-toggle');
+      if (!drawer || !drawer.classList.contains('is-open')) return;
+      if (!drawer.contains(e.target) && (!btn || !btn.contains(e.target))) {
+        drawer.classList.remove('is-open');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        var drawer = document.getElementById('mobile-nav-drawer');
+        var btn = document.getElementById('mobile-menu-toggle');
+        if (drawer && drawer.classList.contains('is-open')) {
+          drawer.classList.remove('is-open');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+
+    window.addEventListener('scroll', function () {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-toggle');
+      if (drawer && drawer.classList.contains('is-open')) {
+        drawer.classList.remove('is-open');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    }, { passive: true });
 
   </script>
 </body>
