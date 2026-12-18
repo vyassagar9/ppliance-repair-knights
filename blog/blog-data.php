@@ -1593,10 +1593,10 @@ HTML
   'dishwasher-leaking-water-kitchen-floor' => [
     'slug' => 'dishwasher-leaking-water-kitchen-floor',
     'title' => 'Dishwasher Leaking Water Onto Your Kitchen Floor? Why It Happens & What to Do',
-    'meta_title' => 'Dishwasher Leaking Water? Causes & Safe Steps',
-    'meta_description' => 'Dishwasher leaking water onto your kitchen floor in Toronto or the GTA? Learn the common mechanical causes, floor-damage risks, and what to do safely.',
+    'meta_title' => 'Dishwasher Leaking Water? Causes, E15/LC Codes & Safe Steps',
+    'meta_description' => 'Dishwasher leaking onto your kitchen floor in Toronto, Hamilton or the GTA? Learn the 5 mechanical causes (door seal, Bosch E15, inlet valve) & safe steps—diagnostic fee waived w/ repair.',
     'primary_keyword' => 'dishwasher leaking water',
-    'related_keywords' => 'dishwasher leaking from bottom, dishwasher leaking water onto floor, dishwasher repair Toronto, Bosch dishwasher E15 leak, dishwasher door seal leak GTA',
+    'related_keywords' => 'dishwasher leaking from bottom, dishwasher leaking water onto floor, dishwasher repair hamilton, dishwasher repair vaughan, dishwasher repair markham, bosch dishwasher repair, bosch dishwasher E15 leak, dishwasher repair oakville',
     'category' => 'Dishwasher Repair',
     'category_slug' => 'dishwasher',
     'service_link' => 'services/dishwasher-repair',
@@ -1620,8 +1620,12 @@ HTML
         'a' => 'No, you should stop running a leaking dishwasher immediately. Even a slow drip can seep beneath hardwood planks, laminate, or cabinetry toe-kicks, causing swelling and mould, while water reaching the lower 120V junction box creates a serious electrical short risk.'
       ],
       [
-        'q' => 'What does error code E15 mean on a Bosch dishwasher?',
-        'a' => 'Error code E15 on a Bosch dishwasher indicates that the AquaStop float sensor in the lower basepan has detected leaked water. The machine locks into a drain-only safety state until a technician locates the internal leak, dries the basepan, and replaces the failed seal or valve.'
+        'q' => 'What do dishwasher leak error codes like Bosch E15, Samsung LC, or LG AE mean?',
+        'a' => 'Error codes such as Bosch E15, Samsung LC, LG AE, and Whirlpool F8E4 mean the lower basepan flood sensor has detected internal water leakage. The dishwasher locks into a continuous drain state until a certified technician locates the leaking seal or valve, dries the pan, and resets the safety switch.'
+      ],
+      [
+        'q' => 'Why does my dishwasher leak water only during the drain cycle?',
+        'a' => 'A dishwasher that leaks only while draining typically has a split corrugated drain hose, a loose hose clamp under the sink or tub, or a blocked sink air-gap/disposal connection forcing water backward. A technician can pressure-check the drain line and replace the damaged hose safely.'
       ],
       [
         'q' => 'How quickly can a technician fix a leaking dishwasher in Toronto and the GTA?',
@@ -1737,7 +1741,7 @@ HTML
     </p>
 
     <p class="text-sm sm:text-base">
-      Our certified technicians test the inlet valve, circulation pump seals, float switch, and drain lines with precision diagnostic tools. We replace failing components using genuine quality parts, give you transparent, upfront written quotes before any repair begins, and waive the diagnostic service call fee completely when you proceed with the repair. Every job is backed by our comprehensive written warranty on parts and labour.
+      In our GTA and Southern Ontario field calls—from older homes in Hamilton and Toronto to hard-water areas across Halton, Peel, and Simcoe County—we regularly see mineral scale cause inlet valves to weep and trigger leak codes like <strong>Bosch E15</strong>, <strong>Samsung LC</strong>, <strong>LG AE</strong>, and <strong>Whirlpool F8E4</strong>. Our certified technicians test the inlet valve, circulation pump seals, float switch, and drain lines with precision diagnostic tools. We replace failing components using genuine quality parts, give you transparent, upfront written quotes before any repair begins, and waive the diagnostic service call fee completely when you proceed with the repair. Every job is backed by our comprehensive written warranty on parts and labour.
     </p>
   </div>
 
@@ -1769,10 +1773,11 @@ HTML
         <span>Book Online &rarr;</span>
       </a>
     </div>
-    <p class="text-xs text-slate-600 mt-4 leading-relaxed">
-      Same-day dishwasher diagnostics (including <a href="../brands/bosch-appliance-repair" class="text-brandBlue font-semibold hover:underline">Bosch dishwashers</a>) available across <a href="../locations/hamilton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Hamilton</a>, <a href="../locations/barrie-appliance-repair" class="text-brandBlue font-semibold hover:underline">Barrie</a>, <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/oshawa-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oshawa</a>, <a href="../locations/mississauga-appliance-repair" class="text-brandBlue font-semibold hover:underline">Mississauga</a>, <a href="../locations/brampton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Brampton</a>, <a href="../locations/vaughan-appliance-repair" class="text-brandBlue font-semibold hover:underline">Vaughan</a>, <a href="../locations/markham-appliance-repair" class="text-brandBlue font-semibold hover:underline">Markham</a>, <a href="../locations/oakville-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oakville</a>, <a href="../locations/burlington-appliance-repair" class="text-brandBlue font-semibold hover:underline">Burlington</a>, and <a href="../locations/milton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Milton</a>.
-    </p>
   </div>
+
+  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+    Same-day dishwasher diagnostics (including <a href="../brands/bosch-appliance-repair" class="text-brandBlue font-semibold hover:underline">Bosch dishwashers</a>) available across <a href="../locations/hamilton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Hamilton</a>, <a href="../locations/barrie-appliance-repair" class="text-brandBlue font-semibold hover:underline">Barrie</a>, <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/oshawa-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oshawa</a>, <a href="../locations/mississauga-appliance-repair" class="text-brandBlue font-semibold hover:underline">Mississauga</a>, <a href="../locations/brampton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Brampton</a>, <a href="../locations/vaughan-appliance-repair" class="text-brandBlue font-semibold hover:underline">Vaughan</a>, <a href="../locations/markham-appliance-repair" class="text-brandBlue font-semibold hover:underline">Markham</a>, <a href="../locations/oakville-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oakville</a>, <a href="../locations/burlington-appliance-repair" class="text-brandBlue font-semibold hover:underline">Burlington</a>, and <a href="../locations/milton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Milton</a>.
+  </p>
 
 </div>
 HTML
