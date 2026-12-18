@@ -696,11 +696,55 @@ require_once __DIR__ . '/../head.php';
     text-decoration: none !important;
   }
 
+  /* Editorial Content Readability & Vertical Rhythm */
+  .article-body {
+    line-height: 1.75;
+  }
+  .article-body p {
+    line-height: 1.75;
+    margin-bottom: 1.15rem;
+  }
+  .article-body p:last-child {
+    margin-bottom: 0;
+  }
+  .article-body h2 {
+    margin-top: 2.25rem;
+    margin-bottom: 0.875rem;
+    line-height: 1.3;
+  }
+  .article-body h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.625rem;
+    line-height: 1.35;
+  }
+  .article-body ul,
+  .article-body ol {
+    margin-top: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .article-body li {
+    line-height: 1.7;
+  }
+
   /* Compact Cards & Box Headings: Prevent excessive padding/margins inside cards */
   .article-body [class*="rounded-"] h3, 
   .article-body [class*="rounded-"] h4, 
   .article-body div > h3:first-child, 
-  .article-body div > h4:first-child { margin-top: 0 !important; margin-bottom: 0.25rem !important; }
+  .article-body div > h4:first-child { margin-top: 0 !important; margin-bottom: 0.35rem !important; }
+  .article-body [class*="rounded-"] p:last-child { margin-bottom: 0 !important; }
+
+  /* Sticky Desktop Sidebar (bounded to viewport height so it always sticks smoothly) */
+  @media (min-width: 1024px) {
+    .blog-sidebar-col {
+      position: sticky !important;
+      top: 6rem !important;
+      align-self: start !important;
+      max-height: calc(100vh - 7rem);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      padding-right: 0.25rem;
+    }
+  }
 
   /* Universal Responsive Shield: Zero Horizontal Scroll while preserving Sticky Header */
   html {

@@ -1605,11 +1605,11 @@ HTML
     'author' => 'Appliance Repair Knights Certified Technicians',
     'author_role' => 'Licensed Diagnostic & Field Team',
     'read_time' => '5 min read',
-    'featured_image' => 'img/dishwasher-repair-in-a-bright-kitchen.webp',
-    'featured_image_alt' => 'Certified technician inspecting a leaking built-in dishwasher in a bright Toronto kitchen',
+    'featured_image' => 'img/open-dishwasher-repair.webp',
+    'featured_image_alt' => 'Open stainless-steel built-in dishwasher in a bright kitchen',
     'featured_image_title' => 'Dishwasher Leak Diagnostic & Repair Service in Toronto',
     'summary' => "Finding a puddle of water in front of your dishwasher can quickly turn into warped hardwood flooring or subfloor moisture damage. Here is why dishwashers leak onto kitchen floors, the immediate steps you should take to protect your home, and how our certified technicians resolve leaks on-site.",
-    'quick_answer' => "A dishwasher leaking onto your kitchen floor is typically caused by a worn door gasket, a cracked circulation pump seal, a failing water inlet valve, a stuck float switch, or a split drain hose. Turn off the cycle, shut off the water supply valve under your sink, and switch off the breaker before calling a certified technician to prevent floor damage and electrical hazards.",
+    'quick_answer' => "A dishwasher leaking water onto your kitchen floor may indicate a damaged door gasket, faulty water inlet valve, failing circulation pump or internal drainage issue. Even a small leak can cause costly flooring and cabinetry damage if left unresolved. Stop using the dishwasher and arrange a professional inspection to identify the source of the leak and prevent further damage. Need urgent dishwasher repair? Call (905) 717-8905 or book online.",
     'faqs' => [
       [
         'q' => 'Why is my dishwasher leaking water from the bottom of the door?',
@@ -1634,6 +1634,14 @@ HTML
       [
         'q' => 'Do you charge a diagnostic fee if I proceed with the dishwasher repair?',
         'a' => 'Our diagnostic service call fee is completely waived when you proceed with the repair. You receive a transparent, upfront written quote before any repair begins, backed by a comprehensive written warranty on parts and labour.'
+      ],
+      [
+        'q' => 'How much does it cost to repair a leaking dishwasher in Toronto?',
+        'a' => 'The cost depends on the source of the leak, dishwasher brand, model and replacement parts required. Our technicians provide an upfront estimate after diagnosis. The diagnostic service call fee is waived when you proceed with the repair.'
+      ],
+      [
+        'q' => 'Is a leaking dishwasher worth repairing or should I replace it?',
+        'a' => 'Many dishwasher leaks can be repaired without replacing the entire appliance. The best option depends on its age, overall condition and repair cost. Our technicians can assess your dishwasher and help you make an informed decision.'
       ]
     ],
     'content_html' => <<<HTML
@@ -1677,7 +1685,7 @@ HTML
   </div>
 
   <!-- Common Causes -->
-  <div class="space-y-5">
+  <section id="common-causes" class="space-y-5 scroll-mt-24">
     <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 tracking-tight">
       5 Common Reasons a Dishwasher Leaks Onto the Floor
     </h2>
@@ -1728,22 +1736,66 @@ HTML
         </p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Why Professional Diagnosis Matters -->
-  <div class="space-y-4">
+  <!-- What Happens If You Ignore a Leak -->
+  <section id="ignore-leak-risks" class="space-y-4 scroll-mt-24">
     <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 tracking-tight">
-      Why You Should Leave Dishwasher Leak Diagnostics to a Pro
+      What Happens If You Ignore a Dishwasher Leak?
     </h2>
 
     <p class="text-sm sm:text-base">
-      Tracking down a dishwasher leak often requires pulling the built-in unit from its cabinetry bay, elevating it safely, and running live fill-and-drain tests while inspecting the underside. Because 120-volt wiring, heating elements, and plumbing lines sit inches apart beneath the tub, guessing or disassembling internal seals yourself carries real flood and electrical shock hazards.
+      Even a small dishwasher leak can allow moisture to accumulate beneath your flooring and behind kitchen cabinets, where damage may remain unnoticed for weeks.
+    </p>
+
+    <p class="text-sm sm:text-base font-semibold text-slate-900">
+      An unresolved dishwasher leak can lead to:
+    </p>
+
+    <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700">
+      <li>Warped hardwood and laminate flooring</li>
+      <li>Swollen or damaged kitchen cabinets</li>
+      <li>Mould and mildew growth</li>
+      <li>Electrical safety hazards</li>
+      <li>Water damage to basement ceilings</li>
+      <li>Higher repair and restoration costs</li>
+    </ul>
+
+    <p class="text-sm sm:text-base">
+      Having your dishwasher professionally inspected at the first sign of leakage can help prevent more extensive damage and unexpected expenses.
+    </p>
+  </section>
+
+  <!-- Why Choose Professional Dishwasher Leak Repair -->
+  <section id="professional-repair" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 tracking-tight">
+      Why Choose Professional Dishwasher Leak Repair?
+    </h2>
+
+    <p class="text-sm sm:text-base">
+      Dishwasher leaks often originate from hidden components beneath the appliance, making it difficult to identify the exact source without specialized diagnostic equipment.
     </p>
 
     <p class="text-sm sm:text-base">
-      In our GTA and Southern Ontario field calls—from older homes in Hamilton and Toronto to hard-water areas across Halton, Peel, and Simcoe County—we regularly see mineral scale cause inlet valves to weep and trigger leak codes like <strong>Bosch E15</strong>, <strong>Samsung LC</strong>, <strong>LG AE</strong>, and <strong>Whirlpool F8E4</strong>. Our certified technicians test the inlet valve, circulation pump seals, float switch, and drain lines with precision diagnostic tools. We replace failing components using genuine quality parts, give you transparent, upfront written quotes before any repair begins, and waive the diagnostic service call fee completely when you proceed with the repair. Every job is backed by our comprehensive written warranty on parts and labour.
+      At Appliance Repair Knights, our technicians inspect the water inlet valve, circulation pump, door seals, drainage system and internal connections to identify the underlying cause of the leak.
     </p>
-  </div>
+
+    <p class="text-sm sm:text-base">
+      We also diagnose common dishwasher leak error codes, including <strong>Bosch E15</strong>, <strong>Samsung LC</strong>, <strong>LG AE</strong> and <strong>Whirlpool F8E4</strong>.
+    </p>
+
+    <p class="text-sm sm:text-base font-semibold text-slate-900">
+      Why homeowners choose Appliance Repair Knights:
+    </p>
+
+    <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700">
+      <li>Same-day service subject to availability</li>
+      <li>Upfront repair estimates</li>
+      <li>Diagnostic fee waived when you proceed with the repair</li>
+      <li>On-site dishwasher repairs</li>
+      <li>Written warranty on parts and labour</li>
+    </ul>
+  </section>
 
   <!-- Callout Box -->
   <div class="bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/30 rounded-2xl p-6 sm:p-7 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4 shadow-2xs">
