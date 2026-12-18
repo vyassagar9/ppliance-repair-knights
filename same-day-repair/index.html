@@ -163,8 +163,8 @@
     }
     .appliance-hero-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.25rem 0.9rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem 0.55rem;
     }
     @media (min-width: 640px) {
       .appliance-hero-grid {
@@ -185,8 +185,22 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 0.75rem;
+      padding: 0.5rem;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    @media (min-width: 640px) {
+      .appliance-hero-box {
+        padding: 0.75rem;
+      }
+    }
+    @media (max-width: 639px) {
+      .appliance-hero-card span:first-of-type {
+        font-size: 11.5px !important;
+        line-height: 1.2 !important;
+      }
+      .appliance-hero-card span:last-of-type {
+        font-size: 10px !important;
+      }
     }
     .appliance-hero-card:hover .appliance-hero-box {
       border-color: #FF6B00;
@@ -2696,10 +2710,10 @@
       @media (max-width: 639px) {
         .service-map-stage {
           transform: scale(1.45);
-          transform-origin: 48% 52%;
+          transform-origin: 50% 52%;
         }
         html.is-coffee-hero .service-map-stage {
-          transform-origin: 55.71% 58.9%;
+          transform-origin: 65.87% 57.03%;
         }
       }
       @keyframes torontoRadarPing {
@@ -2718,8 +2732,8 @@
       html.is-coffee-hero .coffee-toronto-pin-pulse {
         display: block;
         position: absolute;
-        left: 55.71%;
-        top: 58.9%;
+        left: 65.87%;
+        top: 57.03%;
         width: 22px;
         height: 22px;
         border-radius: 9999px;
@@ -2738,7 +2752,7 @@
     </style>
     <section id="service-area-map" class="relative w-full overflow-hidden border-b border-slate-200/80 bg-slate-100">
       <div class="service-map-stage">
-        <img src="../img/service-area-map-ontario.webp"
+        <img src="../img/service-area-map-ontario.webp?v=3"
           alt="Appliance Repair Knights Service Area Coverage Map Across Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Hamilton, Milton, Guelph, Kitchener, Waterloo, Cambridge, Caledon, Barrie, Pickering, Ajax and Oshawa"
           width="1024" height="576" loading="lazy" decoding="async">
         <span class="coffee-toronto-pin-pulse" aria-hidden="true"></span>
@@ -2841,6 +2855,22 @@
     </section>
 
     <!-- 10. DARK DISPATCH BAR DIRECTLY ABOVE FOOTER -->
+    <style>
+      @media (max-width: 1023px) {
+        #footer-dispatch-bar .ref-book-regions {
+          gap: 0 !important;
+        }
+        #footer-dispatch-bar .ref-book-regions > div {
+          padding: 0.7rem 0.5rem;
+        }
+        #footer-dispatch-bar .ref-book-regions > div:nth-child(odd) {
+          border-right: 1px dashed rgba(255, 255, 255, 0.18);
+        }
+        #footer-dispatch-bar .ref-book-regions > div:nth-child(-n+2) {
+          border-bottom: 1px dashed rgba(255, 255, 255, 0.18);
+        }
+      }
+    </style>
     <section id="footer-dispatch-bar" class="py-5 sm:py-5 border-b border-slate-800/80" style="background-color: #243247;">
       <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div class="ref-book-inner">
@@ -3828,8 +3858,8 @@
         const mapImgEl = document.querySelector('#service-area-map img');
         if (mapImgEl) {
           mapImgEl.src = isCoffeeService
-            ? '../img/service-area-map.webp?v=2'
-            : '../img/service-area-map-ontario.webp';
+            ? '../img/service-area-map.webp?v=4'
+            : '../img/service-area-map-ontario.webp?v=3';
         }
         if (isCoffeeService) {
           document.documentElement.classList.add('is-coffee-hero');

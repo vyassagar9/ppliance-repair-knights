@@ -124,6 +124,15 @@
     })();
   </script>
   <style>
+    /* Offset anchor scroll position so sticky topbar + header never cover section headings */
+    html {
+      scroll-padding-top: 140px;
+    }
+    @media (min-width: 768px) {
+      html {
+        scroll-padding-top: 116px;
+      }
+    }
     html.hide-six-services #all-six-services {
       display: none !important;
     }
@@ -1692,6 +1701,15 @@
         <!-- APPLIANCE REPAIR HERO VIEW (6-Appliance Showcase) -->
         <div id="hero-appliance-view">
           <div class="text-center max-w-4xl mx-auto mb-5 sm:mb-7">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 mb-3">
+              <span class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+                SAME-DAY SERVICE
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+                <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>5.0 Verified Local Reviews</span>
+              </span>
+            </div>
             <h1 id="hero-appliance-title"
               class="text-[28px] sm:text-4xl lg:text-[42px] font-heading font-extrabold text-slate-900 uppercase tracking-tight leading-[1.15]">
               SAME-DAY, RELIABLE APPLIANCE REPAIR
@@ -1830,15 +1848,17 @@
               <span>Call 905-717-8905</span>
             </a>
 
-            <a href="#service-areas" class="hero-btn-areas">
-              <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
-                  d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                  clip-rule="evenodd"></path>
+            <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="hero-btn-areas">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
               </svg>
-              <span>See Service Areas</span>
+              <span>Book Same-Day</span>
             </a>
           </div>
+          <p class="text-center text-[11.5px] sm:text-xs text-slate-500 font-semibold mt-3.5 mb-0 px-2 leading-relaxed">
+            &#10003; Diagnostic fee waived with repair &bull; Upfront written quote
+          </p>
         </div>
 
         <!-- SPECIFIC SERVICE HERO VIEW (2-Column Split - Preserved for Fridge, Washer, Dryer, etc.) -->
@@ -1856,6 +1876,15 @@
 
           <!-- Right Column: Uppercase H1, Diamond Areas, Dual Buttons, Licensed Subheading & Paragraph -->
           <div id="hero-typography-col" class="order-2 lg:order-2 flex flex-col items-center lg:items-start text-center lg:text-left">
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-3">
+              <span id="hero-service-badge" class="inline-block bg-brandBlue text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-xs whitespace-nowrap">
+                SAME-DAY SERVICE
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11.5px] sm:text-xs font-bold text-slate-700 whitespace-nowrap">
+                <span class="text-amber-500" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>5.0 Verified Local Reviews</span>
+              </span>
+            </div>
             <h1 id="hero-title"
               class="text-[30px] sm:text-4xl lg:text-[42px] font-heading font-extrabold text-slate-900 uppercase tracking-tight leading-[1.15]">
               APPLIANCE REPAIR
@@ -1878,15 +1907,17 @@
                 <span>Call 905-717-8905</span>
               </a>
 
-              <a href="#service-areas" class="hero-btn-areas">
-                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd"
-                    d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                    clip-rule="evenodd"></path>
+              <a href="#ppc-quote-modal" onclick="openLeadModal(); return false;" class="hero-btn-areas">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                 </svg>
-                <span>See Service Areas</span>
+                <span>Book Same-Day</span>
               </a>
             </div>
+            <p class="text-[11.5px] sm:text-xs text-slate-500 font-semibold mt-1 mb-4 leading-relaxed">
+              &#10003; Diagnostic fee waived with repair &bull; Upfront written quote
+            </p>
 
             <!-- Licensed Service Eyebrow + Concise Editorial Copy -->
             <p id="hero-service-eyebrow"
@@ -2278,57 +2309,43 @@
       </div>
     </section>
 
-    <!-- 4. CUSTOMER REVIEWS (FLOATING CARD + OUTSIDE CHEVRONS) -->
+    <!-- 4. CUSTOMER REVIEWS (TEST 4: GOOGLE-STYLE VERIFIED REVIEW CARDS) -->
     <section class="py-12 sm:py-16 border-b border-slate-200/80" style="background-color: #f3f5f8;" id="reviews">
-      <div class="max-w-5xl mx-auto px-5 sm:px-6 text-center">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
 
         <div class="text-center max-w-3xl mx-auto mb-9 sm:mb-11">
+          <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-2xs mb-3">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span class="text-amber-500 text-xs tracking-tight" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="text-xs font-bold text-slate-800">5.0 Verified Local Reviews</span>
+          </div>
           <h2
             class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 uppercase tracking-wide leading-tight mb-2">
             CUSTOMER REVIEWS
           </h2>
           <p id="reviews-subtitle" class="text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl mx-auto">
-            What others say about Appliance Repair Knights
+            What homeowners across the GTA &amp; Southern Ontario say about Appliance Repair Knights
           </p>
         </div>
 
-        <!-- Review Slider with Outside Arrows -->
-        <div class="relative flex items-center justify-center gap-4 sm:gap-8">
-          <button type="button" onclick="prevReview()" aria-label="Previous Review"
-            class="hidden sm:flex w-10 h-10 items-center justify-center text-brandOrange hover:text-brandOrangeHover transition-colors cursor-pointer shrink-0">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-            </svg>
+        <!-- 3-Column Google-Style Review Cards -->
+        <div id="google-reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5 text-left"></div>
+
+        <!-- Subtle Carousel Controls -->
+        <div class="flex items-center justify-center gap-3 mt-7">
+          <button type="button" onclick="prevReview()" aria-label="Previous Reviews"
+            class="w-9 h-9 rounded-full bg-white border border-slate-200 hover:border-brandOrange text-brandOrange flex items-center justify-center text-base font-bold shadow-2xs cursor-pointer transition-colors">
+            &#8249;
           </button>
-
-          <div class="bg-white px-6 py-8 sm:px-12 sm:py-11 rounded-md border border-slate-100 max-w-2xl w-full shadow-md">
-            <p id="review-text" class="text-slate-600 text-sm sm:text-[15px] leading-relaxed mb-5 font-normal transition-opacity duration-150">
-              My washing machine broke but these guys completely saved the day. The technician arrived on time, diagnosed
-              the issue quickly, and fixed it with zero hidden fees. Reliable same-day service!
-            </p>
-            <div class="text-amber-500 text-base tracking-widest mb-2.5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <div id="review-author" class="text-xs sm:text-[13px] transition-opacity duration-150">
-              <strong class="text-slate-900 font-bold">Shehraj Singh, Brampton,</strong> <span class="text-slate-500 font-medium">Washing Machine Repair</span>
-            </div>
-
-            <!-- Mobile Prev / Next Buttons -->
-            <div class="flex sm:hidden items-center justify-center gap-4 mt-5">
-              <button type="button" onclick="prevReview()" aria-label="Previous Review"
-                class="w-8 h-8 rounded-full border border-slate-300 text-brandOrange flex items-center justify-center text-sm font-bold cursor-pointer">
-                &#8249;
-              </button>
-              <button type="button" onclick="nextReview()" aria-label="Next Review"
-                class="w-8 h-8 rounded-full border border-slate-300 text-brandOrange flex items-center justify-center text-sm font-bold cursor-pointer">
-                &#8250;
-              </button>
-            </div>
-          </div>
-
-          <button type="button" onclick="nextReview()" aria-label="Next Review"
-            class="hidden sm:flex w-10 h-10 items-center justify-center text-brandOrange hover:text-brandOrangeHover transition-colors cursor-pointer shrink-0">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
+          <span id="review-page-indicator" class="text-xs font-semibold text-slate-500">1 / 2</span>
+          <button type="button" onclick="nextReview()" aria-label="Next Reviews"
+            class="w-9 h-9 rounded-full bg-white border border-slate-200 hover:border-brandOrange text-brandOrange flex items-center justify-center text-base font-bold shadow-2xs cursor-pointer transition-colors">
+            &#8250;
           </button>
         </div>
 
@@ -2729,17 +2746,18 @@
       </div>
 
       <form id="ppc-modal-form" onsubmit="event.preventDefault(); submitLeadForm('modal');" class="space-y-3">
-        <div>
-          <input type="text" id="modal-name" required placeholder="Full Name *"
-            class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
+        <div id="modal-selected-issue-pill" class="hidden bg-orange-50 border border-brandOrange/30 px-3 py-2 text-xs text-slate-800 font-semibold flex items-center justify-between gap-2">
+          <span>Issue: <strong id="modal-selected-issue-text" class="text-brandOrange"></strong></span>
+          <button type="button" onclick="clearSelectedIssue()" class="text-slate-400 hover:text-slate-700 text-xs font-bold cursor-pointer">&times;</button>
         </div>
+        <input type="hidden" id="modal-issue" value="">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
-            <input type="tel" id="modal-phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
+            <input type="text" id="modal-name" required placeholder="Full Name *" autocomplete="name"
               class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
           </div>
           <div>
-            <input type="email" id="modal-email" placeholder="Email Address (Optional)"
+            <input type="tel" id="modal-phone" required placeholder="Phone Number *" inputmode="tel" autocomplete="tel" maxlength="14"
               class="w-full px-4 py-3 rounded-none border border-slate-300 text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium">
           </div>
         </div>
@@ -2784,10 +2802,14 @@
             </select>
           </div>
         </div>
+        <div>
+          <input type="email" id="modal-email" placeholder="Email Address (Optional)" autocomplete="email"
+            class="w-full px-4 py-2.5 rounded-none border border-slate-200 text-xs sm:text-sm focus:ring-2 focus:ring-brandOrange outline-none font-medium text-slate-600">
+        </div>
 
         <button type="submit" id="modal-submit-btn"
-          class="w-full bg-white hover:bg-blue-50/70 text-brandBlue border-2 border-brandBlue font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-2xs transition-all uppercase tracking-wider cursor-pointer mt-2">
-          <span>CHECK AVAILABILITY &amp; BOOK →</span>
+          class="w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-5 rounded-full text-xs sm:text-sm shadow-md hover:shadow-lg transition-all uppercase tracking-wider cursor-pointer mt-2">
+          <span>REQUEST SAME-DAY CALLBACK &rarr;</span>
         </button>
 
         <p class="text-[11px] text-center text-slate-500 font-medium pt-1">
@@ -2871,7 +2893,54 @@
       openLeadModal();
     }
 
-    function openLeadModal() {
+    function clearSelectedIssue() {
+      var issueInput = document.getElementById('modal-issue');
+      var pill = document.getElementById('modal-selected-issue-pill');
+      if (issueInput) issueInput.value = '';
+      if (pill) pill.classList.add('hidden');
+    }
+
+    function selectProblemIssue(issueText) {
+      openLeadModal(issueText);
+    }
+
+    function openLeadModal(issueText) {
+      var issueInput = document.getElementById('modal-issue');
+      var issuePill = document.getElementById('modal-selected-issue-pill');
+      var issueLabel = document.getElementById('modal-selected-issue-text');
+      if (issueText && typeof issueText === 'string') {
+        if (issueInput) issueInput.value = issueText;
+        if (issueLabel) issueLabel.textContent = issueText;
+        if (issuePill) issuePill.classList.remove('hidden');
+      } else {
+        clearSelectedIssue();
+      }
+      // Auto-preselect appliance & city from URL params for ad-to-page message match
+      try {
+        var params = window._ppcParams || (typeof getPpcRouteParams === 'function' ? getPpcRouteParams() : {});
+        if (params.service) {
+          var sMap = {
+            refrigerator: 'Refrigerator', fridge: 'Refrigerator', freezer: 'Refrigerator',
+            washer: 'Washing Machine', 'washing-machine': 'Washing Machine',
+            dryer: 'Clothes Dryer', 'clothes-dryer': 'Clothes Dryer',
+            dishwasher: 'Dishwasher',
+            stove: 'Oven & Stove', oven: 'Oven & Stove', range: 'Oven & Stove', cooktop: 'Oven & Stove',
+            microwave: 'Microwave'
+          };
+          var appSel = document.getElementById('modal-appliance');
+          if (appSel && sMap[params.service]) appSel.value = sMap[params.service];
+        }
+        if (params.city) {
+          var citySel = document.getElementById('modal-city');
+          if (citySel && !citySel.value) {
+            var formattedCity = params.city.split('-').map(function (w) {
+              return w.charAt(0).toUpperCase() + w.slice(1);
+            }).join(' ');
+            setSelectCityValue(citySel, formattedCity);
+          }
+        }
+      } catch (e) { }
+
       document.getElementById('ppc-quote-modal').classList.remove('hidden');
       const nameInput = document.getElementById('modal-name');
       if (nameInput) {
@@ -2883,6 +2952,29 @@
     function closeLeadModal() {
       document.getElementById('ppc-quote-modal').classList.add('hidden');
     }
+
+    // Pre-fill hidden inline hero fields from URL params
+    (function prefillInlineHeroForm() {
+      try {
+        var params = window._ppcParams || (typeof getPpcRouteParams === 'function' ? getPpcRouteParams() : {});
+        var sMap = {
+          refrigerator: 'Refrigerator', fridge: 'Refrigerator', freezer: 'Refrigerator',
+          washer: 'Washing Machine', 'washing-machine': 'Washing Machine',
+          dryer: 'Clothes Dryer', 'clothes-dryer': 'Clothes Dryer',
+          dishwasher: 'Dishwasher',
+          stove: 'Oven & Stove', oven: 'Oven & Stove', range: 'Oven & Stove', cooktop: 'Oven & Stove',
+          microwave: 'Microwave'
+        };
+        var appEl = document.getElementById('inline-appliance');
+        if (appEl && params.service && sMap[params.service]) appEl.value = sMap[params.service];
+        var cityEl = document.getElementById('inline-city');
+        if (cityEl && params.city) {
+          cityEl.value = params.city.split('-').map(function (w) {
+            return w.charAt(0).toUpperCase() + w.slice(1);
+          }).join(' ');
+        }
+      } catch (e) { }
+    })();
 
     // Auto-Format Phone Input (e.g. (905) 717-8905)
     (function initPhoneMask() {
@@ -2914,7 +3006,11 @@
       const phone = document.getElementById(formPrefix + '-phone').value.trim();
       const email = document.getElementById(formPrefix + '-email').value.trim();
       const city = document.getElementById(formPrefix + '-city').value;
-      const appliance = document.getElementById(formPrefix + '-appliance').value;
+      const baseAppliance = document.getElementById(formPrefix + '-appliance').value;
+      const selectedIssueEl = document.getElementById('modal-issue');
+      const appliance = (formPrefix === 'modal' && selectedIssueEl && selectedIssueEl.value)
+        ? baseAppliance + ' (' + selectedIssueEl.value + ')'
+        : baseAppliance;
       const submitBtn = document.getElementById(formPrefix + '-submit-btn');
 
       if (!name || !phone || !city) return;
@@ -3046,65 +3142,80 @@
     let curRevIdx = 0;
     let reviewAutoTimer = null;
 
-    function updateReviewUI(smooth = true) {
-      const textEl = document.getElementById('review-text');
-      const authorEl = document.getElementById('review-author');
-      if (!textEl || !authorEl) return;
-
-      const rev = reviewsData[curRevIdx];
-      const cleanCity = (rev.city || '').replace(', ON', '');
-      const authorHTML = `<strong class="text-slate-900 font-bold">${rev.author}, ${cleanCity},</strong> <span class="text-slate-500 font-medium">${rev.service || 'Appliance Repair'}</span>`;
-
-      if (smooth) {
-        textEl.style.opacity = '0';
-        authorEl.style.opacity = '0';
-        setTimeout(() => {
-          textEl.textContent = rev.quote;
-          authorEl.innerHTML = authorHTML;
-          textEl.style.opacity = '1';
-          authorEl.style.opacity = '1';
-        }, 150);
-      } else {
-        textEl.textContent = rev.quote;
-        authorEl.innerHTML = authorHTML;
+    function updateReviewUI() {
+      const grid = document.getElementById('google-reviews-grid');
+      if (!grid || !reviewsData.length) return;
+      const perPage = 3;
+      const totalPages = Math.max(1, Math.ceil(reviewsData.length / perPage));
+      const pageIdx = curRevIdx % totalPages;
+      const start = pageIdx * perPage;
+      const slice = [];
+      for (let i = 0; i < perPage; i++) {
+        slice.push(reviewsData[(start + i) % reviewsData.length]);
       }
+
+      grid.innerHTML = slice.map(rev => {
+        const cleanCity = (rev.city || '').replace(', ON', '');
+        const initials = rev.initials || (rev.author ? rev.author.split(' ').map(w => w[0]).join('').slice(0, 2) : 'AK');
+        const avatarColor = rev.color || 'bg-brandBlue';
+        return `
+          <div class="bg-white border border-slate-200/90 p-5 sm:p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-full ${avatarColor} text-white font-heading font-extrabold text-xs flex items-center justify-center shrink-0">
+                    ${initials}
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-bold text-slate-900 text-sm truncate">${rev.author}</div>
+                    <div class="text-[11.5px] text-slate-500 font-medium truncate">${cleanCity} &bull; ${rev.service || 'Appliance Repair'}</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 shrink-0 mt-0.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                </svg>
+              </div>
+              <div class="flex items-center gap-2 mb-2.5">
+                <span class="text-amber-500 text-xs tracking-wider" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-[11px] font-semibold text-emerald-700">&#10003; Verified Customer</span>
+              </div>
+              <p class="text-slate-600 text-[13.5px] leading-relaxed m-0">"${rev.quote}"</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const indicator = document.getElementById('review-page-indicator');
+      if (indicator) indicator.textContent = (pageIdx + 1) + ' / ' + totalPages;
     }
 
     function resetReviewTimer() {
       if (reviewAutoTimer) clearInterval(reviewAutoTimer);
-      reviewAutoTimer = setInterval(nextReview, 5500);
+      reviewAutoTimer = setInterval(nextReview, 6500);
     }
 
     function nextReview() {
-      curRevIdx = (curRevIdx + 1) % reviewsData.length;
+      const totalPages = Math.max(1, Math.ceil(reviewsData.length / 3));
+      curRevIdx = (curRevIdx + 1) % totalPages;
       updateReviewUI();
       resetReviewTimer();
     }
 
     function prevReview() {
-      curRevIdx = (curRevIdx - 1 + reviewsData.length) % reviewsData.length;
+      const totalPages = Math.max(1, Math.ceil(reviewsData.length / 3));
+      curRevIdx = (curRevIdx - 1 + totalPages) % totalPages;
       updateReviewUI();
       resetReviewTimer();
     }
 
     (function initReviewSlider() {
-      const reviewSection = document.getElementById('reviews');
-      if (!reviewSection) return;
-
-      const textEl = document.getElementById('review-text');
-      const authorEl = document.getElementById('review-author');
-      if (textEl) textEl.style.transition = 'opacity 0.2s ease-in-out';
-      if (authorEl) authorEl.style.transition = 'opacity 0.2s ease-in-out';
-
+      const grid = document.getElementById('google-reviews-grid');
+      if (!grid) return;
+      updateReviewUI();
       resetReviewTimer();
-
-      const card = reviewSection.querySelector('.relative.bg-white');
-      if (card) {
-        card.addEventListener('mouseenter', () => { if (reviewAutoTimer) clearInterval(reviewAutoTimer); });
-        card.addEventListener('mouseleave', resetReviewTimer);
-        card.addEventListener('touchstart', () => { if (reviewAutoTimer) clearInterval(reviewAutoTimer); }, { passive: true });
-        card.addEventListener('touchend', resetReviewTimer, { passive: true });
-      }
     })();
 
     // Smart Sticky Mobile Bar On-Scroll Reveal (Cleaner Above-The-Fold CRO)
@@ -3647,6 +3758,7 @@
         const probList = document.querySelector('#card-common-problems ul') || document.querySelector('#services-problems ul:first-of-type');
         if (probList && matchedService && matchedService.problems) {
           const problemItems = matchedService.problems.concat(['And more']);
+          probList.className = 'ref-bullet-list';
           probList.innerHTML = problemItems.map(p => `
             <li class="ref-bullet-item">
               <span class="ref-bullet-dot"></span>
