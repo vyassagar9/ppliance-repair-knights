@@ -4,9 +4,9 @@ $all_locations = require __DIR__ . '/../locations/location-data.php';
 
 $base_url = '../';
 $current_page = 'brands';
-$page_title = 'Bosch Appliance Repair Toronto & GTA | Same-Day Service';
-$page_description = 'Certified same-day Bosch appliance repair across Toronto & GTA. Expert diagnostics for Bosch dishwashers, fridges, washers & ovens. Call 905-717-8905.';
-$page_keywords = 'bosch dishwasher repair, bosh appliance repair, bosch appliance repair toronto, bosch appliance repair near me, bosch fridge repair, bosch error code e15';
+$page_title = 'Bosch Appliance Repair & Dishwasher Service Toronto | GTA';
+$page_description = 'Certified same-day Bosch dishwasher & appliance repair across Toronto & GTA. Expert diagnostics for Bosch 300/500/800 dishwashers, fridges, washers & ovens—diagnostic fee waived w/ repair. Call 905-717-8905.';
+$page_keywords = 'bosch dishwasher repair, bosch appliance repair, bosch dishwasher repair toronto, bosch appliance repair toronto, bosch appliance repair near me, bosch fridge repair, bosch error code e15';
 $canonical_url = 'https://www.appliancerepairknights.com/brands/bosch-appliance-repair';
 
 $gmb_rating = defined('GMB_RATING_VALUE') ? GMB_RATING_VALUE : '5.0';

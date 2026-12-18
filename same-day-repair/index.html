@@ -3866,11 +3866,11 @@
         } else {
           document.documentElement.classList.remove('is-coffee-hero');
         }
-        const defaultRegion = isCoffeeService ? 'Toronto & the GTA' : 'Across Southern Ontario';
+        const defaultRegion = isCoffeeService ? 'Toronto & Surrounding Areas' : 'Across Southern Ontario';
         if (params.isNearMe && !cityName) {
           document.title = `Same-Day ${brandPrefix}${srvName} Repair Near You | Local Certified Technicians`;
         } else {
-          document.title = `Same-Day ${brandPrefix}${srvName} Repair ${cityName ? 'in ' + cityName : (isCoffeeService ? 'in Toronto & the GTA' : 'Across Southern Ontario')} | Local Certified Technicians`;
+          document.title = `Same-Day ${brandPrefix}${srvName} Repair ${cityName ? 'in ' + cityName : (isCoffeeService ? 'in Toronto & Surrounding Areas' : 'Across Southern Ontario')} | Local Certified Technicians`;
         }
 
         const isApplianceHero = !matchedService || matchedService.key === 'appliance';
@@ -3937,7 +3937,7 @@
           } else if (cityName) {
             subTitle.innerHTML = `<span>${cityName} &amp; Surrounding Areas${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
           } else if (isCoffeeService) {
-            subTitle.innerHTML = `<span>Toronto &amp; GTA${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
+            subTitle.innerHTML = `<span>Toronto &amp; Surrounding Areas${sep}Same-Day Dispatch${sepFee}${feeTag}</span>`;
           } else {
             subTitle.innerHTML = `<span>Kitchener-Waterloo${sep}Guelph${sep}Caledon${sep}Mississauga${sep}Oakville${sepFee}${feeTag}</span>`;
           }
@@ -4126,7 +4126,7 @@
 
         const techH2 = document.querySelector('#technicians-at-work h2');
         if (techH2) {
-          const regionLabel = cityName ? (cityName + ' &amp; Surrounding Areas') : (isCoffeeService ? 'Toronto &amp; the GTA' : 'Southern Ontario');
+          const regionLabel = cityName ? (cityName + ' &amp; Surrounding Areas') : (isCoffeeService ? 'Toronto &amp; Surrounding Areas' : 'Southern Ontario');
           if (matchedService && matchedService.key !== 'appliance') {
             techH2.innerHTML = `Our ${sShortName} Technicians at Work Across <span class="text-brandBlue">${regionLabel}</span>`;
           } else {
@@ -4137,7 +4137,7 @@
         if (isCoffeeService) {
           const saSub = document.getElementById('service-areas-subtitle');
           if (saSub) {
-            saSub.textContent = 'Our coffee & espresso technicians service Toronto and the Greater Toronto Area (GTA), including:';
+            saSub.textContent = 'Our coffee & espresso technicians service Toronto and surrounding areas, including:';
           }
           const citiesContainer = document.getElementById('cities-pill-container');
           if (citiesContainer) {
@@ -4156,7 +4156,7 @@
           }
           const footerCoverage = document.getElementById('footer-coverage-list');
           if (footerCoverage) {
-            footerCoverage.innerHTML = '<li>Toronto &amp; GTA</li>';
+            footerCoverage.innerHTML = '<li>Toronto &amp; Surrounding Areas</li>';
           }
           const modalCity = document.getElementById('modal-city');
           if (modalCity) {
