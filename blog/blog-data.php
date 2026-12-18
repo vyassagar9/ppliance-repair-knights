@@ -1591,7 +1591,6 @@ HTML
   ],
 
   'dishwasher-leaking-water-kitchen-floor' => [
-    'status' => 'draft',
     'slug' => 'dishwasher-leaking-water-kitchen-floor',
     'title' => 'Dishwasher Leaking Water Onto Your Kitchen Floor? Why It Happens & What to Do',
     'meta_title' => 'Dishwasher Leaking Water? Causes & Safe Steps',
@@ -1601,8 +1600,8 @@ HTML
     'category' => 'Dishwasher Repair',
     'category_slug' => 'dishwasher',
     'service_link' => 'services/dishwasher-repair',
-    'date_published' => '2026-12-10',
-    'date_modified' => '2026-12-10',
+    'date_published' => '2026-12-18',
+    'date_modified' => '2026-12-18',
     'author' => 'Appliance Repair Knights Certified Technicians',
     'author_role' => 'Licensed Diagnostic & Field Team',
     'read_time' => '5 min read',
