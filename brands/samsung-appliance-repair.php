@@ -4,8 +4,8 @@ $all_locations = require __DIR__ . '/../locations/location-data.php';
 
 $base_url = '../';
 $current_page = 'brands';
-$page_title = 'Samsung Appliance Repair Toronto & GTA | Same-Day Service';
-$page_description = 'Looking for Samsung appliance repair near you? Certified same-day diagnostics across Toronto & GTA for Samsung fridges, washers, dryers & stoves. Call 905-717-8905!';
+$page_title = 'Samsung Appliance Repair | Greater Toronto Area';
+$page_description = 'Same-day Samsung appliance repair across the GTA. Certified techs fix fridges, washers, dryers & stoves. Fee waived w/ repair. Call 905-717-8905.';
 $page_keywords = 'samsung appliance repair, samsung fridge repair, samsung washer repair, samsung appliance repair near me, samsung dryer repair, samsung appliance repair knights';
 $canonical_url = 'https://www.appliancerepairknights.com/brands/samsung-appliance-repair';
 
@@ -84,7 +84,7 @@ $custom_head_schema = <<<HTML
           { "@type": "City", "name": "Hamilton" },
           { "@type": "City", "name": "Richmond Hill" }
         ],
-        "description": "Professional same-day Samsung appliance repair services across Toronto and the Greater Toronto Area. We diagnose and fix Samsung French-door refrigerators, ice makers, VRT washers, dryers, dishwashers, and ranges using genuine quality replacement parts."
+        "description": "Professional same-day Samsung appliance repair services across the Greater Toronto Area. We diagnose and fix Samsung French-door refrigerators, ice makers, VRT washers, dryers, dishwashers, and ranges using genuine quality replacement parts."
       },
       {
         "@type": "BreadcrumbList",
@@ -769,7 +769,7 @@ include __DIR__ . '/../head.php';
           Ready for Fast, Professional Samsung Appliance Repair?
         </h2>
         <p class="text-[14px] sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
-          Looking for trusted Samsung appliance repair near you across Toronto &amp; the GTA? Book online in under 60 seconds or call our local dispatch hotline now. Diagnostic service call fee is completely waived when you proceed with your repair.
+          Looking for trusted Samsung appliance repair near you across the Greater Toronto Area? Book online in under 60 seconds or call our local dispatch hotline now. Diagnostic service call fee is completely waived when you proceed with your repair.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">

@@ -2,8 +2,8 @@
 require_once __DIR__ . '/../config.php';
 $base_url = '../';
 $current_page = 'coffee-machine';
-$page_title = 'Coffee & Espresso Machine Repair | Toronto & GTA';
-$page_description = 'Same-day coffee & espresso machine repair across Toronto & GTA. Built-in home & commercial brewers (Breville, DeLonghi, Gaggia). Fee waived with repair.';
+$page_title = 'Coffee & Espresso Machine Repair | Greater Toronto Area';
+$page_description = 'Same-day coffee & espresso machine repair across the GTA. Built-in home & commercial brewers (Breville, DeLonghi, Gaggia). Fee waived with repair.';
 $page_keywords = 'coffee machine repair toronto, office coffee machine repair gta, espresso machine repair, commercial coffee maker maintenance, built-in coffee system service, gaggia repair, mastrena repair, bunn repair, breville repair, delonghi repair, bravilor bonamat repair, saeco professional repair, nespresso repair, vki coffee repair, keurig repair';
 $canonical_url = 'https://www.appliancerepairknights.com/services/coffee-machine-repair';
 $og_image = 'https://www.appliancerepairknights.com/img/coffee-machine-repair-service.webp';
@@ -92,9 +92,10 @@ $custom_head_schema = <<<HTML
           { "@type": "AdministrativeArea", "name": "Vaughan" },
           { "@type": "AdministrativeArea", "name": "Markham" },
           { "@type": "AdministrativeArea", "name": "Oakville" },
+          { "@type": "AdministrativeArea", "name": "Burlington" },
           { "@type": "AdministrativeArea", "name": "Hamilton" }
         ],
-        "description": "Professional on-site repair, deep servicing, and scheduled preventative maintenance for residential built-in coffee systems and commercial office espresso machines across Toronto and the Greater Toronto Area."
+        "description": "Professional on-site repair, deep servicing, and scheduled preventative maintenance for residential built-in coffee systems and commercial office espresso machines across the Greater Toronto Area."
       },
       {
         "@type": "BreadcrumbList",
@@ -136,7 +137,7 @@ $custom_head_schema = <<<HTML
         "name": "Do you repair both home coffee machines and commercial office coffee systems?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. We provide comprehensive on-site diagnostics, repairs, and maintenance for both residential appliances (luxury built-in cabinetry systems, bean-to-cup brewers, and countertop espresso machines) and commercial office equipment (corporate breakroom coffee stations, high-capacity batch brewers, and commercial espresso systems) across Toronto and the GTA."
+          "text": "Yes. We provide comprehensive on-site diagnostics, repairs, and maintenance for both residential appliances (luxury built-in cabinetry systems, bean-to-cup brewers, and countertop espresso machines) and commercial office equipment (corporate breakroom coffee stations, high-capacity batch brewers, and commercial espresso systems) across the Greater Toronto Area."
         }
       },
       {
@@ -218,7 +219,7 @@ include __DIR__ . '/../head.php';
           </h1>
 
           <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
-            Professional on-site diagnostics, urgent breakdown repairs, and preventative maintenance across Toronto &amp; the GTA. From luxury built-in kitchen coffee systems to high-volume office breakroom espresso brewers, we keep your coffee flowing flawlessly.
+            Professional on-site diagnostics, urgent breakdown repairs, and preventative maintenance across the Greater Toronto Area. From luxury built-in kitchen coffee systems to high-volume office breakroom espresso brewers, we keep your coffee flowing flawlessly.
           </p>
 
           <!-- Dual Target Indicator Pills -->
@@ -406,7 +407,7 @@ include __DIR__ . '/../head.php';
           <div class="bg-white border border-bordercolor rounded-2xl overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
               <div class="h-52 sm:h-60 w-full bg-slate-100 overflow-hidden relative">
-                <img src="../img/residential-coffee-machine.webp" alt="Residential Built-In and Countertop Coffee Machine Repair" title="Residential Coffee Machine Repair Toronto &amp; GTA" width="800" height="450" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="../img/residential-coffee-machine.webp" alt="Residential Built-In and Countertop Coffee Machine Repair" title="Residential Coffee Machine Repair — Greater Toronto Area" width="800" height="450" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <div class="absolute inset-x-0 top-0 h-16 pointer-events-none" style="background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 100%);"></div>
                 <div class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-white text-[11px] font-extrabold uppercase tracking-wider shadow-lg" style="background-color: #0A2E52; border: 1px solid rgba(255, 255, 255, 0.25);">
                   <svg class="w-3.5 h-3.5 text-brandOrange" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
@@ -450,7 +451,7 @@ include __DIR__ . '/../head.php';
           <div class="bg-white border border-bordercolor rounded-2xl overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
               <div class="h-52 sm:h-60 w-full bg-slate-100 overflow-hidden relative">
-                <img src="../img/commercial-coffee-machine.webp" alt="Commercial and Office Espresso Coffee System Maintenance" title="Commercial Office Coffee Machine Repair Toronto &amp; GTA" width="800" height="450" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="../img/commercial-coffee-machine.webp" alt="Commercial and Office Espresso Coffee System Maintenance" title="Commercial Office Coffee Machine Repair — Greater Toronto Area" width="800" height="450" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <div class="absolute inset-x-0 top-0 h-16 pointer-events-none" style="background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 100%);"></div>
                 <div class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-white text-[11px] font-extrabold uppercase tracking-wider shadow-lg bg-brandOrange" style="background-color: #FF6B00; border: 1px solid rgba(255, 255, 255, 0.25);">
                   <svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"></path></svg>
@@ -506,7 +507,7 @@ include __DIR__ . '/../head.php';
 
         <!-- Image -->
         <div class="h-64 sm:h-80 md:h-96 bg-slate-200 rounded-xl overflow-hidden flex items-center justify-center border border-bordercolor shadow-sm">
-          <img src="../img/coffee-machine-repair-service.webp" alt="Licensed Technician Diagnosing and Repairing Internal Mechanics of an Espresso Machine with Precision Calibrated Tools" title="Professional Coffee &amp; Espresso Machine Diagnostics and Repair Services in Toronto &amp; GTA" width="1280" height="720" loading="lazy" decoding="async" class="object-cover w-full h-full">
+          <img src="../img/coffee-machine-repair-service.webp" alt="Licensed Technician Diagnosing and Repairing Internal Mechanics of an Espresso Machine with Precision Calibrated Tools" title="Professional Coffee &amp; Espresso Machine Diagnostics and Repair Services in the Greater Toronto Area" width="1280" height="720" loading="lazy" decoding="async" class="object-cover w-full h-full">
         </div>
       </div>
 
@@ -515,10 +516,10 @@ include __DIR__ . '/../head.php';
         
         <!-- GTA Areas Widget -->
         <div class="bg-white border border-bordercolor rounded-xl p-6 shadow-sm space-y-4">
-          <h4 class="font-heading font-bold text-primary text-base border-b border-slate-100 pb-2">Coffee Machine Service Areas</h4>
+          <h3 class="font-heading font-bold text-primary text-base border-b border-slate-100 pb-2">Coffee Machine Service Areas</h3>
           <p class="text-xs text-slate-500 leading-relaxed">Prompt technician dispatch for homes and corporate facilities across:</p>
           <div class="grid grid-cols-2 gap-2 text-xs font-semibold text-secondary">
-            <a href="../locations/toronto-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Toronto</a>
+            <a href="../locations/toronto/coffee-machine-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Toronto</a>
             <a href="../locations/mississauga-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Mississauga</a>
             <a href="../locations/brampton-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Brampton</a>
             <a href="../locations/vaughan-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Vaughan</a>
@@ -537,7 +538,7 @@ include __DIR__ . '/../head.php';
           <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-accent/20 text-accent text-[11px] font-bold uppercase tracking-wider">
             Office Coffee Continuity
           </div>
-          <h4 class="font-heading font-bold text-lg leading-snug text-white">Need Regular Preventative Maintenance for Your Office?</h4>
+          <h3 class="font-heading font-bold text-lg leading-snug text-white">Need Regular Preventative Maintenance for Your Office?</h3>
           <p class="text-xs text-slate-200 leading-relaxed">
             Avoid sudden morning coffee outages in your workplace. We offer scheduled filter replacements, sanitary descaling, and gasket overhauls tailored to corporate breakroom usage.
           </p>
@@ -717,7 +718,7 @@ include __DIR__ . '/../head.php';
               </span>
             </summary>
             <div class="pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 mt-3">
-              Yes. We provide complete diagnostics, repair, and maintenance for both residential units (luxury built-in cabinet coffee makers, bean-to-cup systems, and countertop espresso machines) and commercial office equipment (corporate breakroom coffee machines, high-capacity batch drip systems, and commercial espresso units) across Toronto and the GTA.
+              Yes. We provide complete diagnostics, repair, and maintenance for both residential units (luxury built-in cabinet coffee makers, bean-to-cup systems, and countertop espresso machines) and commercial office equipment (corporate breakroom coffee machines, high-capacity batch drip systems, and commercial espresso units) across the Greater Toronto Area.
             </div>
           </details>
 

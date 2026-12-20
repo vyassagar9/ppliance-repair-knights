@@ -11,7 +11,7 @@ $base_url = '../../';
 $current_page = 'locations';
 
 $page_title = 'Refrigerator Repair Toronto | Same-Day Certified Technicians';
-$page_description = 'Professional refrigerator repair in Toronto & GTA. Fast diagnostics for cooling issues, compressor faults, defrost leaks, and ice makers. Written warranty. Call 905-717-8905.';
+$page_description = 'Same-day refrigerator repair in Toronto. Cooling faults, compressors, defrost leaks & ice makers fixed with written warranty. Call 905-717-8905.';
 $page_keywords = 'refrigerator repair toronto, fridge repair toronto, fridge not cooling toronto, refrigerator repair north york, downtown toronto fridge repair, same day fridge repair toronto, sub zero fridge repair toronto, samsung fridge repair toronto, lg fridge repair toronto';
 $canonical_url = 'https://www.appliancerepairknights.com/locations/toronto/refrigerator-repair';
 $robots_meta = 'index, follow';
@@ -569,12 +569,12 @@ require_once __DIR__ . '/../../head.php';
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
             <div class="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-4 space-y-2">
-              <h4 class="font-bold text-emerald-900 flex items-center gap-2 text-sm">
+              <h3 class="font-bold text-emerald-900 flex items-center gap-2 text-sm">
                 <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 inline-flex items-center justify-center flex-shrink-0">
                   <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
                 </span>
                 <span>When Repair Is the Smarter Choice:</span>
-              </h4>
+              </h3>
               <ul class="space-y-1.5 text-slate-700">
                 <li>• Refrigerator is under 8 to 10 years old.</li>
                 <li>• Fault is in an accessible part (relays, fans, heaters, sensors).</li>
@@ -584,12 +584,12 @@ require_once __DIR__ . '/../../head.php';
             </div>
 
             <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-4 space-y-2">
-              <h4 class="font-bold text-amber-900 flex items-center gap-2 text-sm">
+              <h3 class="font-bold text-amber-900 flex items-center gap-2 text-sm">
                 <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-600 inline-flex items-center justify-center flex-shrink-0">
                   <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
                 </span>
                 <span>When Replacement May Be Wiser:</span>
-              </h4>
+              </h3>
               <ul class="space-y-1.5 text-slate-700">
                 <li>• Unit is past 12 to 15 years of operating life.</li>
                 <li>• Sealed internal refrigerant lines suffer non-repairable leaks.</li>
@@ -600,7 +600,7 @@ require_once __DIR__ . '/../../head.php';
           </div>
 
           <p class="text-xs text-slate-500 italic pt-1">
-            * Our technician provides a comprehensive diagnostic inspection first, so you make the decision with complete clarity and no pressure.
+            * Our technician provides a comprehensive diagnostic inspection first, so you make the decision with complete clarity and no pressure. Read our full <a href="../../blog/refrigerator-repair-cost-toronto" class="not-italic text-brandBlue font-semibold hover:underline">Toronto Refrigerator Repair vs Replace Guide</a> for detailed age and component factors.
           </p>
         </div>
       </div>
@@ -668,7 +668,7 @@ require_once __DIR__ . '/../../head.php';
 
           <div class="lg:col-span-6">
             <div class="bg-white rounded-2xl p-6 border border-bordercolor shadow-xs">
-              <h4 class="font-heading font-bold text-primary text-sm mb-3 uppercase tracking-wider">Primary Toronto Communities Serviced:</h4>
+              <h3 class="font-heading font-bold text-primary text-sm mb-3 uppercase tracking-wider">Primary Toronto Communities Serviced:</h3>
               <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-semibold text-secondary">
                 <span class="p-2 rounded bg-slate-50 border border-slate-100">Downtown Toronto</span>
                 <span class="p-2 rounded bg-slate-50 border border-slate-100">North York</span>

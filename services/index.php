@@ -4,7 +4,7 @@
  * Appliance Repair Knights Ltd.
  *
  * Comprehensive Pillar Page showcasing all 7 certified repair services
- * across Toronto & the Greater Toronto Area (GTA).
+ * across the Greater Toronto Area.
  * High-converting CRO layout, rich E-E-A-T trust signals, and Google-compliant schema.
  */
 
@@ -12,8 +12,8 @@ require_once __DIR__ . '/../config.php';
 
 $base_url = '../';
 $current_page = 'services';
-$page_title = 'Appliance Repair Services Toronto & GTA | Knights';
-$page_description = 'Certified same-day appliance repair across Toronto & GTA. Fast diagnostics for refrigerators, washers, dishwashers, dryers & stoves. Call 905-717-8905.';
+$page_title = 'Appliance Repair Services | Greater Toronto Area';
+$page_description = 'Certified same-day appliance repair across the GTA & surrounding areas. Fridges, washers, dishwashers, dryers & stoves fixed. Call 905-717-8905.';
 $page_keywords = 'appliance repair services toronto, GTA appliance repair, refrigerator repair, washer repair, coffee machine repair, dishwasher repair, dryer repair, stove repair, microwave repair';
 $canonical_url = 'https://www.appliancerepairknights.com/services';
 $og_image = 'https://www.appliancerepairknights.com/img/appliance-repair-banner.webp';
@@ -56,7 +56,7 @@ $services = [
         'badge'       => 'Front & Top-Load Specialist',
         'badge_color' => 'bg-emerald-50 text-emerald-700 border-emerald-200',
         'image'       => 'img/washing-machine-studio.webp',
-        'image_alt'   => 'Professional Washing Machine Repair in Toronto and GTA',
+        'image_alt'   => 'Professional Washing Machine Repair in the Greater Toronto Area',
         'summary'     => 'Prompt repairs for front-load and top-load washers failing to drain, spin, or lock. Mobile technicians equipped with common genuine quality pumps, belts, and valves.',
         'types'       => ['Front-Load Washers', 'Top-Load Agitators', 'High-Efficiency Impellers', 'Stackable Laundry Sets'],
         'issues'      => [
@@ -78,7 +78,7 @@ $services = [
         'badge_color' => 'bg-amber-50 text-amber-800 border-amber-200',
         'image'       => 'img/coffee-machine-studio.webp',
         'image_alt'   => 'Luxury Built-In and Commercial Coffee Machine Repair',
-        'summary'     => 'Specialized diagnostics and on-site servicing for luxury residential built-in coffee systems and commercial office espresso machines across Toronto & GTA.',
+        'summary'     => 'Specialized diagnostics and on-site servicing for luxury residential built-in coffee systems and commercial office espresso machines across the Greater Toronto Area.',
         'types'       => ['Built-In Kitchen Systems', 'Bean-to-Cup Units', 'Commercial Office Espresso', 'Prosumer Dual Boilers'],
         'issues'      => [
             'Low brew pressure or coffee trickling slowly drop-by-drop',
@@ -116,12 +116,12 @@ $services = [
         'rel_url'     => 'services/dryer-repair',
         'name'        => 'Dryer Repair & Duct Venting',
         'short_name'  => 'Dryer Repair',
-        'badge'       => 'Electric & Gas Dryer Care',
+        'badge'       => 'Electric & Heat-Pump Care',
         'badge_color' => 'bg-rose-50 text-rose-700 border-rose-200',
         'image'       => 'img/service-card-dryer.webp',
-        'image_alt'   => 'Electric and Gas Clothes Dryer Repair in Toronto',
+        'image_alt'   => 'Electric Clothes Dryer Repair in Toronto',
         'summary'     => 'Stop wasting energy running multiple cycles. We test and replace heating elements, thermal fuses, rollers, and motors to restore safe, fast drying.',
-        'types'       => ['Electric Clothes Dryers', 'Gas Dryers', 'Compact Heat Pump Units', 'Vented Laundry Dryers'],
+        'types'       => ['Electric Clothes Dryers', 'Condenser Dryers', 'Compact Heat Pump Units', 'Vented Laundry Dryers'],
         'issues'      => [
             'Dryer drum spins normally but unit blows only cool or lukewarm air',
             'Takes 2 to 3 full cycles to dry a standard load of laundry',
@@ -137,14 +137,14 @@ $services = [
         'rel_url'     => 'services/stove-repair',
         'name'        => 'Oven, Stove & Range Repair',
         'short_name'  => 'Stove & Oven Repair',
-        'badge'       => 'Gas, Electric & Induction',
+        'badge'       => 'Electric & Induction',
         'badge_color' => 'bg-orange-50 text-orange-700 border-orange-200',
         'image'       => 'img/oven-stove-repair-service.webp',
         'image_alt'   => 'Oven, Cooktop and Stove Repair Service Toronto',
-        'summary'     => 'Complete diagnostics for gas burners, electric bake/broil elements, and induction cooktops. Fast, safe troubleshooting of temperature and ignition faults.',
-        'types'       => ['Gas Ranges & Stoves', 'Electric Radiant Cooktops', 'Induction Ranges', 'Built-In Wall Ovens'],
+        'summary'     => 'Complete diagnostics for electric bake/broil elements, coil burners, radiant glass-tops, wall ovens, and induction cooktops. Fast, safe troubleshooting of temperature and control faults.',
+        'types'       => ['Electric Ranges & Stoves', 'Electric Radiant Cooktops', 'Induction Ranges', 'Built-In Wall Ovens'],
         'issues'      => [
-            'Gas surface burner clicks continuously or fails to spark and light',
+            'Electric surface burner fails to heat or stays stuck on high',
             'Oven bake or broil heating element fails to glow red hot',
             'Oven temperature calibration off by 25°F to 50°F+, burning food',
             'Smooth glass cooktop surface element not heating or cycling off',
@@ -178,7 +178,7 @@ $services = [
 $hub_faqs = [
     [
         'q' => 'Which home and commercial appliances do you repair?',
-        'a' => 'We provide certified repairs for all major residential and commercial appliances across Toronto and the GTA, including refrigerators, freezers, washing machines, coffee machines and espresso units, dishwashers, electric and gas dryers, ovens, stoves, induction cooktops, and built-in microwaves.'
+        'a' => 'We provide certified repairs for all major residential and commercial appliances across the Greater Toronto Area, including refrigerators, freezers, washing machines, coffee machines and espresso units, dishwashers, electric and heat-pump dryers, electric ovens, stoves, induction cooktops, and built-in microwaves.'
     ],
     [
         'q' => 'How does your waived diagnostic service fee work?',
@@ -358,7 +358,7 @@ require_once __DIR__ . '/../head.php';
       </div>
 
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-        Appliance Repair Services in Toronto &amp; the GTA
+        Appliance Repair Services in the Greater Toronto Area
       </h1>
 
       <p class="text-slate-300 text-base md:text-lg max-w-3xl mx-auto mt-4 leading-relaxed">
@@ -432,7 +432,7 @@ require_once __DIR__ . '/../head.php';
         Comprehensive Appliance Repair Portfolio
       </h2>
       <p class="text-secondary text-sm sm:text-base mt-2">
-        Select your appliance below for in-depth diagnostic symptoms, troubleshooting steps, and certified technician dispatch across Toronto &amp; the GTA.
+        Select your appliance below for in-depth diagnostic symptoms, troubleshooting steps, and certified technician dispatch across the Greater Toronto Area.
       </p>
     </div>
 

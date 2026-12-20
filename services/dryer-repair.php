@@ -135,7 +135,7 @@ $custom_head_schema = <<<HTML
         "name": "How long does a typical dryer repair take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Repair time varies depending on the issue and parts needed. Many common dryer problems can be resolved during one visit when the required part is available. Same-day service may also be available in Toronto and the GTA, subject to scheduling. Contact us to check the next available appointment for dryer repair in Toronto."
+          "text": "Repair time varies depending on the issue and parts needed. Many common dryer problems can be resolved during one visit when the required part is available. Same-day service may also be available in the Greater Toronto Area, subject to scheduling. Contact us to check the next available appointment for dryer repair in Toronto."
         }
       },
       {
@@ -148,10 +148,10 @@ $custom_head_schema = <<<HTML
       },
       {
         "@type": "Question",
-        "name": "Do you repair both gas and electric dryers?",
+        "name": "Do you repair gas dryers as well as electric dryers?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, service is available for both gas and electric dryers. Gas appliances require appropriate safety procedures and qualified service. If you notice a gas smell, stop using the dryer and contact a qualified professional immediately. For either type of appliance, you can arrange dryer repair across Toronto and the GTA."
+          "text": "We currently specialize in electric vented, condenser, stacked, and heat-pump dryers across the Greater Toronto Area. We do not perform gas dryer or gas line repairs—in Ontario, please contact a TSSA-certified gas technician for gas appliances. If you ever smell gas, leave the building immediately and call 911 or Enbridge Gas."
         }
       }
     ]
@@ -188,7 +188,7 @@ include __DIR__ . '/../head.php';
             Expert Dryer Repair <br><span class="text-accent">& Vent Cleaning Services</span>
           </h1>
           <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
-            Is your clothes dryer spinning but blowing cold air, making grinding sounds, or running excessively hot? We repair gas/electric dryers and clear blocked exhausts for fire safety.
+            Is your clothes dryer spinning but blowing cold air, making grinding sounds, or running excessively hot? We repair electric, condenser, and heat-pump dryers and clear blocked exhausts for fire safety.
           </p>
           <div class="space-y-3">
             <div class="flex items-center gap-2.5 text-slate-200">
@@ -297,7 +297,7 @@ include __DIR__ . '/../head.php';
               </li>
               <li class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
-                Gas Dryers (TSSA Licensed Fitters)
+                Electric &amp; Heat-Pump Dryers (All Major Brands)
               </li>
               <li class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
@@ -423,7 +423,7 @@ include __DIR__ . '/../head.php';
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              Repair time varies depending on the issue and parts needed. Many common dryer problems can be resolved during one visit when the required part is available. Same-day service may also be available in Toronto and the GTA, subject to scheduling. Contact us to check the next available appointment for dryer repair in Toronto.
+              Repair time varies depending on the issue and parts needed. Many common dryer problems can be resolved during one visit when the required part is available. Same-day service may also be available in the Greater Toronto Area, subject to scheduling. Contact us to check the next available appointment for dryer repair in Toronto.
             </div>
           </div>
 
@@ -441,11 +441,11 @@ include __DIR__ . '/../head.php';
           <!-- FAQ 6 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. Do you repair both gas and electric dryers?</span>
+              <span>Q. Do you repair gas dryers as well as electric dryers?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              Yes, service is available for both gas and electric dryers. Gas appliances require appropriate safety procedures and qualified service. If you notice a gas smell, stop using the dryer and contact a qualified professional immediately. For either type of appliance, you can arrange dryer repair across Toronto and the GTA.
+              We currently specialize in electric vented, condenser, stacked, and heat-pump dryers across the Greater Toronto Area. We do not perform gas dryer or gas line repairs—in Ontario, please contact a TSSA-certified gas technician for gas appliances. If you ever smell gas, leave the building immediately and call 911 or Enbridge Gas.
             </div>
           </div>
         </div>

@@ -3,8 +3,8 @@ require_once __DIR__ . '/../config.php';
 $base_url = '../';
 $current_page = 'stove';
 $page_title = 'Stove & Range Repair | Appliance Repair Knights';
-$page_description = 'Gas & electric stove, range, and induction oven repair. Certified technicians, genuine parts, same-day scheduling. Call 905-717-8905.';
-$page_keywords = 'stove repair, induction oven repair, gas range repair GTA';
+$page_description = 'Electric & induction stove, range, and wall oven repair. Certified technicians, genuine quality parts & same-day scheduling. Call 905-717-8905.';
+$page_keywords = 'electric stove repair, induction oven repair, electric range repair GTA, wall oven repair';
 $canonical_url = 'https://www.appliancerepairknights.com/services/stove-repair';
 
 $gmb_rating = GMB_RATING_VALUE;
@@ -35,7 +35,7 @@ $custom_head_schema = <<<HTML
         ],
         "knowsAbout": [
           "Stove and Oven Repair",
-          "Gas Range Diagnostics",
+          "Induction Range Diagnostics",
           "Electric Cooktop Repair",
           "Oven Heating Element Replacement"
         ],
@@ -69,7 +69,7 @@ $custom_head_schema = <<<HTML
           { "@type": "AdministrativeArea", "name": "Oshawa" },
           { "@type": "AdministrativeArea", "name": "Kitchener-Waterloo" }
         ],
-        "description": "Expert same-day stove, range, and oven repair and installation services. We diagnose and fix heating elements, gas valves, igniters, electronic control boards, and glass cooktops."
+        "description": "Expert same-day electric stove, range, induction cooktop, and wall oven repair services. We diagnose and fix heating elements, temperature sensors, infinite switches, electronic control boards, and glass cooktops."
       },
       {
         "@type": "BreadcrumbList",
@@ -111,7 +111,7 @@ $custom_head_schema = <<<HTML
         "name": "How much does oven or stove repair cost in Toronto?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The cost depends on the appliance, the problem, and the parts required. A simple component such as a knob, igniter, or heating element may require a different repair than a control board or other major component. A technician can inspect the appliance and provide an estimate based on the actual issue. For a clearer idea of the cost, our oven and stove repair technicians in Toronto can assess the appliance first."
+          "text": "The cost depends on the appliance, the problem, and the parts required. A simple component such as a knob, infinite switch, or heating element may require a different repair than a control board or other major component. A technician can inspect the appliance and provide an estimate based on the actual issue. For a clearer idea of the cost, our electric oven and stove repair technicians can assess the appliance first."
         }
       },
       {
@@ -124,18 +124,18 @@ $custom_head_schema = <<<HTML
       },
       {
         "@type": "Question",
-        "name": "Do you repair gas range igniters and burners?",
+        "name": "Do you repair gas stoves, ranges, or ovens?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Gas stove and range problems can include burners that won't ignite, weak flames, faulty igniters, or inconsistent burner operation. Because gas appliances require careful handling, gas-related repairs should be performed by a properly qualified technician. Our Toronto oven and stove repair team can safely diagnose these issues."
+          "text": "No. We currently specialize exclusively in electric, coil, smooth-top glass, built-in wall, and induction ovens, stoves, and cooktops. In Ontario, repairs on gas ovens, gas ranges, or gas lines must be completed by a TSSA-certified gas technician."
         }
       },
       {
         "@type": "Question",
-        "name": "Is it safe to use my stove if the burner won't light?",
+        "name": "Is it safe to use my stove if a burner stops working or I smell gas?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "If a gas burner fails to ignite and you smell gas, stop using the stove immediately. Turn off the appliance and, if it is safe to do so, shut off the gas supply. Avoid flames, switches, or DIY repairs, and contact an appropriately qualified professional. Once the situation is safe, a technician can determine whether oven and stove repair in Toronto is required."
+          "text": "Stop using the stove immediately. If you own a gas range and smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario). For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis."
         }
       },
       {
@@ -151,7 +151,7 @@ $custom_head_schema = <<<HTML
         "name": "How long does an oven or stove repair take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Repair time depends on the fault and the parts required. Many common oven and stove problems can be resolved during one visit when the necessary parts are available. Same-day service may be available in Toronto and the GTA, depending on appointment availability for your oven and stove repair."
+          "text": "Repair time depends on the fault and the parts required. Many common oven and stove problems can be resolved during one visit when the necessary parts are available. Same-day service may be available in the Greater Toronto Area, depending on appointment availability for your oven and stove repair."
         }
       }
     ]
@@ -188,12 +188,12 @@ include __DIR__ . '/../head.php';
             Stove, Range & <br><span class="text-accent">Induction Oven Repair Services</span>
           </h1>
           <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
-            Is your oven not heating up, cooktop burners sparking but failing to light, or uneven baking ruining meals? We repair gas ranges, induction glass cooktops, and wall-ovens safely and quickly.
+            Is your electric oven not heating up, a glass-top burner dead, or uneven baking ruining meals? We repair electric ranges, coil stoves, induction glass cooktops, and built-in wall ovens safely and quickly.
           </p>
           <div class="space-y-3">
             <div class="flex items-center gap-2.5 text-slate-200">
               <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-              <span>Common heating elements, igniters, and safety valves in stock</span>
+              <span>Common heating elements, sensors, and infinite switches in stock</span>
             </div>
             <div class="flex items-center gap-2.5 text-slate-200">
               <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -249,15 +249,15 @@ include __DIR__ . '/../head.php';
     <section class="py-16 max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-12">
       <div class="lg:col-span-8 space-y-12">
         <div class="space-y-4">
-          <h2 class="text-2xl font-heading font-bold text-primary">Gas & Electric Cooking Appliances Diagnostics</h2>
+          <h2 class="text-2xl font-heading font-bold text-primary">Electric &amp; Induction Cooking Appliance Diagnostics</h2>
           <p class="text-slate-600 leading-relaxed text-sm md:text-base">
-            Cooking ranges, wall ovens, and glass cooktops draw immense electrical currents or Gas lines. A failing safety valve, burnt element coil, or shorted electronic control panel calls for a licensed gas fitting or professional electrical diagnostic. Our local techs keep TSSA credentials and carry igniters, elements, and switches directly on the dispatch van.
+            Electric ranges, wall ovens, and glass cooktops draw high 240V electrical currents. A failing bake element, worn infinite switch, or shorted electronic control panel calls for professional diagnostic testing. Our certified local technicians carry genuine quality elements, temperature sensors, and switches directly on the dispatch van. Note: we do not service gas ovens or gas lines—for gas cooking appliances in Ontario, please contact a TSSA-certified gas technician.
           </p>
         </div>
 
         <!-- Image -->
         <div class="h-64 md:h-96 bg-slate-200 rounded-xl overflow-hidden flex items-center justify-center border border-bordercolor">
-          <img src="../img/oven-stove-repair-service.webp" alt="Oven and Stove Repair and Diagnostics Details" title="Electric & Gas Stove/Oven Diagnostics" width="798" height="448" loading="lazy" decoding="async" class="object-cover w-full h-full">
+          <img src="../img/oven-stove-repair-service.webp" alt="Electric Oven and Stove Repair and Diagnostics Details" title="Electric & Induction Stove/Oven Diagnostics" width="798" height="448" loading="lazy" decoding="async" class="object-cover w-full h-full">
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
@@ -267,11 +267,11 @@ include __DIR__ . '/../head.php';
             <ul class="space-y-3.5">
               <li class="flex items-start gap-2 text-sm text-slate-600">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent mt-2 flex-shrink-0"></span>
-                <span><strong>Oven Not Heating:</strong> Blown bake element or failing gas burner igniter clicking repeatedly.</span>
+                <span><strong>Oven Not Heating:</strong> Burned-out bake element, tripped thermal fuse, or faulty control relay.</span>
               </li>
               <li class="flex items-start gap-2 text-sm text-slate-600">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent mt-2 flex-shrink-0"></span>
-                <span><strong>Gas Burner Sparks but Won't Ignite:</strong> Spills clogging the burner cap slits, or a failing gas solenoid.</span>
+                <span><strong>Burner Won't Heat or Stuck on High:</strong> Failed infinite switch, loose terminal block, or cracked radiant element.</span>
               </li>
               <li class="flex items-start gap-2 text-sm text-slate-600">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent mt-2 flex-shrink-0"></span>
@@ -293,7 +293,7 @@ include __DIR__ . '/../head.php';
             <ul class="space-y-2 text-sm text-slate-700 font-semibold">
               <li class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
-                Gas Ranges & Dual-Fuel Ovens (TSSA Certified)
+                Electric Freestanding &amp; Slide-In Ranges
               </li>
               <li class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
@@ -408,22 +408,22 @@ include __DIR__ . '/../head.php';
           <!-- FAQ 3 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. Do you repair gas range igniters and burners?</span>
+              <span>Q. Do you repair gas stoves, ranges, or ovens?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              Yes. Gas stove and range problems can include burners that won't ignite, weak flames, faulty igniters, or inconsistent burner operation. Because gas appliances require careful handling, gas-related repairs should be performed by a properly qualified technician. Our Toronto oven and stove repair team can safely diagnose these issues.
+              No. We currently specialize exclusively in electric, coil, smooth-top glass, built-in wall, and induction ovens, stoves, and cooktops. In Ontario, repairs on gas ovens, gas ranges, or gas lines must be completed by a TSSA-certified gas technician.
             </div>
           </div>
 
           <!-- FAQ 4 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. Is it safe to use my stove if the burner won't light?</span>
+              <span>Q. Is it safe to use my stove if a burner stops working or I smell gas?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              If a gas burner fails to ignite and you smell gas, stop using the stove immediately. Turn off the appliance and, if it is safe to do so, shut off the gas supply. Avoid flames, switches, or DIY repairs, and contact an appropriately qualified professional. Once the situation is safe, a technician can determine whether oven and stove repair in Toronto is required.
+              Stop using the stove immediately. If you own a gas range and smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario). For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis.
             </div>
           </div>
 
@@ -445,7 +445,7 @@ include __DIR__ . '/../head.php';
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              Repair time depends on the fault and the parts required. Many common oven and stove problems can be resolved during one visit when the necessary parts are available. Same-day service may be available in Toronto and the GTA, depending on appointment availability for your oven and stove repair.
+              Repair time depends on the fault and the parts required. Many common oven and stove problems can be resolved during one visit when the necessary parts are available. Same-day service may be available in the Greater Toronto Area, depending on appointment availability for your oven and stove repair.
             </div>
           </div>
         </div>

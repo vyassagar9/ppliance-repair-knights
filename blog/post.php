@@ -25,6 +25,15 @@ if (empty($slug) || !isset($all_posts[$slug])) {
 
 $post = $all_posts[$slug];
 
+// Convert plain-text business phone numbers into click-to-call links with GTM tracking (run after htmlspecialchars)
+function ark_linkify_phone($escaped_text) {
+    return preg_replace(
+        '/(?:\(?905\)?[\s\-]?717[\s\-]?8905)/',
+        '<a href="tel:9057178905" class="gtm-web-call font-bold text-brandBlue hover:text-brandOrange underline underline-offset-2 whitespace-nowrap">$0</a>',
+        $escaped_text
+    );
+}
+
 // Extract Table of Contents Headings globally for Desktop Sidebar & Mobile Bottom Sheet Drawer
 preg_match_all('/<section id="([^"]+)"[^>]*>.*?<h2[^>]*>(.*?)<\/h2>/is', $post['content_html'], $toc_matches, PREG_SET_ORDER);
 
@@ -298,7 +307,7 @@ require_once __DIR__ . '/../head.php';
               <span>Quick Answer &amp; Expert Recommendation</span>
             </div>
             <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
-              <?php echo htmlspecialchars($post['quick_answer']); ?>
+              <?php echo ark_linkify_phone(htmlspecialchars($post['quick_answer'])); ?>
             </p>
           </div>
           <?php endif; ?>
@@ -348,7 +357,7 @@ require_once __DIR__ . '/../head.php';
                   </svg>
                 </button>
                 <div id="faq-<?php echo $idx; ?>" class="hidden pt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-                  <?php echo htmlspecialchars($faq['a']); ?>
+                  <?php echo ark_linkify_phone(htmlspecialchars($faq['a'])); ?>
                 </div>
               </div>
               <?php endforeach; ?>
@@ -363,11 +372,11 @@ require_once __DIR__ . '/../head.php';
             </div>
             <div class="space-y-2 flex-grow text-center sm:text-left">
               <div class="flex items-center justify-center sm:justify-start gap-2.5 flex-wrap">
-                <h4 class="font-heading font-bold text-slate-900 text-base sm:text-lg">Written &amp; Reviewed by Certified Field Technicians</h4>
+                <h3 class="font-heading font-bold text-slate-900 text-base sm:text-lg">Written &amp; Reviewed by Certified Field Technicians</h3>
                 <span class="px-2.5 py-0.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold rounded-full uppercase tracking-wide">Licensed &amp; Insured</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Appliance Repair Knights Ltd. provides professional appliance diagnostics and repair across Toronto and the GTA. Every article is written and fact-checked by our active field technicians who repair hundreds of refrigerators, washers, and dryers each month.
+                Appliance Repair Knights Ltd. provides professional appliance diagnostics and repair across the Greater Toronto Area. Every article is written and fact-checked by our active field technicians who repair hundreds of refrigerators, washers, and dryers each month.
               </p>
             </div>
           </div>
@@ -387,7 +396,7 @@ require_once __DIR__ . '/../head.php';
           <div class="p-6 bg-slate-50 border border-slate-200/90 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <span class="text-xs font-bold text-brandBlue uppercase tracking-wider">Professional Repair Service</span>
-              <h4 class="text-lg font-heading font-bold text-slate-900 mt-0.5">Need <?php echo htmlspecialchars($target_srv['name']); ?> in Toronto &amp; GTA?</h4>
+              <h3 class="text-lg font-heading font-bold text-slate-900 mt-0.5">Need <?php echo htmlspecialchars($target_srv['name']); ?> in the Greater Toronto Area?</h3>
               <p class="text-xs text-slate-600 mt-0.5"><?php echo htmlspecialchars($target_srv['desc']); ?></p>
             </div>
             <a href="<?php echo $base_url . $target_srv['url']; ?>" class="flex-shrink-0 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-xl text-xs uppercase tracking-wider transition-all shadow-sm">
@@ -435,9 +444,9 @@ require_once __DIR__ . '/../head.php';
                   <span class="text-[10px] font-bold text-brandOrange uppercase tracking-wide">
                     <?php echo htmlspecialchars($g_post['category']); ?>
                   </span>
-                  <h4 class="text-sm font-heading font-bold text-slate-900 group-hover:text-brandBlue transition-colors leading-snug mt-1">
+                  <h3 class="text-sm font-heading font-bold text-slate-900 group-hover:text-brandBlue transition-colors leading-snug mt-1">
                     <?php echo htmlspecialchars($g_post['title']); ?>
-                  </h4>
+                  </h3>
                   <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed flex-grow">
                     <?php echo htmlspecialchars(mb_strimwidth($g_post['summary'], 0, 120, '...')); ?>
                   </p>
@@ -530,9 +539,9 @@ require_once __DIR__ . '/../head.php';
                   <span class="text-[10px] font-bold text-brandOrange uppercase tracking-wide block truncate">
                     <?php echo htmlspecialchars($sb_post['category']); ?>
                   </span>
-                  <h4 class="text-xs font-bold text-slate-800 group-hover:text-brandBlue transition-colors leading-snug line-clamp-2 mt-0.5">
+                  <h3 class="text-xs font-bold text-slate-800 group-hover:text-brandBlue transition-colors leading-snug line-clamp-2 mt-0.5">
                     <?php echo htmlspecialchars($sb_post['title']); ?>
-                  </h4>
+                  </h3>
                   <span class="text-[11px] text-slate-400 block mt-1">
                     <?php echo date('M j, Y', strtotime($sb_post['date_published'])); ?> • ⏱️ <?php echo htmlspecialchars($sb_post['read_time']); ?>
                   </span>
@@ -550,9 +559,9 @@ require_once __DIR__ . '/../head.php';
             </div>
 
             <div>
-              <h4 class="text-lg font-heading font-bold text-slate-900 leading-snug">
+              <h3 class="text-lg font-heading font-bold text-slate-900 leading-snug">
                 Need Your Appliance Fixed Today?
-              </h4>
+              </h3>
               <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
                 Certified GTA technicians equipped with mobile factory-grade quality parts ready to inspect your unit.
               </p>
@@ -587,9 +596,9 @@ require_once __DIR__ . '/../head.php';
 
           <!-- 4. RELATED REPAIR SERVICES (All 6 Services) -->
           <div class="bg-slate-50/60 border border-slate-200/80 rounded-2xl p-5 space-y-3">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 font-heading">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 font-heading">
               Other Repair Services
-            </h4>
+            </h3>
             <div class="space-y-1.5 text-xs">
               <a href="<?php echo $base_url; ?>services/fridge-repair" class="p-2 rounded-lg hover:bg-white text-slate-700 hover:text-brandBlue flex items-center justify-between transition-colors">
                 <span>Refrigerator Repair</span>
@@ -665,7 +674,7 @@ require_once __DIR__ . '/../head.php';
   .toc-sidebar-link.active-toc { color: #0F4C81 !important; border-left-color: #0F4C81 !important; background-color: rgba(15, 76, 129, 0.08) !important; font-weight: 600 !important; }
 
   /* In-Article Contextual Links: Text links only (Strictly exclude CTA buttons and action cards) */
-  .article-body a:not([class*="bg-"]):not([class*="btn"]):not(.gtm-web-call) { 
+  .article-body a:not([class*="bg-"]):not([class*="btn"]) { 
     color: #0F4C81 !important; 
     font-weight: 600 !important; 
     text-decoration: underline !important; 
@@ -674,7 +683,7 @@ require_once __DIR__ . '/../head.php';
     text-decoration-color: rgba(15, 76, 129, 0.45) !important; 
     transition: all 0.2s ease-in-out !important; 
   }
-  .article-body a:not([class*="bg-"]):not([class*="btn"]):not(.gtm-web-call):hover { 
+  .article-body a:not([class*="bg-"]):not([class*="btn"]):hover { 
     color: #FF6B00 !important; 
     text-decoration-color: #FF6B00 !important; 
   }
@@ -683,14 +692,14 @@ require_once __DIR__ . '/../head.php';
   .article-body a[class*="bg-brandOrange"],
   .article-body a[class*="bg-brandBlue"],
   .article-body a[class*="bg-primary"],
-  .article-body a.gtm-web-call {
+  .article-body a.gtm-web-call[class*="bg-"] {
     color: #ffffff !important;
     text-decoration: none !important;
   }
   .article-body a[class*="bg-brandOrange"] *,
   .article-body a[class*="bg-brandBlue"] *,
   .article-body a[class*="bg-primary"] *,
-  .article-body a.gtm-web-call * {
+  .article-body a.gtm-web-call[class*="bg-"] * {
     color: #ffffff !important;
     fill: currentColor !important;
     text-decoration: none !important;

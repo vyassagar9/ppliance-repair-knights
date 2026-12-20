@@ -206,6 +206,18 @@ $pages[] = [
     'changefreq' => 'weekly',
     'priority' => '0.90'
 ];
+$pages[] = [
+    'loc' => $domain . '/locations/toronto/coffee-machine-repair',
+    'file' => $rootDir . '/locations/toronto/coffee-machine-repair.php',
+    'changefreq' => 'weekly',
+    'priority' => '0.90'
+];
+$pages[] = [
+    'loc' => $domain . '/locations/vaughan/washing-machine-repair',
+    'file' => $rootDir . '/locations/vaughan/washing-machine-repair.php',
+    'changefreq' => 'weekly',
+    'priority' => '0.90'
+];
 
 // 3C. Blog Articles (Dynamic from blog-data.php)
 $blogDataFile = $rootDir . '/blog/blog-data.php';

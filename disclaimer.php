@@ -36,7 +36,7 @@ include 'head.php';
 
         <h2 class="text-lg font-heading font-bold text-brandDarkBlue">1. Out-of-Warranty Repair Notice</h2>
         <p class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg text-amber-900 font-medium">
-          <strong>Note:</strong> Appliance Repair Knights specializes in professional repair and maintenance services for out-of-warranty residential appliances across Toronto &amp; GTA.
+          <strong>Note:</strong> Appliance Repair Knights specializes in professional repair and maintenance services for out-of-warranty residential appliances across the Greater Toronto Area.
         </p>
 
         <h2 class="text-lg font-heading font-bold text-brandDarkBlue">2. Brand Names &amp; Trademarks</h2>

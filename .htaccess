@@ -7,7 +7,7 @@
 Options -Indexes
 
 # Block access to backup, config, and temporary files
-<FilesMatch "\.(bak|inc|old|temp|tmp|log)$">
+<FilesMatch "(\.(bak|inc|old|temp|tmp|log)$|\.bak-[0-9\-]+$|\.backup[_a-zA-Z0-9\-]*$)">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
@@ -85,24 +85,28 @@ ErrorDocument 404 /404.html
   # Service Pages & Legacy Wix Service Slugs
   # 1. Microwave
   RewriteCond %{REQUEST_URI} !^/(?:canada/)?services/ [NC]
+  RewriteCond %{REQUEST_URI} !/locations/ [NC]
   RewriteCond %{REQUEST_URI} !/same-day-repair/ [NC]
   RewriteCond %{REQUEST_URI} ^(.*?)/(?:service-page/.*?(?:microwave).*?|microwave-repair(?:-service)?)/?$ [NC]
   RewriteRule ^ %1/services/microwave-repair [R=301,L]
 
   # 2. Dryer
   RewriteCond %{REQUEST_URI} !^/(?:canada/)?services/ [NC]
+  RewriteCond %{REQUEST_URI} !/locations/ [NC]
   RewriteCond %{REQUEST_URI} !/same-day-repair/ [NC]
   RewriteCond %{REQUEST_URI} ^(.*?)/(?:service-page/.*?(?:dryer).*?|dryer-repair(?:-service)?)/?$ [NC]
   RewriteRule ^ %1/services/dryer-repair [R=301,L]
 
   # 3. Washer
   RewriteCond %{REQUEST_URI} !^/(?:canada/)?services/ [NC]
+  RewriteCond %{REQUEST_URI} !/locations/ [NC]
   RewriteCond %{REQUEST_URI} !/same-day-repair/ [NC]
   RewriteCond %{REQUEST_URI} ^(.*?)/(?:service-page/.*?(?:washing|washer).*?|washing-machine-(?:diagnostic-)?repair|washer-repair(?:-service)?)/?$ [NC]
   RewriteRule ^ %1/services/washer-repair [R=301,L]
 
   # 4. Stove, Range, Oven, Cooktop (e.g. /service-page/stove-range-repair, /induction-cooktop-repair-service)
   RewriteCond %{REQUEST_URI} !^/(?:canada/)?services/ [NC]
+  RewriteCond %{REQUEST_URI} !/locations/ [NC]
   RewriteCond %{REQUEST_URI} !/same-day-repair/ [NC]
   RewriteCond %{REQUEST_URI} ^(.*?)/(?:service-page/.*?(?:stove|range|oven|cooktop).*?|stove-range-repair(?:-service)?|oven-repair(?:-service)?|induction-cooktop-repair(?:-service)?)/?$ [NC]
   RewriteRule ^ %1/services/stove-repair [R=301,L]
@@ -116,6 +120,7 @@ ErrorDocument 404 /404.html
 
   # 6. Dishwasher
   RewriteCond %{REQUEST_URI} !^/(?:canada/)?services/ [NC]
+  RewriteCond %{REQUEST_URI} !/locations/ [NC]
   RewriteCond %{REQUEST_URI} !/same-day-repair/ [NC]
   RewriteCond %{REQUEST_URI} ^(.*?)/(?:service-page/.*?(?:dish).*?|dishwasher-repair(?:-service)?)/?$ [NC]
   RewriteRule ^ %1/services/dishwasher-repair [R=301,L]

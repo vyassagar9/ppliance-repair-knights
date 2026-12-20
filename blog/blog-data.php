@@ -8,7 +8,7 @@ return [
   'refrigerator-repair-cost-toronto' => [
     'slug' => 'refrigerator-repair-cost-toronto',
     'title' => 'Is It Worth Repairing a Refrigerator? Toronto Repair Costs & When to Replace',
-    'meta_title' => 'Refrigerator Repair Cost Toronto | Repair vs Replace Guide',
+    'meta_title' => 'Fridge Repair Cost Toronto Guide',
     'meta_description' => 'Evaluating refrigerator repair costs in Toronto? Learn when to repair vs replace with the 50% rule, common fixes, and our waived diagnostic fee policy.',
     'primary_keyword' => 'refrigerator repair cost toronto',
     'related_keywords' => 'fridge repair vs replace, average refrigerator repair cost Ontario, fridge compressor repair cost, when to replace a refrigerator, refrigerator repair Toronto, fridge repair GTA',
@@ -137,7 +137,7 @@ return [
       How Much Does Refrigerator Repair Cost in Toronto?
     </h2>
     <p>
-      The cost of refrigerator repair in Toronto and the GTA varies considerably depending on the appliance, failed component, parts required, and amount of labour involved.
+      The cost of refrigerator repair in the Greater Toronto Area varies considerably depending on the appliance, failed component, parts required, and amount of labour involved.
     </p>
     <p>
       Some repairs are relatively straightforward, while others—particularly compressor or sealed-system work—can be significantly more involved.
@@ -445,7 +445,7 @@ HTML
     'slug' => 'appliance-repair-tips',
     'title' => 'Appliance Repair Tips: Common Problems & What to Check',
     'meta_title' => 'Appliance Repair Tips & Safe Checks',
-    'meta_description' => 'Practical appliance repair tips for common problems in Canada, Toronto and the GTA, plus safe checks and signs you need professional help.',
+    'meta_description' => 'Practical appliance repair tips for common problems across Canada and the Greater Toronto Area, plus safe checks and signs you need professional help.',
     'primary_keyword' => 'appliance repair tips',
     'related_keywords' => 'dryer repair tips, washer repair tips, refrigerator repair tips, dishwasher repair tips, stove repair tips, microwave repair tips Toronto GTA',
     'category' => 'Appliance Repair Tips',
@@ -459,7 +459,7 @@ HTML
     'featured_image' => 'img/appliance-repair-tips-toronto-gta.webp',
     'featured_image_alt' => 'Collage of appliance repair services — refrigerator, washer, dryer, dishwasher, oven and stove',
     'featured_image_title' => 'Collage of appliance repair services — refrigerator, washer, dryer, dishwasher, oven and stove',
-    'summary' => 'Practical appliance repair tips for common problems in Canada, Toronto and the GTA, plus safe checks and signs you need professional help.',
+    'summary' => 'Practical appliance repair tips for common problems across Canada and the Greater Toronto Area, plus safe checks and signs you need professional help.',
     'faqs' => [
       [
         'q' => 'What should I check first when an appliance stops working?',
@@ -491,7 +491,7 @@ HTML
       Home appliances are part of everyday life. From refrigerators and dishwashers to washers, dryers and cooking appliances, we rely on them to keep our homes running smoothly. When one suddenly stops working, it can be tempting to start taking things apart or assume that an expensive repair is needed.
     </p>
     <p>
-      A better first step is to understand the symptoms and check the simple things that can safely be inspected. These appliance repair tips can help homeowners across Canada, including Toronto and the GTA, understand common appliance problems and recognize when professional service may be necessary.
+      A better first step is to understand the symptoms and check the simple things that can safely be inspected. These appliance repair tips can help homeowners across Canada, including the Greater Toronto Area, understand common appliance problems and recognize when professional service may be necessary.
     </p>
   </div>
 
@@ -706,19 +706,19 @@ HTML
     </p>
   </section>
 
-  <!-- H2 10: Appliance Repair in Toronto and the GTA -->
+  <!-- H2 10: Appliance Repair in the Greater Toronto Area -->
   <section id="appliance-repair-toronto-gta" class="space-y-5 mt-12 pt-8 border-t border-slate-200 scroll-mt-24">
     <h2 class="text-2xl sm:text-3xl font-heading font-bold text-slate-900 tracking-tight">
-      Appliance Repair in Toronto and the GTA
+      Appliance Repair in the Greater Toronto Area
     </h2>
     <p>
-      For homeowners in Toronto and the Greater Toronto Area, an appliance problem can quickly disrupt everyday routines. A refrigerator that is not cooling, a washer that will not drain or a dryer that stops heating can all become difficult to manage when you depend on the appliance every day.
+      For homeowners in the Greater Toronto Area, an appliance problem can quickly disrupt everyday routines. A refrigerator that is not cooling, a washer that will not drain or a dryer that stops heating can all become difficult to manage when you depend on the appliance every day.
     </p>
     <p>
-      Appliance Repair Knights serves customers across its listed service areas in Toronto and the GTA, as well as surrounding communities. If basic troubleshooting has not resolved the problem, you can <a href="https://www.appliancerepairknights.com/schedule" class="text-brandBlue font-semibold hover:underline">schedule an appliance repair appointment</a> or explore the available <a href="https://www.appliancerepairknights.com/locations" class="text-brandBlue font-semibold hover:underline">service areas</a>.
+      Appliance Repair Knights serves customers across its listed service areas in the Greater Toronto Area, as well as surrounding communities. If basic troubleshooting has not resolved the problem, you can <a href="https://www.appliancerepairknights.com/schedule" class="text-brandBlue font-semibold hover:underline">schedule an appliance repair appointment</a> or explore the available <a href="https://www.appliancerepairknights.com/locations" class="text-brandBlue font-semibold hover:underline">service areas</a>.
     </p>
     <p>
-      Not every appliance problem has an obvious cause. Professional diagnosis can help determine what needs attention and whether repair is appropriate. For homeowners deciding whether an aging machine is still worth the investment, our practical guide on <a href="../blog/repair-or-replace-7-10-year-old-appliance" class="text-brandBlue font-semibold hover:underline">repairing vs replacing a 7–10 year old appliance in Toronto & GTA</a> explains the 50% rule and real replacement expenses.
+      Not every appliance problem has an obvious cause. Professional diagnosis can help determine what needs attention and whether repair is appropriate. For homeowners deciding whether an aging machine is still worth the investment, our practical guide on <a href="../blog/repair-or-replace-7-10-year-old-appliance" class="text-brandBlue font-semibold hover:underline">repairing vs replacing a 7–10 year old appliance in the Greater Toronto Area</a> explains the 50% rule and real replacement expenses. For specific breakdowns, explore our <a href="../blog/oven-not-heating-stove-burner-not-working" class="text-brandBlue font-semibold hover:underline">electric oven not heating guide</a> or book local service in <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/ajax-appliance-repair" class="text-brandBlue font-semibold hover:underline">Ajax</a>, <a href="../locations/caledon-appliance-repair" class="text-brandBlue font-semibold hover:underline">Caledon</a>, or <a href="../locations/vaughan/washing-machine-repair" class="text-brandBlue font-semibold hover:underline">Vaughan (washer repair)</a>.
     </p>
   </section>
 
@@ -1052,10 +1052,10 @@ HTML
     </div>
   </section>
 
-  <!-- H2 8: Washing Machine Repair in Toronto & the GTA -->
+  <!-- H2 8: Washing Machine Repair in the Greater Toronto Area -->
   <section id="washer-repair-gta" class="space-y-5 mt-12 pt-8 border-t border-slate-200 scroll-mt-24">
     <h2 class="text-2xl sm:text-3xl font-heading font-bold text-slate-900 tracking-tight">
-      Washing Machine Repair in Toronto &amp; the GTA
+      Washing Machine Repair in the Greater Toronto Area
     </h2>
     <p>
       Appliance Repair Knights provides washing machine repair across Toronto and surrounding GTA communities. <a href="../locations" class="text-brandBlue font-semibold hover:underline">See all appliance repair service areas</a> to check coverage in your city.
@@ -1073,7 +1073,7 @@ HTML
   ],
   'repair-or-replace-7-10-year-old-appliance' => [
     'slug' => 'repair-or-replace-7-10-year-old-appliance',
-    'title' => 'Repair or Replace? The Real Math on a 7–10 Year Old Appliance in Toronto & GTA',
+    'title' => 'Repair or Replace? The Real Math on a 7–10 Year Old Appliance in the Greater Toronto Area',
     'meta_title' => 'Repair or Replace 7-10 Yr Appliance?',
     'meta_description' => 'Unsure whether to fix your 7–10 year old fridge, washer, or dryer? Learn the 50% rule, real replacement costs, and how an upfront diagnostic saves thousands.',
     'primary_keyword' => 'repair or replace older appliance toronto',
@@ -1119,7 +1119,7 @@ HTML
   <!-- Introduction -->
   <div class="space-y-4 text-slate-700 leading-relaxed text-base sm:text-lg">
     <p class="text-lg sm:text-xl text-slate-800 font-normal leading-relaxed">
-      It is a familiar scenario in households across Toronto and the Greater Toronto Area: your seven-, eight-, or ten-year-old washing machine suddenly leaves a tub full of water, your refrigerator begins struggling to keep the produce drawer cold, or your clothes dryer tumbles without producing any heat.
+      It is a familiar scenario in households across the Greater Toronto Area: your seven-, eight-, or ten-year-old washing machine suddenly leaves a tub full of water, your refrigerator begins struggling to keep the produce drawer cold, or your clothes dryer tumbles without producing any heat.
     </p>
 
     <p>
@@ -1386,10 +1386,10 @@ HTML
     </p>
   </section>
 
-  <!-- H2 6: Book an Honest On-Site Repair Assessment in Toronto & the GTA -->
+  <!-- H2 6: Book an Honest On-Site Repair Assessment in the Greater Toronto Area -->
   <section id="book-assessment-gta" class="space-y-5 mt-12 pt-8 border-t border-slate-200 scroll-mt-24">
     <h2 class="text-2xl sm:text-3xl font-heading font-bold text-slate-900 tracking-tight">
-      Book an Honest On-Site Repair Assessment in Toronto &amp; the GTA
+      Book an Honest On-Site Repair Assessment in the Greater Toronto Area
     </h2>
     <p>
       Before you spend your hard-earned savings replacing an appliance that still has years of dependable life left, let a certified local technician give you the facts.
@@ -1398,7 +1398,7 @@ HTML
       Appliance Repair Knights provides prompt residential dispatch across <a href="../locations/toronto-appliance-repair" class="text-brandBlue font-semibold hover:underline">Toronto</a>, <a href="../locations/mississauga-appliance-repair" class="text-brandBlue font-semibold hover:underline">Mississauga</a>, <a href="../locations/brampton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Brampton</a>, <a href="../locations/vaughan-appliance-repair" class="text-brandBlue font-semibold hover:underline">Vaughan</a>, <a href="../locations/markham-appliance-repair" class="text-brandBlue font-semibold hover:underline">Markham</a>, <a href="../locations/oakville-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oakville</a>, <a href="../locations/burlington-appliance-repair" class="text-brandBlue font-semibold hover:underline">Burlington</a>, <a href="../locations/hamilton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Hamilton</a>, <a href="../locations/milton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Milton</a>, <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/oshawa-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oshawa</a>, and <a href="../locations/barrie-appliance-repair" class="text-brandBlue font-semibold hover:underline">Barrie</a>—including specialized diagnostics for <a href="../brands/bosch-appliance-repair" class="text-brandBlue font-semibold hover:underline">Bosch dishwashers and appliances</a>. Check our <a href="../locations" class="text-brandBlue font-semibold hover:underline">Southern Ontario service areas directory</a> to confirm immediate coverage in your neighbourhood.
     </p>
     <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-      <a href="tel:9057178905" class="inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-black text-sm uppercase tracking-wider py-3.5 px-6 rounded-none shadow-md transition-all active:scale-95">
+      <a href="tel:9057178905" class="gtm-web-call inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-black text-sm uppercase tracking-wider py-3.5 px-6 rounded-none shadow-md transition-all active:scale-95">
         <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
           <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
         </svg>
@@ -1417,7 +1417,7 @@ HTML
     'slug' => 'dryer-burning-smell-causes',
     'title' => 'Dryer Burning Smell? Stop Using It & Call a Repair Pro',
     'meta_title' => 'Dryer Burning Smell? Causes & Safety',
-    'meta_description' => 'Noticing a burning smell from your clothes dryer? Learn the 4 common causes—from lint buildup to worn drive belts—and why calling a local pro is your safest move.',
+    'meta_description' => 'Smell burning from your dryer? Learn 4 common causes—lint buildup, worn belts & motors—and why calling a pro keeps your home safe. Call 905-717-8905.',
     'primary_keyword' => 'dryer burning smell',
     'related_keywords' => 'clothes dryer smells like burning, dryer burning smell toronto, dryer repair near me, burning rubber smell dryer GTA',
     'category' => 'Dryer Repair',
@@ -1445,7 +1445,7 @@ HTML
         'a' => 'Our diagnostic service call fee covers complete on-site inspection, component testing, and airflow checks. When you approve and proceed with the recommended repair, this service call fee is completely waived.'
       ],
       [
-        'q' => 'How quickly can a technician inspect my dryer in Toronto and the GTA?',
+        'q' => 'How quickly can a technician inspect my dryer in the Greater Toronto Area?',
         'a' => 'We provide prompt same-day service across Toronto, Mississauga, Brampton, Vaughan, Markham, Oakville, Burlington, and surrounding GTA communities. Our mobile vans carry common replacement belts, fuses, and heating elements for fast on-site repair.'
       ]
     ],
@@ -1593,8 +1593,8 @@ HTML
   'dishwasher-leaking-water-kitchen-floor' => [
     'slug' => 'dishwasher-leaking-water-kitchen-floor',
     'title' => 'Dishwasher Leaking Water Onto Your Kitchen Floor? Why It Happens & What to Do',
-    'meta_title' => 'Dishwasher Leaking Water? Causes, E15/LC Codes & Safe Steps',
-    'meta_description' => 'Dishwasher leaking onto your kitchen floor in Toronto, Hamilton or the GTA? Learn the 5 mechanical causes (door seal, Bosch E15, inlet valve) & safe steps—diagnostic fee waived w/ repair.',
+    'meta_title' => 'Dishwasher Leaking? Safe Steps',
+    'meta_description' => 'Dishwasher leaking in Toronto or the GTA? Learn 5 causes (door seal, Bosch E15, inlet valve) & safe steps. Fee waived with repair. Call 905-717-8905.',
     'primary_keyword' => 'dishwasher leaking water',
     'related_keywords' => 'dishwasher leaking from bottom, dishwasher leaking water onto floor, dishwasher repair hamilton, dishwasher repair vaughan, dishwasher repair markham, bosch dishwasher repair, bosch dishwasher E15 leak, dishwasher repair oakville',
     'category' => 'Dishwasher Repair',
@@ -1628,8 +1628,8 @@ HTML
         'a' => 'A dishwasher that leaks only while draining typically has a split corrugated drain hose, a loose hose clamp under the sink or tub, or a blocked sink air-gap/disposal connection forcing water backward. A technician can pressure-check the drain line and replace the damaged hose safely.'
       ],
       [
-        'q' => 'How quickly can a technician fix a leaking dishwasher in Toronto and the GTA?',
-        'a' => 'We are available daily for prompt dispatch with flexible same-day appointment scheduling across Toronto and the GTA. Our service vans carry genuine quality door gaskets, inlet valves, and drain pumps to complete most leak repairs in a single visit.'
+        'q' => 'How quickly can a technician fix a leaking dishwasher in the Greater Toronto Area?',
+        'a' => 'We are available daily for prompt dispatch with flexible same-day appointment scheduling across the Greater Toronto Area. Our service vans carry genuine quality door gaskets, inlet valves, and drain pumps to complete most leak repairs in a single visit.'
       ],
       [
         'q' => 'Do you charge a diagnostic fee if I proceed with the dishwasher repair?',
@@ -1853,7 +1853,7 @@ HTML
     'featured_image' => 'img/winter-holiday-kitchen-appliances-gta.webp',
     'featured_image_alt' => 'Modern Canadian kitchen with stainless-steel oven, French-door refrigerator, and built-in dishwasher prepared for winter holiday hosting in the GTA',
     'featured_image_title' => 'Winter & Holiday Kitchen Appliance Prep Guide for GTA Homes',
-    'summary' => "Winter cold snaps and back-to-back holiday dinners put peak strain on your refrigerator, oven, dishwasher, and laundry machines. Here is how Toronto and GTA homeowners can spot early warning signs and keep every appliance running smoothly before guests arrive.",
+    'summary' => "Winter cold snaps and back-to-back holiday dinners put peak strain on your refrigerator, oven, dishwasher, and laundry machines. Here is how GTA homeowners can spot early warning signs and keep every appliance running smoothly before guests arrive.",
     'quick_answer' => "To prepare your appliances for winter and holiday hosting in the GTA, test your oven bake and broil temperatures early, keep refrigerator air vents clear, rinse your dishwasher filter, and keep outdoor dryer vents free of snow and ice. If you notice uneven oven heat, warm fridge compartments, or slow draining, book a certified technician before peak hosting days.",
     'faqs' => [
       [
@@ -1883,7 +1883,7 @@ HTML
   <!-- Introduction -->
   <div class="space-y-5 text-slate-700 leading-relaxed text-base sm:text-lg">
     <p class="text-lg sm:text-xl text-slate-800 font-normal leading-relaxed">
-      Winter in Toronto and the Greater Toronto Area brings two major tests for household appliances: freezing outdoor temperatures and back-to-back holiday hosting.
+      Winter in the Greater Toronto Area brings two major tests for household appliances: freezing outdoor temperatures and back-to-back holiday hosting.
     </p>
 
     <p>
@@ -2040,6 +2040,297 @@ HTML
       </a>
 
       <a href="../schedule" 
+         class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brandDarkBlue border border-slate-300 font-bold px-5 py-3.5 rounded-xl text-sm shadow-2xs transition-all whitespace-nowrap">
+        <span>Book Online &rarr;</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+HTML
+  ],
+
+  'oven-not-heating-stove-burner-not-working' => [
+    'slug' => 'oven-not-heating-stove-burner-not-working',
+    'title' => 'Oven Not Heating or Stove Burner Not Working? Causes, Safety Risks & Fixes',
+    'meta_title' => 'Oven Not Heating? Stove Guide',
+    'meta_description' => 'Electric oven not heating or stove burner dead in the GTA? Causes, error codes & safety risks. Fee waived with repair. Call 905-717-8905.',
+    'primary_keyword' => 'oven not heating',
+    'related_keywords' => 'stove burner not working, electric oven not heating, oven repair hamilton, stove repair hamilton, oven repair guelph, oven repair kitchener, stove repair milton, stove repair vaughan, stove repair pickering, induction cooktop repair',
+    'category' => 'Stove & Oven Repair',
+    'category_slug' => 'stove',
+    'service_link' => 'services/stove-repair',
+    'date_published' => '2026-12-20',
+    'date_modified' => '2026-12-20',
+    'author' => 'Appliance Repair Knights Certified Technicians',
+    'author_role' => 'Licensed Diagnostic & Field Team',
+    'read_time' => '6 min read',
+    'featured_image' => 'img/technician-repairing-a-modern-oven.webp',
+    'featured_image_alt' => 'Certified technician testing a modern built-in oven and stove range in a Southern Ontario kitchen',
+    'featured_image_title' => 'Oven & Stove Diagnostics Across the Greater Toronto Area',
+    'summary' => "Nothing disrupts dinner faster than an oven not heating or a stove burner that refuses to turn on. Here is what causes electric, glass-top, and induction cooking failures, when a gas issue requires a TSSA-certified technician, and how our certified team restores safe cooking fast.",
+    'quick_answer' => "When an electric oven stops heating or a stove burner fails, the most common causes are a burned-out bake element, a tripped thermal fuse, a faulty temperature sensor, or a worn infinite switch. Because ranges run on 240V power, stop using a malfunctioning unit and call 905-717-8905 for safe on-site diagnostics.",
+    'faqs' => [
+      [
+        'q' => 'Why is my electric oven not heating up even though the light turns on?',
+        'a' => 'When the oven light and clock work but heat stays off, a burned-out bake element, tripped thermal fuse, or failed control board relay is usually to blame. Because the interior light uses 120V power while heating needs 240V power, one tripped leg on a double-pole breaker can also stop heating.'
+      ],
+      [
+        'q' => 'What should I do if my gas oven smells like gas or will not ignite?',
+        'a' => 'If you smell rotten eggs or sulfur, leave the building immediately without touching light switches or phones inside. Call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario) from a safe distance. For gas appliance repairs, always hire a TSSA-certified gas technician.'
+      ],
+      [
+        'q' => 'Why is one stove burner not working while the others heat normally?',
+        'a' => 'On an electric coil or glass-top stove, a single dead burner usually signals a worn infinite switch, a loose terminal block wire, or a failed radiant element. On an induction cooktop, a cooling fan fault or power module error can shut down one zone.'
+      ],
+      [
+        'q' => 'Is it safe to keep cooking if my oven takes twice as long to preheat?',
+        'a' => 'No, you should pause using an oven that preheats slowly or fluctuates sharply in temperature. A drifting temperature sensor or failing relay forces the heating circuit to run longer and hotter, which stresses internal wiring and raises fire risks.'
+      ],
+      [
+        'q' => 'Can I fix an oven bake element or stove switch myself?',
+        'a' => 'We strongly advise against opening oven panels or servicing burner wiring yourself. Electric ranges carry lethal 240V current that can cause severe shock or hidden arcing. Our licensed technicians test and replace failed components safely using genuine quality parts.'
+      ],
+      [
+        'q' => 'Do you repair gas ovens and gas stoves?',
+        'a' => 'Right now we specialize strictly in electric, glass-top, coil, built-in wall, and induction ovens, stoves, and cooktops across the Greater Toronto Area, Hamilton, Guelph, Kitchener-Waterloo, Milton, Vaughan, Pickering, Oshawa, and Barrie. We do not perform gas oven or gas line repairs—please contact a TSSA-certified gas technician for gas appliances.'
+      ],
+      [
+        'q' => 'How does pricing and warranty work for electric oven and stove repair?',
+        'a' => 'You receive a transparent, upfront written quote before any repair begins. Our diagnostic service call fee is completely waived when you proceed with the repair, and every completed job is backed by a comprehensive written warranty on parts and labour.'
+      ]
+    ],
+    'content_html' => <<<HTML
+<div class="space-y-8 text-slate-700 leading-relaxed text-base sm:text-lg">
+
+  <!-- Introduction -->
+  <div class="space-y-4">
+    <p class="text-lg sm:text-xl text-slate-800 font-normal leading-relaxed">
+      You preheat the oven, load the tray, and come back twenty minutes later—only to find cold air and raw dinner. Or maybe one stove burner clicks nonstop while the other three work fine.
+    </p>
+
+    <p>
+      An <strong>oven not heating</strong> is one of the most urgent kitchen breakdowns we see across the Greater Toronto Area, Hamilton, Guelph, and Kitchener-Waterloo. In addition, cooking appliances combine extreme heat with high-voltage 240V power. Knowing the real cause helps you stay safe and book the right <a href="../services/stove-repair" class="text-brandBlue font-semibold hover:underline">electric stove and oven repair service</a> right away.
+    </p>
+  </div>
+
+  <!-- Immediate Safety Box -->
+  <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-5 sm:p-6 space-y-3">
+    <h3 class="text-lg font-heading font-bold text-amber-950 flex items-center gap-2">
+      <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+      <span>Safety Check First: What to Do Before Calling</span>
+    </h3>
+    <ul class="space-y-2 text-sm sm:text-base text-slate-700">
+      <li><strong>Turn every knob off immediately:</strong> Leave controls in the off position so a stuck switch or relay cannot heat unexpectedly.</li>
+      <li><strong>If you own a gas range and smell an odour:</strong> Leave your home immediately without flipping light switches or using phones indoors. Call 911 and <a href="https://www.enbridgegas.com/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-semibold hover:underline">Enbridge Gas</a> (1-866-763-5427 in Ontario) from a safe distance.</li>
+      <li><strong>Check your breaker panel safely:</strong> On electric stoves, a partially tripped 240V double-pole breaker lets the clock turn on while starving the bake element. If it trips again, stop resetting it and call a licensed technician.</li>
+      <li><strong>Let the appliance cool completely:</strong> Never inspect, tilt, or reach behind a hot oven or glass cooktop.</li>
+    </ul>
+    <p class="text-xs sm:text-sm text-amber-950 bg-amber-100/70 rounded-xl px-4 py-2.5 font-medium">
+      <strong>Service Scope Note:</strong> Appliance Repair Knights currently repairs <strong>electric, coil, glass-top, built-in wall, and induction</strong> ovens and stoves. We do <em>not</em> service gas ovens or gas lines—in Ontario, always use a <a href="https://www.tssa.org/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-bold hover:underline">TSSA-certified gas technician</a> for gas appliances.
+    </p>
+  </div>
+
+  <!-- Section 1: Oven Not Heating -->
+  <section id="why-oven-not-heating" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Why Is Your Electric Oven Not Heating? (5 Real Causes)
+    </h2>
+
+    <p>
+      In our field calls across Southern Ontario—from freestanding ranges in Hamilton and Guelph to built-in wall ovens in Vaughan and Milton—five component failures account for almost every electric no-heat complaint.
+    </p>
+
+    <div class="space-y-4">
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-2xs space-y-2">
+        <h3 class="text-lg font-heading font-bold text-primary">1. Burned-Out Bake or Broil Element</h3>
+        <p class="text-sm sm:text-base">
+          An electric oven relies on heavy metal heating elements to reach baking temperature. Over time, repeated heat cycles cause internal cracks, blisters, or open circuits inside the element coil. As a result, the oven either stays completely cold or heats unevenly using only the broil element.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-2xs space-y-2">
+        <h3 class="text-lg font-heading font-bold text-primary">2. Faulty Temperature Sensor (RTD Probe)</h3>
+        <p class="text-sm sm:text-base">
+          Your oven reads inside heat through a slim metal probe near the top back wall. When that sensor drifts out of calibration, it sends wrong signals to the main control board. Therefore, the board shuts heat off far too early—leaving casseroles undercooked even when the display reads 350°F.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-2xs space-y-2">
+        <h3 class="text-lg font-heading font-bold text-primary">3. Tripped Thermal Fuse or High-Limit Switch</h3>
+        <p class="text-sm sm:text-base">
+          Self-cleaning cycles push ovens past extreme temperatures that often trip the one-shot thermal fuse inside wall ovens and modern slide-in ranges. Once that safety fuse opens, all heating circuits stay locked out until a certified technician finds why it overheated and installs a factory-grade replacement.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-2xs space-y-2">
+        <h3 class="text-lg font-heading font-bold text-primary">4. Main Control Board or Relay Failure</h3>
+        <p class="text-sm sm:text-base">
+          The electronic control board sends high-current power to the bake element and convection fan. Scorched solder joints or stuck relays block that power completely, even when the heating element tests healthy. Our technicians verify relay output with calibrated meters before recommending any part.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-2xs space-y-2">
+        <h3 class="text-lg font-heading font-bold text-primary">5. Damaged Convection Fan Motor or Door Latch Switch</h3>
+        <p class="text-sm sm:text-base">
+          Finally, convection ovens rely on a rear circulation fan to spread heat evenly across every rack. When that motor seizes or a self-clean door latch misreports its position, the oven can stall, underbake food, or lock out heating modes completely.
+        </p>
+      </div>
+    </div>
+
+    <p class="text-sm text-slate-600 bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+      <strong>Have a gas oven instead?</strong> A weak glow-bar igniter or faulty gas safety valve often causes gas ovens to warm slowly or release an odour. Because Ontario law requires licensed fuel certification for gas work, always book a <a href="https://www.tssa.org/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-semibold hover:underline">TSSA-certified gas technician</a> rather than attempting any repair yourself.
+    </p>
+  </section>
+
+  <!-- Section 2: Stove Burner Issues -->
+  <section id="stove-burner-issues" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Why Is One Stove Burner Not Working?
+    </h2>
+
+    <p>
+      Sometimes your oven bakes properly, yet a single stovetop burner refuses to heat. Because cooktop designs differ sharply, our technicians test the exact failure point for each electric style:
+    </p>
+
+    <ul class="space-y-3 text-sm sm:text-base bg-slate-50 border border-slate-200/80 rounded-2xl p-5 sm:p-6">
+      <li><strong class="text-primary">Electric Glass-Top &amp; Radiant Cooktops:</strong> A dead burner usually comes from a failed infinite switch (the heat regulator behind the knob), a cracked radiant heating element beneath the ceramic glass, or a faulty surface limiter switch.</li>
+      <li><strong class="text-primary">Electric Coil Ranges:</strong> Loose receptacle terminal blocks, corroded burner prongs, or overheated wiring beneath the drip pan stop power from reaching the coil element safely.</li>
+      <li><strong class="text-primary">Induction Cooktops:</strong> Induction zones require exact magnetic detection and stable high-frequency power boards. If a zone flashes an error or shuts off mid-boil, a cooling fan fault, glass temperature sensor, or IGBT power module usually needs specialist testing.</li>
+    </ul>
+  </section>
+
+  <!-- Section 3: Error Codes Table -->
+  <section id="error-codes" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Common Oven &amp; Stove Error Codes We Diagnose
+    </h2>
+
+    <p>
+      Modern ranges display fault codes right on the clock panel. Write down the exact code before calling—it helps our technician prepare the right genuine quality replacement parts before arriving at your neighbourhood.
+    </p>
+
+    <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-xs">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <thead>
+          <tr class="bg-primary text-white">
+            <th class="py-3.5 px-4 font-heading font-bold">Brand</th>
+            <th class="py-3.5 px-4 font-heading font-bold">Error Code</th>
+            <th class="py-3.5 px-4 font-heading font-bold">What It Usually Means</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 bg-white">
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-primary"><a href="../brands/whirlpool-appliance-repair" class="hover:text-brandOrange hover:underline">Whirlpool</a> / <a href="../brands/kitchenaid-appliance-repair" class="hover:text-brandOrange hover:underline">KitchenAid</a></td>
+            <td class="py-3 px-4 font-mono font-bold text-brandOrange">F1E0 / F2E1 / F3E0</td>
+            <td class="py-3 px-4 text-slate-600">Main control board fault (F1E0), stuck keypad button (F2E1), or open/shorted oven temperature sensor (F3E0).</td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-primary"><a href="../brands/ge-appliance-repair" class="hover:text-brandOrange hover:underline">GE</a> / Profile / Cafe</td>
+            <td class="py-3 px-4 font-mono font-bold text-brandOrange">F2 / F3 / F7</td>
+            <td class="py-3 px-4 text-slate-600">Runaway over-temperature condition (F2), faulty oven sensor circuit (F3), or stuck touchpad membrane (F7).</td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-primary"><a href="../brands/samsung-appliance-repair" class="hover:text-brandOrange hover:underline">Samsung</a></td>
+            <td class="py-3 px-4 font-mono font-bold text-brandOrange">C-20 / C-d0 / SE</td>
+            <td class="py-3 px-4 text-slate-600">Oven temperature sensor failure (C-20) or shorted control key/touch interface (C-d0 / SE).</td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-primary"><a href="../brands/lg-appliance-repair" class="hover:text-brandOrange hover:underline">LG</a></td>
+            <td class="py-3 px-4 font-mono font-bold text-brandOrange">F-3 / F-9 / F-11</td>
+            <td class="py-3 px-4 text-slate-600">Temperature sensor mismatch (F-3), failure to reach target heat within normal time (F-9), or heating circuit fault (F-11).</td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-primary"><a href="../brands/bosch-appliance-repair" class="hover:text-brandOrange hover:underline">Bosch</a></td>
+            <td class="py-3 px-4 font-mono font-bold text-brandOrange">E011 / E118</td>
+            <td class="py-3 px-4 text-slate-600">Stuck touch control key or moisture on the control module (E011), or relay/sensor feedback error requiring bench diagnostics.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 4: Zero-DIY Safety Risks -->
+  <section id="safety-risks" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Why You Should Never DIY Oven or Stove Repairs
+    </h2>
+
+    <p>
+      Quick online videos make swapping a heating coil or gas igniter look effortless. However, kitchen ranges rank among the most hazardous appliances in any Canadian home when opened without training and test gear:
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+      <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-4 space-y-1.5">
+        <h3 class="font-heading font-bold text-rose-900">240V Electrical Shock</h3>
+        <p class="text-slate-700">Electric stoves draw double the voltage of standard wall outlets. One loose spade connector or uninsulated splice can cause severe shock or behind-the-wall arcing.</p>
+      </div>
+      <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-1.5">
+        <h3 class="font-heading font-bold text-amber-900">Gas Leaks &amp; Delayed Ignition</h3>
+        <p class="text-slate-700">Disturbing a brass gas fitting or installing the wrong igniter can cause hidden gas leaks, flare-ups, or elevated carbon monoxide levels inside your kitchen.</p>
+      </div>
+      <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 space-y-1.5">
+        <h3 class="font-heading font-bold text-primary">Overheating &amp; Fire Risk</h3>
+        <p class="text-slate-700">Bypassing a tripped thermal fuse or mismatching an infinite switch removes built-in fire protection—turning a minor fault into a major cabinet hazard.</p>
+      </div>
+    </div>
+
+    <p>
+      Our licensed field technicians isolate electrical power safely, check every harness for heat damage, and test final baking accuracy before leaving your kitchen.
+    </p>
+  </section>
+
+  <!-- Section 5: Repair vs Replace -->
+  <section id="repair-or-replace" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Should You Repair or Replace a Non-Heating Oven?
+    </h2>
+
+    <p>
+      Most homeowners ask whether fixing an older range makes sense. We always apply the honest 50% rule: if your electric oven or stove is in solid structural shape and the repair quote stays comfortably below half the price of a comparable new unit, targeted repair delivers strong value.
+    </p>
+
+    <p>
+      Common parts such as bake elements, temperature sensors, infinite switches, and convection fan motors keep well-built ranges running reliably for years. On the other hand, if a very old unit has corroded oven cavity panels, shattered inner glass, and a failing main control board simultaneously, replacement is often smarter. Read our full <a href="repair-or-replace-7-10-year-old-appliance" class="text-brandBlue font-semibold hover:underline">Repair or Replace Decision Guide</a> before you decide.
+    </p>
+  </section>
+
+  <!-- Section 6: GTA & Regional Coverage -->
+  <section id="gta-service-areas" class="space-y-4 scroll-mt-24">
+    <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-primary pt-2">
+      Fast Electric Oven &amp; Stove Repair Across Southern Ontario
+    </h2>
+
+    <p>
+      We are available daily for prompt dispatch with flexible same-day appointment scheduling across the Greater Toronto Area and surrounding communities. Every visit starts with a clear, transparent, upfront written quote before any repair begins. Most importantly, we completely waive the diagnostic service call fee when you proceed with the repair, and we back our work with a comprehensive written warranty on genuine quality parts and technician labour.
+    </p>
+
+    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+      Certified electric, glass-top, wall-oven, and induction cooktop diagnostics available in <a href="../locations/hamilton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Hamilton</a>, <a href="../locations/guelph-appliance-repair" class="text-brandBlue font-semibold hover:underline">Guelph</a>, <a href="../locations/kitchener-appliance-repair" class="text-brandBlue font-semibold hover:underline">Kitchener</a>, <a href="../locations/milton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Milton</a>, <a href="../locations/vaughan-appliance-repair" class="text-brandBlue font-semibold hover:underline">Vaughan</a>, <a href="../locations/pickering-appliance-repair" class="text-brandBlue font-semibold hover:underline">Pickering</a>, <a href="../locations/oshawa-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oshawa</a>, <a href="../locations/barrie-appliance-repair" class="text-brandBlue font-semibold hover:underline">Barrie</a>, <a href="../locations/mississauga-appliance-repair" class="text-brandBlue font-semibold hover:underline">Mississauga</a>, <a href="../locations/brampton-appliance-repair" class="text-brandBlue font-semibold hover:underline">Brampton</a>, <a href="../locations/markham-appliance-repair" class="text-brandBlue font-semibold hover:underline">Markham</a>, <a href="../locations/oakville-appliance-repair" class="text-brandBlue font-semibold hover:underline">Oakville</a>, and <a href="../locations/toronto-appliance-repair" class="text-brandBlue font-semibold hover:underline">Toronto</a>.
+    </p>
+  </section>
+
+  <!-- Closing CTA Box -->
+  <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6 shadow-xs">
+    <div class="text-center lg:text-left">
+      <h3 class="text-xl sm:text-2xl font-heading font-extrabold text-slate-900 leading-tight">
+        Get Your Oven or Stove Heating Safely Today
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-lg">
+        Call our certified local technicians for fast on-site diagnostics—with the diagnostic service call fee completely waived when you proceed with the repair.
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center gap-2.5 w-full sm:w-auto shrink-0">
+      <a href="tel:9057178905"
+         class="gtm-web-call w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brandOrange hover:bg-orange-600 text-white font-extrabold px-6 py-3.5 rounded-xl text-sm shadow-md shadow-brandOrange/20 transition-all uppercase tracking-wide cursor-pointer whitespace-nowrap">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+        </svg>
+        <span>Call (905) 717-8905</span>
+      </a>
+
+      <a href="../schedule"
          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brandDarkBlue border border-slate-300 font-bold px-5 py-3.5 rounded-xl text-sm shadow-2xs transition-all whitespace-nowrap">
         <span>Book Online &rarr;</span>
       </a>

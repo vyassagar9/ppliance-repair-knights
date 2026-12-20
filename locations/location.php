@@ -118,11 +118,11 @@ $disable_global_schema = true;
   <meta property="og:locale" content="en_CA">
 
   <!-- Twitter Meta Tags -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="<?php echo htmlspecialchars($canonical_url); ?>">
-  <meta property="twitter:title" content="<?php echo htmlspecialchars($page_title); ?>">
-  <meta property="twitter:description" content="<?php echo htmlspecialchars($page_description); ?>">
-  <meta property="twitter:image" content="https://www.appliancerepairknights.com/img/appliance-repair-banner.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="<?php echo htmlspecialchars($canonical_url); ?>">
+  <meta name="twitter:title" content="<?php echo htmlspecialchars($page_title); ?>">
+  <meta name="twitter:description" content="<?php echo htmlspecialchars($page_description); ?>">
+  <meta name="twitter:image" content="https://www.appliancerepairknights.com/img/appliance-repair-banner.webp">
 
   <!-- Performance & Fonts (Zero-Latency Self-Hosted Fonts & CSS) -->
   <link rel="preload" as="image" href="<?php echo $base_url; ?>img/logo.webp" type="image/webp" fetchpriority="high">
@@ -135,9 +135,9 @@ $disable_global_schema = true;
   </style>
 
 
-  <!-- Zero-Latency Self-Hosted Fonts & CSS -->
-  <link rel="stylesheet" href="<?php echo $base_url; ?>css/tailwind.min.css">
-  <link rel="stylesheet" href="<?php echo $base_url; ?>css/style.min.css">
+  <!-- Zero-Latency Self-Hosted Fonts & CSS (Cache-Busted with filemtime) -->
+  <link rel="stylesheet" href="<?php echo $base_url; ?>css/tailwind.min.css?v=<?php echo file_exists(__DIR__ . '/../css/tailwind.min.css') ? filemtime(__DIR__ . '/../css/tailwind.min.css') : '2.0'; ?>">
+  <link rel="stylesheet" href="<?php echo $base_url; ?>css/style.min.css?v=<?php echo file_exists(__DIR__ . '/../css/style.min.css') ? filemtime(__DIR__ . '/../css/style.min.css') : '1.1'; ?>">
 
   <style>
     /* Custom Prototype Styles for Enhanced Polish */
@@ -645,7 +645,12 @@ $disable_global_schema = true;
             </a>
 
             <!-- Item 2: Coffee Machine -->
-            <a href="<?php echo $base_url; ?>services/coffee-machine-repair" class="appliance-carousel-card snap-start group bg-white rounded-xl p-3 sm:p-4 border border-slate-200/80 hover:border-brandOrange hover:shadow-md transition-all text-center flex flex-col items-center justify-between shadow-2xs">
+            <?php
+              $coffee_link = ($slug === 'toronto-appliance-repair' || (isset($loc['city_name']) && strtolower($loc['city_name']) === 'toronto'))
+                ? ($base_url . 'locations/toronto/coffee-machine-repair')
+                : ($base_url . 'services/coffee-machine-repair');
+            ?>
+            <a href="<?php echo $coffee_link; ?>" class="appliance-carousel-card snap-start group bg-white rounded-xl p-3 sm:p-4 border border-slate-200/80 hover:border-brandOrange hover:shadow-md transition-all text-center flex flex-col items-center justify-between shadow-2xs">
               <div class="w-full h-20 sm:h-28 bg-slate-50/80 rounded-lg p-2 flex items-center justify-center mb-2 overflow-hidden">
                 <img src="<?php echo $base_url; ?>img/coffee-machine-studio.webp" alt="Coffee Machine Repair in <?php echo htmlspecialchars($loc['city_name']); ?>" width="200" height="200" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300 pointer-events-none">
               </div>
@@ -656,7 +661,12 @@ $disable_global_schema = true;
             </a>
 
             <!-- Item 3: Washer -->
-            <a href="<?php echo $base_url; ?>services/washer-repair" class="appliance-carousel-card snap-start group bg-white rounded-xl p-3 sm:p-4 border border-slate-200/80 hover:border-brandOrange hover:shadow-md transition-all text-center flex flex-col items-center justify-between shadow-2xs">
+            <?php
+              $washer_link = ($slug === 'vaughan-appliance-repair' || (isset($loc['city_name']) && strtolower($loc['city_name']) === 'vaughan'))
+                ? ($base_url . 'locations/vaughan/washing-machine-repair')
+                : ($base_url . 'services/washer-repair');
+            ?>
+            <a href="<?php echo $washer_link; ?>" class="appliance-carousel-card snap-start group bg-white rounded-xl p-3 sm:p-4 border border-slate-200/80 hover:border-brandOrange hover:shadow-md transition-all text-center flex flex-col items-center justify-between shadow-2xs">
               <div class="w-full h-20 sm:h-28 bg-slate-50/80 rounded-lg p-2 flex items-center justify-center mb-2 overflow-hidden">
                 <img src="<?php echo $base_url; ?>img/service-card-washer.webp" alt="Washer Repair in <?php echo htmlspecialchars($loc['city_name']); ?>" width="200" height="200" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300 pointer-events-none">
               </div>
@@ -1014,7 +1024,7 @@ $disable_global_schema = true;
                       <span class="text-brandOrange font-bold group-open:rotate-180 transition-transform flex-shrink-0 ml-2">▼</span>
                     </summary>
                     <div class="px-4 pb-4 pt-1 sm:pt-0 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-100">
-                      The most common dryer repair. Usually caused by a broken heating element coil, a tripped non-resettable thermal cutoff fuse, or a failed operating thermostat. In gas dryers, faulty solenoid gas coils or a worn hot-surface igniter are typical culprits.
+                      The most common dryer repair. Usually caused by a broken heating element coil, a tripped non-resettable thermal cutoff fuse, a failed operating thermostat, or a damaged high-limit safety switch.
                     </div>
                   </details>
 
@@ -1148,17 +1158,17 @@ $disable_global_schema = true;
                       <span class="text-brandOrange font-bold group-open:rotate-180 transition-transform flex-shrink-0 ml-2">▼</span>
                     </summary>
                     <div class="px-4 pb-4 pt-1 sm:pt-0 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-100">
-                      A defective bake element, failing temperature sensor probe (RTD), or burned relay contacts on the electronic control board. In gas ovens, an igniter drawing insufficient amperage will fail to open the safety gas valve.
+                      A defective bake element, failing temperature sensor probe (RTD), tripped thermal fuse, or burned relay contacts on the electronic control board in electric and wall ovens.
                     </div>
                   </details>
 
                   <details class="group bg-white rounded-xl border border-slate-200/90 shadow-2xs overflow-hidden">
                     <summary class="flex items-center justify-between p-4 font-bold text-[15px] sm:text-base text-brandDarkBlue cursor-pointer hover:text-brandOrange select-none">
-                      <span class="flex items-center gap-2">⚠️ Gas Range Burner Clicks Repeatedly Without Lighting</span>
+                      <span class="flex items-center gap-2">⚠️ Electric Coil or Radiant Burner Not Heating</span>
                       <span class="text-brandOrange font-bold group-open:rotate-180 transition-transform flex-shrink-0 ml-2">▼</span>
                     </summary>
                     <div class="px-4 pb-4 pt-1 sm:pt-0 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-100">
-                      Moisture trapped under the burner cap after cleaning, clogged burner gas orifices, or a defective spark electrode / spark module.
+                      A worn infinite switch behind the control knob, a loose receptacle terminal block, or a burned-out radiant heating element under the glass cooktop.
                     </div>
                   </details>
 
@@ -1634,7 +1644,7 @@ $disable_global_schema = true;
 
         <!-- Bottom Helper Note & Border Line Matching Design -->
         <p class="text-xs text-slate-500 text-center pt-5 sm:pt-6 mt-8 sm:mt-10 border-t border-slate-200/80">
-          Don't see your specific neighborhood or community listed? We dispatch mobile service vans across the entire Greater Toronto Area. Call <a href="tel:9057178905" class="gtm-web-call text-brandOrange font-bold hover:underline">905-717-8905</a> to verify immediate technician dispatch.
+          Don't see your specific neighbourhood or community listed? We dispatch mobile service vans across the entire Greater Toronto Area. Call <a href="tel:9057178905" class="gtm-web-call text-brandOrange font-bold hover:underline">905-717-8905</a> to verify immediate technician dispatch.
         </p>
 
       </div>

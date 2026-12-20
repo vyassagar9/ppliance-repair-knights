@@ -5,7 +5,7 @@ $all_locations = require __DIR__ . '/../locations/location-data.php';
 $base_url = '../';
 $current_page = 'brands';
 $page_title = 'KitchenAid Appliance Repair Toronto | Same-Day Service';
-$page_description = 'Certified same-day KitchenAid appliance repair across Toronto & GTA. Expert diagnostics for KitchenAid dishwashers, fridges & ovens. Call 905-717-8905.';
+$page_description = 'Certified same-day KitchenAid appliance repair across the Greater Toronto Area. Dishwashers, fridges, ovens & ranges serviced. Call 905-717-8905.';
 $page_keywords = 'kitchenaid appliance repair, kitchenaid dishwasher repair toronto, kitchenaid fridge repair, kitchenaid oven repair near me, kitchenaid error code e1 f9';
 $canonical_url = 'https://www.appliancerepairknights.com/brands/kitchenaid-appliance-repair';
 
@@ -87,19 +87,7 @@ $custom_head_schema = <<<HTML
           { "@type": "City", "name": "Oshawa" },
           { "@type": "City", "name": "Barrie" }
         ],
-        "description": "Certified same-day KitchenAid appliance repair across Toronto and the GTA. Professional diagnostics for KitchenAid Architect Series dishwashers, Preserva dual-cooling refrigerators, Even-Heat convection ranges, and cooktops.",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "CAD",
-          "price": "0",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "priceCurrency": "CAD",
-            "price": "0",
-            "name": "Diagnostic Fee Waived with Repair",
-            "description": "Our transparent diagnostic inspection fee is completely waived when you proceed with your KitchenAid repair."
-          }
-        }
+        "description": "Certified same-day KitchenAid appliance repair across the Greater Toronto Area. Professional diagnostics for KitchenAid Architect Series dishwashers, Preserva dual-cooling refrigerators, Even-Heat convection ranges, and cooktops."
       },
       {
         "@type": "BreadcrumbList",
@@ -467,7 +455,7 @@ include __DIR__ . '/../head.php';
               </div>
               <div>
                 <h3 class="font-heading font-bold text-slate-900 text-sm sm:text-base leading-tight group-hover:text-brandOrange transition-colors">Cooktop Repair</h3>
-                <span class="text-xs font-bold text-brandOrange block mt-1">Architect Induction &bull; Gas Rangetops</span>
+                <span class="text-xs font-bold text-brandOrange block mt-1">Architect Induction &bull; Electric Cooktops</span>
               </div>
             </a>
 

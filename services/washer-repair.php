@@ -2,8 +2,8 @@
 require_once __DIR__ . '/../config.php';
 $base_url = '../';
 $current_page = 'washer';
-$page_title = 'Same-Day Washing Machine Repair Toronto & GTA | Knights';
-$page_description = 'Same-day washing machine repair in Toronto & GTA. Leaks, spin cycle issues & error codes fixed on-site. Fee waived with repair & written warranty.';
+$page_title = 'Same-Day Washing Machine Repair | Greater Toronto Area';
+$page_description = 'Same-day washing machine repair across the GTA. Leaks, spin faults & error codes fixed on-site. Fee waived with repair & written warranty.';
 $page_keywords = 'washing machine repair toronto, washer repair gta, washer diagnostic, fix washer spin cycle';
 $canonical_url = 'https://www.appliancerepairknights.com/services/washer-repair';
 
@@ -135,7 +135,7 @@ $custom_head_schema = <<<HTML
         "name": "Can a leaking washing machine be fixed the same day?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "In many cases, yes. A leaking washer can be caused by a damaged door seal, loose or damaged hose, water inlet valve, drain problem, or another component. Same-day service may be available in the Toronto and GTA area, depending on scheduling and parts availability. If water is actively leaking, stop using the appliance to help prevent further water damage and arrange washing machine repair in the GTA as soon as possible."
+          "text": "In many cases, yes. A leaking washer can be caused by a damaged door seal, loose or damaged hose, water inlet valve, drain problem, or another component. Same-day service may be available in the Greater Toronto Area area, depending on scheduling and parts availability. If water is actively leaking, stop using the appliance to help prevent further water damage and arrange washing machine repair in the GTA as soon as possible."
         }
       },
       {
@@ -185,7 +185,7 @@ include __DIR__ . '/../head.php';
         <div class="lg:col-span-7 space-y-6">
           <span class="text-accent text-sm md:text-base font-bold uppercase tracking-widest block">Washer Specialists</span>
           <h1 class="text-3xl md:text-5xl font-heading font-bold text-white tracking-tight leading-tight">
-            Washing Machine Repair <br><span class="text-accent">in Toronto &amp; GTA</span>
+            Washing Machine Repair <br><span class="text-accent">in the Greater Toronto Area</span>
           </h1>
           <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
             Is your washing machine leaking water, failing to spin, vibrating violently, or showing error codes? We repair front-loaders, top-loaders, and commercial coin washers on-site.
@@ -348,17 +348,22 @@ include __DIR__ . '/../head.php';
             <a href="../locations/toronto-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Toronto</a>
             <a href="../locations/mississauga-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Mississauga</a>
             <a href="../locations/brampton-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Brampton</a>
-            <a href="../locations/vaughan-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Vaughan</a>
+            <a href="../locations/vaughan/washing-machine-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Vaughan</a>
             <a href="../locations/hamilton-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Hamilton</a>
             <a href="../locations/oakville-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Oakville</a>
             <a href="../locations/milton-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Milton</a>
             <a href="../locations/oshawa-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Oshawa</a>
             <a href="../locations/burlington-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Burlington</a>
             <a href="../locations/barrie-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Barrie</a>
+            <a href="../locations/pickering-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Pickering</a>
+            <a href="../locations/ajax-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Ajax</a>
           </div>
           <a href="../locations" class="block bg-primary text-white font-bold py-2.5 rounded-lg text-center text-xs hover:bg-brandDarkBlue transition-colors cursor-pointer">
             View All 20+ Service Cities &rarr;
           </a>
+          <div class="pt-3 border-t border-slate-100 text-xs text-slate-600 leading-relaxed">
+            Standing water in your drum? Read our <a href="../blog/washing-machine-not-draining-toronto" class="text-brandBlue font-semibold hover:underline">Washer Not Draining Guide &rarr;</a>
+          </div>
         </div>
 
         <!-- Brands Widget -->
@@ -427,7 +432,7 @@ include __DIR__ . '/../head.php';
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              In many cases, yes. A leaking washer can be caused by a damaged door seal, loose or damaged hose, water inlet valve, drain problem, or another component. Same-day service may be available in the Toronto and GTA area, depending on scheduling and parts availability. If water is actively leaking, stop using the appliance to help prevent further water damage and arrange washing machine repair in the GTA as soon as possible.
+              In many cases, yes. A leaking washer can be caused by a damaged door seal, loose or damaged hose, water inlet valve, drain problem, or another component. Same-day service may be available in the Greater Toronto Area area, depending on scheduling and parts availability. If water is actively leaking, stop using the appliance to help prevent further water damage and arrange washing machine repair in the GTA as soon as possible.
             </div>
           </div>
 

@@ -36,9 +36,10 @@ foreach ($all_posts as $slug => $p) {
 $base_url = '../';
 $current_page = 'blog';
 $page_title = 'Appliance Repair Guides & Tips | Appliance Repair Knights';
-$page_description = 'Expert appliance repair guides, troubleshooting checklists, and transparent repair vs replace advice from certified technicians across Toronto & the GTA.';
+$page_description = 'Expert appliance repair guides, troubleshooting checklists, and repair vs replace advice from certified technicians across the Greater Toronto Area.';
 $page_keywords = 'appliance repair blog, fridge repair cost Toronto, washing machine troubleshooting GTA, appliance repair advice Ontario';
 $canonical_url = 'https://www.appliancerepairknights.com/blog';
+$robots_meta = ($selected_cat !== 'all') ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 $og_image = 'https://www.appliancerepairknights.com/img/appliance-repair-banner.webp';
 $og_type = 'website';
 $disable_global_schema = true;

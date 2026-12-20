@@ -108,7 +108,7 @@ $custom_head_schema = <<<HTML
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How much does refrigerator repair cost in Toronto & the Greater Toronto Area (GTA)?",
+        "name": "How much does refrigerator repair cost in the Greater Toronto Area?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "The cost of refrigerator repair depends on the problem, appliance model, and parts required. A minor repair, such as replacing a sensor or thermostat, will generally cost less than a major component such as a compressor. For an accurate estimate, our technician can diagnose the issue and explain the repair options before work begins."
@@ -143,7 +143,7 @@ $custom_head_schema = <<<HTML
         "name": "How long does a refrigerator repair take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The repair time depends on the problem and whether a replacement part is needed. Many common refrigerator problems can be diagnosed and repaired during the same service visit when the required part is available. We also offer same-day service options in Toronto and the GTA, subject to availability."
+          "text": "The repair time depends on the problem and whether a replacement part is needed. Many common refrigerator problems can be diagnosed and repaired during the same service visit when the required part is available. We also offer same-day service options in the Greater Toronto Area, subject to availability."
         }
       },
       {
@@ -257,7 +257,7 @@ include __DIR__ . '/../head.php';
 
         <!-- Image -->
         <div class="h-64 md:h-96 bg-slate-200 rounded-xl overflow-hidden flex items-center justify-center border border-bordercolor">
-          <img src="../img/refrigerator-repair-service.webp" alt="Same-Day Refrigerator Repair and Diagnostic Details" title="Refrigerator & Freezer Diagnostics Toronto & GTA" width="798" height="448" loading="lazy" decoding="async" class="object-cover w-full h-full">
+          <img src="../img/refrigerator-repair-service.webp" alt="Same-Day Refrigerator Repair and Diagnostic Details" title="Refrigerator & Freezer Diagnostics — Greater Toronto Area" width="798" height="448" loading="lazy" decoding="async" class="object-cover w-full h-full">
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
@@ -463,10 +463,15 @@ include __DIR__ . '/../head.php';
             <a href="../locations/burlington-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Burlington</a>
             <a href="../locations/milton-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Milton</a>
             <a href="../locations/oshawa-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Oshawa</a>
+            <a href="../locations/pickering-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Pickering</a>
+            <a href="../locations/ajax-appliance-repair" class="flex items-center gap-1.5 hover:text-brandOrange transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Ajax</a>
           </div>
           <a href="../locations" class="block bg-primary text-white font-bold py-2.5 rounded-lg text-center text-xs hover:bg-brandDarkBlue transition-colors cursor-pointer">
             View All 20+ Service Cities &rarr;
           </a>
+          <div class="pt-3 border-t border-slate-100 text-xs text-slate-600 leading-relaxed">
+            Deciding whether to fix or replace? Read our <a href="../blog/refrigerator-repair-cost-toronto" class="text-brandBlue font-semibold hover:underline">Toronto Refrigerator Repair vs Replace Guide &rarr;</a>
+          </div>
         </div>
 
         <!-- Brands Widget -->
@@ -498,7 +503,7 @@ include __DIR__ . '/../head.php';
           <!-- FAQ 1 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. How much does refrigerator repair cost in Toronto &amp; the Greater Toronto Area (GTA)?</span>
+              <span>Q. How much does refrigerator repair cost in the Greater Toronto Area?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
@@ -546,7 +551,7 @@ include __DIR__ . '/../head.php';
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              The repair time depends on the problem and whether a replacement part is needed. Many common refrigerator problems can be diagnosed and repaired during the same service visit when the required part is available. We also offer same-day service options in Toronto and the GTA, subject to availability.
+              The repair time depends on the problem and whether a replacement part is needed. Many common refrigerator problems can be diagnosed and repaired during the same service visit when the required part is available. We also offer same-day service options in the Greater Toronto Area, subject to availability.
             </div>
           </div>
 

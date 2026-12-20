@@ -4,8 +4,8 @@ $all_locations = require __DIR__ . '/../locations/location-data.php';
 
 $base_url = '../';
 $current_page = 'brands';
-$page_title = 'GE Appliance Repair Toronto & GTA | Same-Day Service';
-$page_description = 'Certified same-day GE appliance repair across Toronto & GTA. Expert diagnostics for GE Profile, Cafe & Monogram fridges, washers & ovens. Call 905-717-8905.';
+$page_title = 'GE Appliance Repair | Greater Toronto Area Service';
+$page_description = 'Certified same-day GE appliance repair across the GTA & surrounding areas. GE Profile, Cafe & Monogram fridges, washers & ovens. Call 905-717-8905.';
 $page_keywords = 'ge appliance repair, ge profile repair, ge fridge repair toronto, ge washer repair, ge dryer repair, ge cafe repair near me, ge error code 88';
 $canonical_url = 'https://www.appliancerepairknights.com/brands/ge-appliance-repair';
 
@@ -88,19 +88,7 @@ $custom_head_schema = <<<HTML
           { "@type": "City", "name": "Oshawa" },
           { "@type": "City", "name": "Barrie" }
         ],
-        "description": "Certified same-day General Electric (GE) appliance repair across Toronto and the GTA. Specialized diagnostics for GE Profile, GE Cafe, and GE Monogram refrigerators, washers, dryers, dishwashers, and wall ovens.",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "CAD",
-          "price": "0",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "priceCurrency": "CAD",
-            "price": "0",
-            "name": "Diagnostic Fee Waived with Repair",
-            "description": "Our transparent diagnostic inspection fee is completely waived when you proceed with your GE repair."
-          }
-        }
+        "description": "Certified same-day General Electric (GE) appliance repair across the Greater Toronto Area. Specialized diagnostics for GE Profile, GE Cafe, and GE Monogram refrigerators, washers, dryers, dishwashers, and wall ovens."
       },
       {
         "@type": "BreadcrumbList",
@@ -142,7 +130,7 @@ $custom_head_schema = <<<HTML
         "name": "How quickly can a GE appliance repair technician near me arrive?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We provide prompt same-day service across Toronto, Mississauga, Brampton, Vaughan, Oakville, Burlington, Hamilton, and the Greater Toronto Area based on daily scheduling availability. Our service vehicles carry genuine factory-grade replacement components for GE, GE Profile, GE Cafe, and Monogram appliances—including main inverter boards, evaporator fans, defrost sensors, and igniters—enabling most repairs on the first visit."
+          "text": "We provide prompt same-day service across Toronto, Mississauga, Brampton, Vaughan, Oakville, Burlington, Hamilton, and the Greater Toronto Area based on daily scheduling availability. Our service vehicles carry genuine factory-grade replacement components for GE, GE Profile, GE Cafe, and Monogram appliances—including main inverter boards, evaporator fans, defrost sensors, and bake elements—enabling most repairs on the first visit."
         }
       },
       {
@@ -711,12 +699,12 @@ include __DIR__ . '/../head.php';
             <button onclick="toggleLocFAQ('ge-faq-3')" class="w-full p-4 text-left font-heading font-bold text-brandDarkBlue text-[15px] sm:text-base flex justify-between items-center focus:outline-none cursor-pointer hover:text-brandOrange transition-colors select-none">
               <span class="flex items-center gap-2">
                 <span class="text-brandOrange font-black">Q.</span>
-                <span>Why is my GE gas oven failing to heat or taking long to ignite?</span>
+                <span>Why is my GE electric oven not heating or taking long to preheat?</span>
               </span>
               <span id="ge-faq-icon-3" class="text-brandOrange font-black text-lg sm:text-xl flex-shrink-0 ml-3">+</span>
             </button>
             <div id="ge-faq-3" class="hidden px-4 pb-4 pt-2.5 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-200/60">
-              When a GE gas range or wall oven glows orange but will not release gas to ignite, the flat or round silicon carbide hot surface igniter has grown weak. An aging igniter cannot draw the required 3.2 to 3.6 amps to safely open the bi-metal gas safety valve. Our technicians test igniter amperage and install genuine factory-grade replacement igniters to restore rapid preheating.
+              When a GE electric range or wall oven lights up inside but fails to reach baking temperature, a burned-out bake element, drifted RTD temperature sensor, tripped thermal fuse, or failing control board relay is usually responsible. Our certified technicians test high-voltage heating circuits safely and install genuine quality replacement parts to restore accurate preheating. (Note: for GE gas ovens, please contact a TSSA-certified gas technician.)
             </div>
           </div>
 
@@ -755,7 +743,7 @@ include __DIR__ . '/../head.php';
               <span id="ge-faq-icon-6" class="text-brandOrange font-black text-lg sm:text-xl flex-shrink-0 ml-3">+</span>
             </button>
             <div id="ge-faq-6" class="hidden px-4 pb-4 pt-2.5 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-200/60">
-              Yes, especially for premium GE Profile, Cafe, and Monogram models that represent substantial investments in kitchen and laundry technology. High-frequency wear parts—such as igniters, fan motors, water valves, and control boards—can be replaced for a small fraction of the cost of new high-end units. If extensive sealed-system compressor damage makes replacement more practical, we provide an honest, upfront assessment.
+              Yes, especially for premium GE Profile, Cafe, and Monogram models that represent substantial investments in kitchen and laundry technology. High-frequency wear parts—such as bake elements, fan motors, water valves, and control boards—can be replaced for a small fraction of the cost of new high-end units. If extensive sealed-system compressor damage makes replacement more practical, we provide an honest, upfront assessment.
             </div>
           </div>
 

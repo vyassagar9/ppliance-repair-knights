@@ -5,7 +5,7 @@ $all_locations = require __DIR__ . '/../locations/location-data.php';
 $base_url = '../';
 $current_page = 'brands';
 $page_title = 'Whirlpool Appliance Repair Toronto | Same-Day Service';
-$page_description = 'Certified same-day Whirlpool appliance repair across Toronto & GTA. Expert diagnostics for Whirlpool washers, fridges & dishwashers. Call 905-717-8905.';
+$page_description = 'Certified same-day Whirlpool appliance repair across the Greater Toronto Area. Washers, fridges, dryers & dishwashers fixed. Call 905-717-8905.';
 $page_keywords = 'whirlpool appliance repair, whirlpool washer repair, whirlpool dryer repair, whirlpool fridge repair, whirlpool dishwasher repair toronto, whirlpool repair near me, whirlpool error code f21';
 $canonical_url = 'https://www.appliancerepairknights.com/brands/whirlpool-appliance-repair';
 
@@ -87,19 +87,7 @@ $custom_head_schema = <<<HTML
           { "@type": "City", "name": "Oshawa" },
           { "@type": "City", "name": "Barrie" }
         ],
-        "description": "Certified same-day Whirlpool appliance repair across Toronto and the GTA. Professional diagnostics for Whirlpool Cabrio and Duet washers, French door refrigerators, dryers, dishwashers, and AccuBake ranges.",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "CAD",
-          "price": "0",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "priceCurrency": "CAD",
-            "price": "0",
-            "name": "Diagnostic Fee Waived with Repair",
-            "description": "Our transparent diagnostic inspection fee is completely waived when you proceed with your Whirlpool repair."
-          }
-        }
+        "description": "Certified same-day Whirlpool appliance repair across the Greater Toronto Area. Professional diagnostics for Whirlpool Cabrio and Duet washers, French door refrigerators, dryers, dishwashers, and AccuBake ranges."
       },
       {
         "@type": "BreadcrumbList",

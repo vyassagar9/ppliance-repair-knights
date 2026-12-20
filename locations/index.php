@@ -30,7 +30,7 @@ $gmb_reviews = defined('GMB_REVIEW_COUNT') ? GMB_REVIEW_COUNT : '15';
 // 3. Group Locations by Macro Zones & Dedicated Regional Municipalities (High-Authority Localized SEO)
 $macro_zones = [
   'gta' => [
-    'title' => 'Toronto & Greater Toronto Area (GTA) Service Areas',
+    'title' => 'Greater Toronto Area & Surrounding Service Areas',
     'badge' => 'Core GTA Municipalities',
     'description' => 'Comprehensive same-day appliance diagnostics and certified repairs across Toronto and core suburban regional municipalities.',
     'regions' => [
@@ -109,7 +109,7 @@ $hub_faqs = [
   ],
   [
     'q' => 'What appliances do your certified technicians repair in each location?',
-    'a' => 'We repair all major household appliances regardless of location, including refrigerators, freezers, dishwashers, washing machines, electric & gas dryers, induction cooktops, gas stoves, and built-in ovens from brands like Samsung, LG, Whirlpool, Bosch, GE, and KitchenAid.'
+    'a' => 'We repair all major household appliances regardless of location, including refrigerators, freezers, dishwashers, washing machines, electric and heat-pump dryers, induction cooktops, electric stoves, and built-in ovens from brands like Samsung, LG, Whirlpool, Bosch, GE, and KitchenAid.'
   ],
   [
     'q' => 'Are repairs covered by warranty in all service locations?',
@@ -255,7 +255,7 @@ require_once __DIR__ . '/../head.php';
 
       <h1
         class="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-        Appliance Repair Service Areas in Toronto &amp; the GTA
+        Appliance Repair Service Areas Across the GTA
       </h1>
 
       <p class="text-slate-300 text-base md:text-lg max-w-3xl mx-auto mt-4 leading-relaxed">

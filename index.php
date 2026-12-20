@@ -104,7 +104,7 @@ $custom_head_schema = '
             "name": "How quickly can an appliance repair technician near me arrive?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our mobile technicians are stationed throughout Toronto and the GTA for prompt same-day service based on daily schedule availability. When you need appliance repair near you, our priority dispatch coordinates directly with you to arrange a fast, on-time service visit with fully equipped mobile units."
+              "text": "Our mobile technicians are stationed throughout the Greater Toronto Area for prompt same-day service based on daily schedule availability. When you need appliance repair near you, our priority dispatch coordinates directly with you to arrange a fast, on-time service visit with fully equipped mobile units."
             }
           },
           {
@@ -315,7 +315,7 @@ include 'head.php';
             We Repair All Major Appliances
           </h2>
           <p class="text-slate-600 text-xs sm:text-base max-w-2xl mx-auto mb-4 font-medium">
-            Fast, reliable diagnostic &amp; repair services across Toronto &amp; the GTA. Diagnostic fee waived with repair.
+            Fast, reliable diagnostic &amp; repair services across the Greater Toronto Area. Diagnostic fee waived with repair.
           </p>
           <div class="w-20 h-1 bg-brandOrange mx-auto rounded-full"></div>
         </div>
@@ -470,7 +470,7 @@ include 'head.php';
             <a href="<?php echo $base_url; ?>services/fridge-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/refrigerator-repair-service.webp" alt="Refrigerator Repair in Toronto & GTA" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/refrigerator-repair-service.webp" alt="Refrigerator Repair in the Greater Toronto Area" width="798" height="448" loading="lazy" decoding="async">
                 </div>
               </div>
               <div class="pt-3.5 text-left">
@@ -947,10 +947,10 @@ include 'head.php';
         <!-- Marquee Row 1 (Moves Left) -->
         <div class="brand-track-left space-x-4 py-1">
           <div class="flex space-x-3 sm:space-x-4 shrink-0 items-center">
-            <a href="brands/samsung-appliance-repair" class="brand-pill brand-samsung" title="Samsung Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>SAMSUNG</a>
-            <a href="brands/lg-appliance-repair" class="brand-pill brand-lg" title="LG Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>LG</a>
+            <a href="brands/samsung-appliance-repair" class="brand-pill brand-samsung" title="Samsung Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>SAMSUNG</a>
+            <a href="brands/lg-appliance-repair" class="brand-pill brand-lg" title="LG Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>LG</a>
             <span class="brand-pill brand-whirlpool"><span class="brand-dot"></span>WHIRLPOOL</span>
-            <a href="brands/bosch-appliance-repair" class="brand-pill brand-bosch" title="Bosch Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>BOSCH</a>
+            <a href="brands/bosch-appliance-repair" class="brand-pill brand-bosch" title="Bosch Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>BOSCH</a>
             <span class="brand-pill brand-ge"><span class="brand-dot"></span>GE APPLIANCES</span>
             <span class="brand-pill brand-maytag"><span class="brand-dot"></span>MAYTAG</span>
             <span class="brand-pill brand-kitchenaid"><span class="brand-dot"></span>KITCHENAID</span>
@@ -958,10 +958,10 @@ include 'head.php';
           </div>
           <!-- Duplicate Row 1 -->
           <div class="flex space-x-3 sm:space-x-4 shrink-0 items-center">
-            <a href="brands/samsung-appliance-repair" class="brand-pill brand-samsung" title="Samsung Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>SAMSUNG</a>
-            <a href="brands/lg-appliance-repair" class="brand-pill brand-lg" title="LG Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>LG</a>
+            <a href="brands/samsung-appliance-repair" class="brand-pill brand-samsung" title="Samsung Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>SAMSUNG</a>
+            <a href="brands/lg-appliance-repair" class="brand-pill brand-lg" title="LG Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>LG</a>
             <span class="brand-pill brand-whirlpool"><span class="brand-dot"></span>WHIRLPOOL</span>
-            <a href="brands/bosch-appliance-repair" class="brand-pill brand-bosch" title="Bosch Appliance Repair Toronto &amp; GTA"><span class="brand-dot"></span>BOSCH</a>
+            <a href="brands/bosch-appliance-repair" class="brand-pill brand-bosch" title="Bosch Appliance Repair — Greater Toronto Area"><span class="brand-dot"></span>BOSCH</a>
             <span class="brand-pill brand-ge"><span class="brand-dot"></span>GE APPLIANCES</span>
             <span class="brand-pill brand-maytag"><span class="brand-dot"></span>MAYTAG</span>
             <span class="brand-pill brand-kitchenaid"><span class="brand-dot"></span>KITCHENAID</span>
@@ -1143,7 +1143,7 @@ include 'head.php';
             Frequently Asked Questions
           </h2>
           <p class="text-slate-600 text-xs sm:text-base max-w-2xl mx-auto mb-4 font-medium">
-            Clear answers to common questions about our Toronto & GTA appliance repair services.
+            Clear answers to common questions about our Greater Toronto Area appliance repair services.
           </p>
           <div class="w-20 h-1 bg-brandOrange mx-auto rounded-full"></div>
         </div>
@@ -1159,7 +1159,7 @@ include 'head.php';
             </button>
             <div id="faq-1"
               class="hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3">
-              Our mobile technicians are stationed throughout Toronto and the GTA for prompt same-day service based on daily schedule availability. When you search for appliance repair near you and contact our priority dispatch team, a local technician coordinates directly with you to arrange a fast, on-time service visit with fully equipped mobile units.
+              Our mobile technicians are stationed throughout the Greater Toronto Area for prompt same-day service based on daily schedule availability. When you search for appliance repair near you and contact our priority dispatch team, a local technician coordinates directly with you to arrange a fast, on-time service visit with fully equipped mobile units.
             </div>
           </div>
 

@@ -11,7 +11,7 @@ return [
         'city_name' => 'Mississauga',
         'region' => 'Peel Region',
         'meta_title' => 'Appliance Repair Mississauga | Fridge, Oven, Washer & Dryer',
-        'meta_description' => 'Same-day appliance repair in Mississauga (Port Credit, Erin Mills & Square One). Certified techs fix fridges, ovens, washers, dryers & dishwashers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Mississauga (Port Credit, Erin Mills). Fridges, ovens, washers, dryers & dishwashers. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair mississauga, oven repair mississauga, washing machine repair mississauga, dryer repair mississauga, fridge repair mississauga, dishwasher repair mississauga, stove repair mississauga',
         'h1_title' => 'Same-Day Appliance Repair in Mississauga — Fridge, Oven & Washer',
         'cta_text' => 'Book Mississauga Service',
@@ -36,7 +36,7 @@ return [
             ],
             [
                 'q' => 'What appliances do you repair in Mississauga?',
-                'a' => 'Our licensed technicians repair all major household appliances in Mississauga, including refrigerators, washing machines, dryers, dishwashers, electric and gas stoves, ovens, and induction cooktops.'
+                'a' => 'Our licensed technicians repair all major household appliances in Mississauga, including refrigerators, washing machines, electric dryers, dishwashers, electric and induction stoves, ovens, and cooktops.'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Mississauga?',
@@ -48,7 +48,7 @@ return [
             ],
             [
                 'q' => "Can you fix an oven, stove, or dryer that isn't heating in Mississauga?",
-                'a' => "Yes. Our Mississauga technicians repair electric and gas ovens, stoves, and dryers across Port Credit, Erin Mills, and Meadowvale. Whether your oven has a failed bake element or gas igniter, or your dryer has a blown thermal fuse, we test high-voltage and gas circuits safely on-site."
+                'a' => "Yes. Our Mississauga technicians repair electric and induction ovens, stoves, and electric dryers across Port Credit, Erin Mills, and Meadowvale. Whether your oven has a failed bake element or temperature sensor, or your dryer has a blown thermal fuse, we test high-voltage circuits safely on-site."
             ],
             [
                 'q' => "Can you fix a washing machine that won't spin or drain in Mississauga?",
@@ -62,7 +62,7 @@ return [
         'city_name' => 'Brampton',
         'region' => 'Peel Region',
         'meta_title' => 'Appliance Repair Brampton | Fridge, Dryer, Oven & Washer Fix',
-        'meta_description' => 'Same-day appliance repair in Brampton (Bramalea, Springdale & Heart Lake). Certified techs fix fridges, dryers, ovens, washers & dishwashers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Brampton (Bramalea, Heart Lake). Fridges, dryers, ovens, washers & dishwashers fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair brampton, dryer repair brampton, oven repair brampton, refrigerator repair brampton, fridge repair brampton, washing machine repair brampton, brampton appliance repair',
         'h1_title' => 'Same-Day Appliance Repair in Brampton — Fridge, Dryer & Oven',
         'cta_text' => 'Call Brampton Tech',
@@ -109,7 +109,7 @@ return [
         'city_name' => 'Vaughan',
         'region' => 'York Region',
         'meta_title' => 'Appliance Repair Vaughan | Dishwasher, Washer & Fridge Fix',
-        'meta_description' => 'Same-day appliance repair in Vaughan, Woodbridge & Maple. Certified techs fix dishwashers, washing machines, refrigerators, stoves & ovens—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Vaughan, Woodbridge & Maple. Dishwashers, washers, fridges, stoves & ovens fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'dishwasher repair vaughan, washing machine repair vaughan, washer repair vaughan, refrigerator repair vaughan, fridge repair vaughan, stove repair vaughan, oven repair vaughan, appliance repair vaughan, fridge repair woodbridge',
         'h1_title' => 'Same-Day Appliance Repair in Vaughan — Dishwasher, Washer & Fridge',
         'cta_text' => 'Schedule Repair in Vaughan',
@@ -142,7 +142,7 @@ return [
             ],
             [
                 'q' => 'What appliances do you repair in Vaughan?',
-                'a' => 'Our Vaughan appliance repair services cover all major household appliances, including refrigerators, washing machines, dryers, dishwashers, electric and gas ovens, stoves, and induction cooktops. Describe your appliance and the symptoms when booking so our team can arrange the appropriate repair service.'
+                'a' => 'Our Vaughan appliance repair services cover all major household appliances, including refrigerators, washing machines, electric dryers, dishwashers, electric ovens, stoves, and induction cooktops. Describe your appliance and the symptoms when booking so our team can arrange the appropriate repair service.'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Vaughan?',
@@ -164,7 +164,7 @@ return [
         'city_name' => 'Markham',
         'region' => 'York Region',
         'meta_title' => 'Appliance Repair Markham | Dishwasher, Fridge & Washer Fix',
-        'meta_description' => 'Same-day appliance repair in Markham, Unionville & Cornell. Certified techs fix dishwashers, fridges, washers, dryers & microwaves—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Markham, Unionville & Cornell. Dishwashers, fridges, washers, dryers & stoves fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'dishwasher repair markham, refrigerator repair markham, fridge repair markham, washing machine repair markham, washer repair markham, microwave repair markham, appliance repair markham, Unionville fridge repair',
         'h1_title' => 'Same-Day Appliance Repair in Markham — Dishwasher, Fridge & Washer',
         'cta_text' => 'Book Markham Tech',
@@ -205,7 +205,7 @@ return [
             ],
             [
                 'q' => "Can you fix an oven or stove that isn't heating properly in Markham?",
-                'a' => "Yes. Oven and stove heating failures are repairs we regularly handle across Markham. Whether caused by a burnt-out bake element, a failed gas igniter, a broken temperature sensor, or a faulty control board, our technicians can inspect the unit and complete the repair on-site."
+                'a' => "Yes. Electric oven and stove heating failures are repairs we regularly handle across Markham. Whether caused by a burnt-out bake element, a broken temperature sensor, a tripped thermal fuse, or a faulty control board, our technicians can inspect the unit and complete the repair on-site."
             ]
         ]
     ],
@@ -215,7 +215,7 @@ return [
         'city_name' => 'Oakville',
         'region' => 'Halton Region',
         'meta_title' => 'Appliance Repair Oakville | Dishwasher, Fridge, Oven & Washer',
-        'meta_description' => 'Same-day appliance repair in Oakville (Bronte, Glen Abbey & Old Oakville). Certified techs fix dishwashers, fridges, ovens, stoves & washers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Oakville (Bronte, Glen Abbey). Dishwashers, fridges, ovens, stoves & washers fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair oakville, dishwasher repair oakville, oven repair oakville, stove repair oakville, fridge repair oakville, refrigerator repair oakville, washing machine repair oakville, oakville dryer repair, Bronte appliance fix',
         'h1_title' => 'Same-Day Appliance Repair in Oakville — Dishwasher, Fridge & Oven',
         'cta_text' => 'Call Oakville Tech',
@@ -256,7 +256,7 @@ return [
             ],
             [
                 'q' => 'Do you repair ovens and stoves that are not heating in Oakville?',
-                'a' => 'Yes. Our Oakville technicians repair electric, induction, and gas ovens, stoves, and ranges—resolving failed bake elements, faulty temperature sensors, and gas igniter problems safely without risky DIY disassembly.'
+                'a' => 'Yes. Our Oakville technicians repair electric and induction ovens, stoves, and ranges—resolving failed bake elements, faulty temperature sensors, and infinite switch problems safely without risky DIY disassembly.'
             ],
             [
                 'q' => "Can you fix a refrigerator ice maker or water dispenser that isn't working in Oakville?",
@@ -295,7 +295,7 @@ return [
             ],
             [
                 'q' => 'What appliances do your technicians repair in Scarborough?',
-                'a' => "Our certified technicians service all primary residential appliances in Scarborough, including refrigerators, freezers, front-load and top-load washers, gas and electric dryers, dishwashers, electric and gas stoves, ovens, and cooktops."
+                'a' => "Our certified technicians service all primary residential appliances in Scarborough, including refrigerators, freezers, front-load and top-load washers, electric dryers, dishwashers, electric and induction stoves, ovens, and cooktops."
             ],
             [
                 'q' => 'Which appliance brands do you service in Scarborough?',
@@ -338,7 +338,7 @@ return [
             ],
             [
                 'q' => 'What household appliances do you service in Richmond Hill?',
-                'a' => "Our licensed Richmond Hill technicians repair all major kitchen and laundry appliances: refrigerators, built-in freezers, washing machines, electric and gas clothes dryers, dishwashers, slide-in ranges, wall ovens, and induction cooktops."
+                'a' => "Our licensed Richmond Hill technicians repair all major kitchen and laundry appliances: refrigerators, built-in freezers, washing machines, electric clothes dryers, dishwashers, slide-in electric ranges, wall ovens, and induction cooktops."
             ],
             [
                 'q' => 'What brands of appliances do you repair in Richmond Hill?',
@@ -356,7 +356,7 @@ return [
         'city_name' => 'Burlington',
         'region' => 'Halton Region',
         'meta_title' => 'Appliance Repair Burlington | Washer, Dryer, Fridge & Dishwasher',
-        'meta_description' => 'Same-day appliance repair in Burlington, Alton Village & Aldershot. Certified techs fix washers, dryers, fridges, ovens & dishwashers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Burlington & Aldershot. Washers, dryers, fridges, ovens & dishwashers fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair burlington, appliance service repair burlington, washing machine repair burlington, dryer repair burlington, oven repair burlington, refrigerator repair burlington, dishwasher repair burlington, stove repair burlington',
         'h1_title' => 'Same-Day Appliance Repair in Burlington — Washer, Dryer & Fridge',
         'cta_text' => 'Call Burlington Tech',
@@ -385,7 +385,7 @@ return [
             ],
             [
                 'q' => 'What home appliances do you repair in Burlington?',
-                'a' => "Our certified technicians repair all major residential appliances in Burlington homes, including refrigerators, freezers, dishwashers, washing machines, dryers, electric and gas ovens, stoves, and ranges."
+                'a' => "Our certified technicians repair all major residential appliances in Burlington homes, including refrigerators, freezers, dishwashers, washing machines, electric dryers, electric and induction ovens, stoves, and ranges."
             ],
             [
                 'q' => 'Which appliance brands do you repair in Burlington?',
@@ -403,7 +403,7 @@ return [
         'city_name' => 'Hamilton',
         'region' => 'Greater Hamilton Area',
         'meta_title' => 'Appliance Repair Hamilton | Fridge, Dishwasher, Washer & Dryer',
-        'meta_description' => 'Same-day appliance repair in Hamilton, Ancaster, Stoney Creek & Dundas. Certified techs fix dishwashers, fridges, washers, dryers & ovens—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Hamilton, Ancaster & Dundas. Dishwashers, fridges, washers, dryers & ovens fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair near me hamilton, appliance repair hamilton, dishwasher repair hamilton, refrigerator repair hamilton, fridge repair hamilton, washing machine repair hamilton, dryer repair hamilton, oven repair hamilton, stove repair hamilton, freezer repair hamilton, high end appliance repair hamilton, built in appliance repair hamilton, ancaster appliance repair, stoney creek appliance service',
         'h1_title' => 'Same-Day Appliance Repair in Hamilton — Dishwasher, Fridge, Washer & Dryer',
         'cta_text' => 'Book Hamilton Service',
@@ -440,7 +440,7 @@ return [
             ],
             [
                 'q' => 'Do you fix dryers that are not heating and stoves or ovens in Hamilton?',
-                'a' => 'Yes. Our Hamilton technicians repair electric and gas dryers, stoves, wall ovens, and ranges across Hamilton Mountain, Westdale, Ancaster, and Stoney Creek. Whether your dryer has a blown thermal fuse or failed heating element, or your oven refuses to hold temperature, we test high-voltage and gas components safely on-site without DIY guesswork.'
+                'a' => 'Yes. Our Hamilton technicians repair electric dryers, electric stoves, wall ovens, and induction ranges across Hamilton Mountain, Westdale, Ancaster, and Stoney Creek. Whether your dryer has a blown thermal fuse or failed heating element, or your oven refuses to hold temperature, we test high-voltage components safely on-site without DIY guesswork.'
             ],
             [
                 'q' => 'Do you repair freezers and built-in or high-end appliances in Hamilton?',
@@ -550,7 +550,7 @@ return [
         'city_name' => 'Pickering',
         'region' => 'Durham Region',
         'meta_title' => 'Appliance Repair Pickering | Fridge, Dishwasher, Washer & Stove',
-        'meta_description' => 'Same-day appliance repair in Pickering & Durham Region. Certified techs fix fridges, dishwashers, washers, dryers & stoves—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Pickering & Durham Region. Fridges, dishwashers, washers, dryers & stoves fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair pickering, pickering appliance repair, fridge repair pickering, dishwasher repair pickering, washing machine repair pickering, dryer repair pickering, oven repair pickering, stove repair pickering, Bay Ridges appliance repair',
         'h1_title' => 'Same-Day Appliance Repair in Pickering — Fridge, Dishwasher & Washer',
         'cta_text' => 'Call Pickering Tech',
@@ -571,7 +571,7 @@ return [
             ],
             [
                 'q' => 'Do you repair washing machines, dryers, ovens, and stoves in Pickering?',
-                'a' => 'Yes. We repair front-load and top-load washers, electric and gas dryers, and all major ranges, stoves, and wall ovens in Pickering. Because high-voltage elements and gas connections pose safety hazards, our certified technicians handle all testing and repairs safely.'
+                'a' => 'Yes. We repair front-load and top-load washers, electric and heat-pump dryers, and electric or induction ranges, stoves, and wall ovens in Pickering. Because high-voltage elements pose serious safety hazards, our certified technicians handle all testing and repairs safely.'
             ],
             [
                 'q' => 'Is the diagnostic fee waived for appliance repair in Pickering?',
@@ -585,17 +585,17 @@ return [
     ],
     'caledon-appliance-repair' => [
         'slug' => 'caledon-appliance-repair',
-        'date_modified' => '2026-11-24',
+        'date_modified' => '2026-12-20',
         'city_name' => 'Caledon',
         'region' => 'Peel Region',
-        'meta_title' => 'Appliance Repair Caledon | Same-Day Service & Warranty',
-        'meta_description' => 'Local appliance repair services in Caledon, ON. Fast troubleshooting and fix for all household appliances. Call 905-717-8905.',
-        'keywords' => 'appliance repair caledon, caledon fridge repair, Bolton appliance repair',
-        'h1_title' => 'Local Appliance Repair Services in Caledon',
+        'meta_title' => 'Appliance Repair Caledon & Bolton | Same-Day Local Service',
+        'meta_description' => 'Same-day appliance repair in Caledon, Caledon East & Bolton. Fridges, washers, dryers & electric ovens fixed—fee waived w/ repair. Call 905-717-8905.',
+        'keywords' => 'appliance repair caledon, appliance repair in caledon, appliance repair caledon east, bolton appliance repair, fridge repair caledon, washer repair caledon, dishwasher repair caledon',
+        'h1_title' => 'Same-Day Appliance Repair in Caledon, Caledon East & Bolton',
         'cta_text' => 'Schedule in Caledon',
         'badge_text' => 'SAME-DAY CALEDON SERVICE',
         'card_desc' => 'Appliance repair for Caledon households, with practical service for major kitchen and laundry appliances.',
-        'intro_text' => 'Quality home appliance repair across Bolton, Caledon East, and Palgrave. Appliance Repair Knights brings fast diagnostic and repair services to homeowners throughout Caledon.',
+        'intro_text' => 'Quality home appliance repair across Bolton, Caledon East, Palgrave, and Inglewood. Appliance Repair Knights brings prompt diagnostic and repair service to homeowners throughout Caledon—with transparent upfront written quotes and the diagnostic fee waived when you proceed with the repair.',
         'postal_codes' => ['L7C', 'L7E', 'L7K'],
         'neighborhoods' => ['Bolton', 'Caledon East', 'Palgrave', 'Caledon Village', 'Inglewood', 'Alton'],
         'geo' => ['latitude' => 43.8687, 'longitude' => -79.8665],
@@ -605,16 +605,16 @@ return [
                 'a' => "Yes — same-day appliance repair in Caledon is available, subject to appointment availability and the details of your repair. Use our booking form or call 905-717-8905 to discuss your appliance issue and confirm an available appointment with our team."
             ],
             [
-                'q' => 'Which neighborhoods in Caledon do you service?',
-                'a' => 'We serve Caledon as part of our Southern Ontario service coverage, including areas such as Bolton, Caledon East, and Inglewood. Since Caledon covers a broad geographic area, provide your exact address when booking so our team can confirm service availability and appointment details for your location.'
+                'q' => 'Do you cover Caledon East, Bolton, and rural Caledon neighbourhoods?',
+                'a' => 'Yes. Our mobile technicians serve Caledon East, Bolton, Palgrave, Caledon Village, Inglewood, and Alton across Peel Region. Provide your exact address when booking so our team confirms dispatch timing for your neighbourhood.'
             ],
             [
                 'q' => 'How much does appliance repair cost in Caledon?',
-                'a' => 'For Caledon customers, the diagnostic service call fee is waived when you proceed with the repair. If you decide not to proceed, the service call fee applies. Repair costs vary depending on the appliance, the issue identified, and the parts or work required. Our technician can explain the repair options and pricing after diagnosing the problem.'
+                'a' => 'For Caledon customers, the diagnostic service call fee is completely waived when you proceed with the repair. You receive a transparent, upfront written quote before any repair begins. If you decide not to proceed, only the standard diagnostic fee applies.'
             ],
             [
                 'q' => 'What appliances do you repair in Caledon?',
-                'a' => 'Our Caledon appliance repair services cover common household appliances, including refrigerators, washing machines, dryers, dishwashers, ovens and stoves, and induction ovens. Describe your appliance and the issue when booking so our team can help arrange the appropriate repair service.'
+                'a' => 'Our Caledon technicians repair refrigerators, freezers, washing machines, electric dryers, dishwashers, electric ovens, glass-top stoves, and induction cooktops. (We do not repair gas ovens, gas stoves, or gas dryers.)'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Caledon?',
@@ -622,11 +622,11 @@ return [
             ],
             [
                 'q' => 'Do you offer a warranty on appliance repairs in Caledon?',
-                'a' => 'Yes. Repairs completed in Caledon come with a written warranty on parts and labour. Ask our technician about the specific warranty terms for your repair when the work is completed.'
+                'a' => 'Yes. Repairs completed in Caledon come with a comprehensive written warranty on genuine quality parts and technician labour.'
             ],
             [
                 'q' => "Can you fix a dishwasher that won't drain or is leaking in Caledon?",
-                'a' => "Yes. Dishwasher drainage issues and water leaks are repairs we frequently handle in Caledon. Whether caused by a clogged filter, a faulty drain pump, or a worn door gasket, our technicians can inspect the unit, identify the root cause, and complete the repair on-site."
+                'a' => "Yes. Dishwasher drainage issues and water leaks are repairs we frequently handle in Caledon. Whether caused by a clogged filter, a faulty drain pump, or a worn door gasket, our technicians inspect the unit, identify the root cause, and complete the repair on-site."
             ]
         ]
     ],
@@ -636,7 +636,7 @@ return [
         'city_name' => 'Oshawa',
         'region' => 'Durham Region',
         'meta_title' => 'Appliance Repair Oshawa | Fridge, Dishwasher, Dryer & Washer',
-        'meta_description' => 'Same-day appliance repair in Oshawa & Durham Region. Certified techs fix fridges, dishwashers, dryers, washers & ovens—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Oshawa & Durham Region. Fridges, dishwashers, dryers, washers & ovens fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair oshawa, fridge repair oshawa, refrigerator repair oshawa, dishwasher repair oshawa, dryer repair oshawa, washing machine repair oshawa, washer repair oshawa, oven repair oshawa, stove repair oshawa',
         'h1_title' => 'Same-Day Appliance Repair in Oshawa — Fridge, Dishwasher & Dryer',
         'cta_text' => 'Call Oshawa Tech',
@@ -657,7 +657,7 @@ return [
             ],
             [
                 'q' => 'Do you fix ovens and stoves in Oshawa, and is the diagnostic fee waived?',
-                'a' => 'Yes. We repair electric and gas ovens, stoves, and ranges across Oshawa and Durham Region. Our diagnostic service call fee is completely waived when you proceed with the repair.'
+                'a' => 'Yes. We repair electric and induction ovens, stoves, and ranges across Oshawa and Durham Region. Our diagnostic service call fee is completely waived when you proceed with the repair.'
             ],
             [
                 'q' => 'Is there a warranty on appliance repairs in Oshawa?',
@@ -671,11 +671,11 @@ return [
         'city_name' => 'Toronto',
         'region' => 'City of Toronto',
         'meta_title' => 'Appliance Repair Toronto | Certified Local Technicians',
-        'meta_description' => 'Fast same-day appliance repair across Toronto & GTA. Certified local technicians for refrigerators, washers, dryers, and stoves. Call 905-717-8905.',
+        'meta_description' => 'Fast same-day appliance repair in Toronto & surrounding areas. Certified technicians for fridges, washers, dryers & stoves. Call 905-717-8905.',
         'keywords' => 'appliance repair toronto, gta appliance repair technician, North York appliance fix',
         'h1_title' => 'Fast & Reliable Appliance Repair Services in Toronto',
         'cta_text' => 'Book Toronto Service',
-        'badge_text' => 'SAME-DAY TORONTO & GTA SERVICE',
+        'badge_text' => 'SAME-DAY TORONTO SERVICE',
         'card_desc' => 'Get professional appliance service across Toronto for refrigerators, washers, dryers, ovens and other major appliances.',
         'intro_text' => 'Toronto’s trusted appliance repair specialists. Serving Downtown Toronto, Etobicoke, North York, East York, and Scarborough with prompt repair options, transparent upfront written quotes, and written parts and labour warranties.',
         'postal_codes' => ['M5V', 'M5A', 'M5R', 'M5S', 'M5J', 'M5B', 'M4P', 'M4Y', 'M4E', 'M4K', 'M4C', 'M4N', 'M6P', 'M6R', 'M6S', 'M6J', 'M2N', 'M8X'],
@@ -696,7 +696,7 @@ return [
             ],
             [
                 'q' => 'What appliances do you repair in Toronto?',
-                'a' => 'Our licensed Toronto technicians repair all major household appliances, including refrigerators, washing machines, dryers, dishwashers, electric and gas stoves, ovens, and induction cooktops in single-family homes, townhouses, and condos.'
+                'a' => 'Our licensed Toronto technicians repair all major household appliances, including refrigerators, washing machines, electric dryers, dishwashers, electric and induction stoves, ovens, and cooktops in single-family homes, townhouses, and condos.'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Toronto?',
@@ -718,7 +718,7 @@ return [
         'city_name' => 'Milton',
         'region' => 'Halton Region',
         'meta_title' => 'Appliance Repair Milton | Fridge, Washer, Stove & Dishwasher',
-        'meta_description' => 'Same-day appliance repair in Milton & Halton Region. Certified techs fix refrigerators, washers, stoves, ovens & dishwashers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Same-day appliance repair in Milton & Halton Region. Fridges, washers, stoves, ovens & dishwashers fixed. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair milton, milton appliance repair, refrigerator repair milton, washing machine repair milton, stove repair milton, dishwasher repair milton, oven repair milton, fridge repair milton ontario',
         'h1_title' => 'Same-Day Appliance Repair in Milton — Fridge, Washer & Stove',
         'cta_text' => 'Book Milton Service',
@@ -735,7 +735,7 @@ return [
             ],
             [
                 'q' => 'Do you fix refrigerators, dishwashers, and stoves or ovens in Milton?',
-                'a' => 'Yes. We repair warm refrigerators, leaking dishwashers, and electric or gas stoves and ovens throughout Milton and Halton Region. Our mobile vans carry genuine quality replacement parts to complete most repairs on-site.'
+                'a' => 'Yes. We repair warm refrigerators, leaking dishwashers, and electric or induction stoves and ovens throughout Milton and Halton Region. Our mobile vans carry genuine quality replacement parts to complete most repairs on-site.'
             ],
             [
                 'q' => 'How quickly can a technician arrive in Milton?',
@@ -757,7 +757,7 @@ return [
         'city_name' => 'Barrie',
         'region' => 'Simcoe County',
         'meta_title' => 'Appliance Repair Barrie | Fridge, Washer, Stove & Dishwasher',
-        'meta_description' => 'Fast appliance repair in Barrie & Simcoe County. Certified techs fix fridges, ice makers, washers, dryers, stoves & dishwashers—diagnostic fee waived w/ repair. Call 905-717-8905.',
+        'meta_description' => 'Fast appliance repair in Barrie & Simcoe County. Fridges, ice makers, washers, dryers, stoves & dishwashers. Fee waived w/ repair. Call 905-717-8905.',
         'keywords' => 'appliance repair barrie, appliance repair barrie ontario, barrie appliance repair, fridge repair barrie, refrigerator repair barrie, washing machine repair barrie, washer repair barrie, dishwasher repair barrie, oven repair barrie, stove repair barrie, dryer repair barrie, ice maker repair barrie',
         'h1_title' => 'Same-Day Appliance Repair in Barrie — Fridge, Washer, Stove & Dishwasher',
         'cta_text' => 'Book Barrie Service',
@@ -778,11 +778,11 @@ return [
             ],
             [
                 'q' => 'Can you repair a washing machine or dryer in Barrie?',
-                'a' => 'Yes. Our licensed Barrie technicians diagnose and repair washing machines that will not drain or spin, as well as electric and gas dryers that take too long to dry or produce no heat. We test drain pumps, door latches, heating elements, and thermal fuses safely on-site across all major brands.'
+                'a' => 'Yes. Our licensed Barrie technicians diagnose and repair washing machines that will not drain or spin, as well as electric and heat-pump dryers that take too long to dry or produce no heat. We test drain pumps, door latches, heating elements, and thermal fuses safely on-site across all major brands.'
             ],
             [
                 'q' => 'Do you fix ovens and stoves in Barrie, Ontario?',
-                'a' => 'Yes. We repair electric, induction, and gas stoves, ranges, and wall ovens across Barrie, including bake element failures, faulty temperature sensors, and ignition issues. Because high-voltage and gas circuits carry serious safety risks, our technicians handle all testing and repairs with professional-grade tools.'
+                'a' => 'Yes. We repair electric and induction stoves, ranges, and wall ovens across Barrie, including bake element failures, faulty temperature sensors, and infinite switch issues. Because high-voltage circuits carry serious safety risks, our technicians handle all testing and repairs with professional-grade tools.'
             ],
             [
                 'q' => 'Are parts and labour covered under warranty in Barrie?',
@@ -792,28 +792,44 @@ return [
     ],
     'ajax-appliance-repair' => [
         'slug' => 'ajax-appliance-repair',
-        'date_modified' => '2026-11-26',
+        'date_modified' => '2026-12-20',
         'city_name' => 'Ajax',
         'region' => 'Durham Region',
-        'meta_title' => 'Appliance Repair Ajax | Same-Day Service & Local Technicians',
-        'meta_description' => 'Fast appliance repair in Ajax & Durham Region. Same-day repairs for refrigerators, washers, dryers, and stoves with upfront pricing. Call 905-717-8905!',
-        'keywords' => 'appliance repair ajax, ajax appliance technician, fridge repair ajax',
-        'h1_title' => 'Fast & Reliable Appliance Repair Services in Ajax',
+        'meta_title' => 'Appliance Repair Ajax | Fridge, Washer, Dryer & Dishwasher',
+        'meta_description' => 'Same-day appliance repair in Ajax & Durham Region. Certified techs fix fridges, washers, dryers & dishwashers—fee waived w/ repair. Call 905-717-8905.',
+        'keywords' => 'appliance repair ajax, ajax appliance repair, fridge repair ajax, washing machine repair ajax, dryer repair ajax, dishwasher repair ajax, electric stove repair ajax',
+        'h1_title' => 'Same-Day Appliance Repair in Ajax — Fridge, Washer & Dishwasher',
         'cta_text' => 'Book Ajax Service',
         'badge_text' => 'SAME-DAY AJAX SERVICE',
         'card_desc' => 'Local appliance service for Ajax homeowners when a refrigerator, washer, dryer or other major appliance needs attention.',
-        'intro_text' => 'Need quick appliance repair in Ajax? Appliance Repair Knights provides same-day residential repairs across Ajax and Durham Region. We service South Ajax, Central Ajax, Pickering Village, and surrounding neighbourhoods with reliable workmanship, warranty coverage, and fair pricing.',
+        'intro_text' => 'Need fast appliance repair in Ajax? Appliance Repair Knights dispatches certified local technicians across South Ajax, Central Ajax, Pickering Village, and Audley—fixing refrigerators, dishwashers, washers, electric dryers, and electric or induction stoves with upfront written quotes and the diagnostic fee waived when you proceed.',
         'postal_codes' => ['L1S', 'L1T', 'L1Z'],
         'neighborhoods' => ['South Ajax', 'Central Ajax', 'Pickering Village', 'Audley', 'Discovery Bay', 'Deer Park', 'Midtown Ajax'],
         'geo' => ['latitude' => 43.8509, 'longitude' => -79.0204],
         'faqs' => [
             [
                 'q' => 'Do you service all neighbourhoods in Ajax?',
-                'a' => 'Yes, our technicians cover all areas of Ajax including South Ajax by the lake, Central Ajax, and north of the 401 up to Taunton.'
+                'a' => 'Yes. Our mobile technicians cover all Ajax neighbourhoods including South Ajax, Central Ajax, Pickering Village, Audley, Discovery Bay, and north of Highway 401 up to Taunton Road.'
             ],
             [
                 'q' => 'How much does an appliance repair service call cost in Ajax?',
-                'a' => 'Our diagnostic service call fee is completely waived off when you proceed with the repair. You only pay for technician labour and required replacement parts.'
+                'a' => 'Our diagnostic service call fee is completely waived when you proceed with the repair. You receive a transparent, upfront written quote before any repair begins, backed by our comprehensive written warranty on parts and labour.'
+            ],
+            [
+                'q' => 'Can you fix a fridge not cooling or a leaking dishwasher in Ajax?',
+                'a' => 'Yes. Cooling failures, frost buildup, blocked defrost drains, and leaking dishwashers are among our most frequent Ajax service calls. Our vans carry genuine quality replacement parts—such as start relays, evaporator fans, inlet valves, and door gaskets—to complete most repairs on-site.'
+            ],
+            [
+                'q' => 'Do you repair washing machines and electric dryers in Ajax?',
+                'a' => 'Yes. We diagnose front-load and top-load washers that refuse to drain or spin, along with electric and heat-pump dryers blowing cold air or taking too long to dry. Note: we do not repair gas dryers or gas cooking appliances.'
+            ],
+            [
+                'q' => 'Which appliance brands do you repair in Ajax?',
+                'a' => 'We service all major brands across Ajax including Samsung, LG, Whirlpool, Bosch, GE, KitchenAid, Maytag, Frigidaire, Kenmore, and Miele using manufacturer-approved quality replacement parts.'
+            ],
+            [
+                'q' => 'Do Ajax appliance repairs include a warranty?',
+                'a' => 'Yes. Every completed repair in Ajax comes with a comprehensive written warranty covering genuine quality replacement parts and technician labour.'
             ]
         ]
     ]

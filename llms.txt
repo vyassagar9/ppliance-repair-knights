@@ -1,6 +1,6 @@
 # Appliance Repair Knights Ltd.
 
-> Licensed & insured home appliance diagnostics and repair specialists serving Toronto and the Greater Toronto Area (GTA), Ontario, Canada. Powered by highly skilled, factory-trained technicians delivering prompt same-day dispatch, affordable rates with waived diagnostic fees upon repair, and comprehensive written warranty coverage on parts and labour.
+> Licensed & insured home appliance diagnostics and repair specialists serving the Greater Toronto Area (GTA), Ontario, Canada. Powered by highly skilled, factory-trained technicians delivering prompt same-day dispatch, affordable rates with waived diagnostic fees upon repair, and comprehensive written warranty coverage on parts and labour.
 
 ## Business & Contact Information
 - **Company Name:** Appliance Repair Knights Ltd.
@@ -30,38 +30,57 @@
 
 ## Core Appliance Repair Services
 
-- [All Appliance Repair Services Directory](https://www.appliancerepairknights.com/services): Master directory and certified service portfolio covering all 7 residential and commercial appliance categories across Toronto & the GTA.
+- [All Appliance Repair Services Directory](https://www.appliancerepairknights.com/services): Master directory and certified service portfolio covering all 7 residential and commercial appliance categories across the Greater Toronto Area.
 - [Refrigerator & Freezer Repair](https://www.appliancerepairknights.com/services/fridge-repair): Diagnostics and repair for cooling failures, compressor faults, start relays, frost build-up, defrost timer issues, condenser coils, evaporator fan motors, water dispenser leaks, and dual-zone temperature regulation.
 - [Washing Machine Repair](https://www.appliancerepairknights.com/services/washer-repair): Repairs for front-load and top-load washers failing to drain, spin, agitate, or fill. Expert drain pump cleanouts, impeller replacements, door boot gaskets, lid lock switches, drive belts, and drum bearings.
-- [Coffee Machine Repair & Maintenance](https://www.appliancerepairknights.com/services/coffee-machine-repair): On-site diagnostic repair, descaling, pump/boiler service, and preventative maintenance for residential luxury built-in coffee makers and commercial office espresso systems across Toronto & GTA.
+- [Coffee Machine Repair & Maintenance](https://www.appliancerepairknights.com/services/coffee-machine-repair): On-site diagnostic repair, descaling, pump/boiler service, and preventative maintenance for residential luxury built-in coffee makers and commercial office espresso systems across the Greater Toronto Area.
 - [Dishwasher Repair](https://www.appliancerepairknights.com/services/dishwasher-repair): Service for dishwashers not cleaning, standing water in the bottom, drainage errors, spray arm blockages, circulation pumps, water inlet valves, door latch sensors, and float switches.
-- [Dryer Repair (Gas & Electric)](https://www.appliancerepairknights.com/services/dryer-repair): Troubleshooting for dryers running with no heat, prolonged cycle times, squeaking drums, blown thermal fuses, heating elements, high-limit thermostats, igniters, and motor pulleys.
-- [Stove, Oven & Range Repair](https://www.appliancerepairknights.com/services/stove-repair): Diagnostics for gas burners failing to ignite, electric bake and broil elements not glowing, oven temperature calibration faults, infinite surface switches, and electronic control boards.
+- [Dryer Repair (Electric & Heat-Pump)](https://www.appliancerepairknights.com/services/dryer-repair): Troubleshooting for electric, condenser, and heat-pump dryers running with no heat, prolonged cycle times, squeaking drums, blown thermal fuses, heating elements, high-limit thermostats, and motor pulleys.
+- [Electric Stove, Oven & Range Repair](https://www.appliancerepairknights.com/services/stove-repair): Diagnostics for electric bake and broil elements not glowing, coil and glass-top burner failures, induction cooktops, oven temperature calibration faults, infinite surface switches, and electronic control boards. (Gas cooking and gas dryer repairs are not offered.)
 - [Microwave Repair](https://www.appliancerepairknights.com/services/microwave-repair): Built-in and over-the-range microwave repairs for turntable motor failures, faulty door interlock microswitches, high-voltage diodes, and control board error codes.
 
 ---
 
-## Service Areas & Municipalities (Toronto & GTA)
+## Service Areas & Municipalities (GTA & Surrounding Areas)
 
 All service locations feature licensed, locally dispatched field technicians equipped with genuine factory-grade truck stock for prompt diagnostics and repair:
 
 - [All Service Locations Directory](https://www.appliancerepairknights.com/locations): Comprehensive directory of covered cities and municipalities across Southern Ontario.
 - [Toronto Appliance Repair](https://www.appliancerepairknights.com/locations/toronto-appliance-repair): Complete coverage across Downtown Toronto, North York, Scarborough, Etobicoke, East York, High Park, and Midtown.
-- [Refrigerator Repair in Toronto](https://www.appliancerepairknights.com/locations/toronto/refrigerator-repair): Dedicated location-service diagnostics and same-day repairs for cooling failures, compressors, and ice makers in Toronto & GTA.
+- [Refrigerator Repair in Toronto](https://www.appliancerepairknights.com/locations/toronto/refrigerator-repair): Dedicated location-service diagnostics and same-day repairs for cooling failures, compressors, and ice makers in Toronto.
+- [Coffee & Espresso Machine Repair in Toronto](https://www.appliancerepairknights.com/locations/toronto/coffee-machine-repair): Independent on-site home, condo, and commercial office coffee and espresso repair in Toronto (Breville, Jura, Gaggia, De'Longhi, Bunn, Saeco Pro, Miele, Nespresso).
 - [Mississauga Appliance Repair](https://www.appliancerepairknights.com/locations/mississauga-appliance-repair): Fast local service across Square One, Port Credit, Streetsville, Meadowvale, Erin Mills, and Cooksville.
 - [Brampton Appliance Repair](https://www.appliancerepairknights.com/locations/brampton-appliance-repair): Local appliance repair for Bramalea, Mount Pleasant, Castlemore, Downtown Brampton, and Heart Lake.
 - [Vaughan Appliance Repair](https://www.appliancerepairknights.com/locations/vaughan-appliance-repair): Service in Woodbridge, Maple, Thornhill, Kleinburg, and Concord.
+- [Washing Machine Repair in Vaughan](https://www.appliancerepairknights.com/locations/vaughan/washing-machine-repair): Dedicated same-day diagnostics and repairs for front-load, top-load, and stacked condo washers across Woodbridge, Maple, Thornhill, and Kleinburg.
 - [Markham Appliance Repair](https://www.appliancerepairknights.com/locations/markham-appliance-repair): Technicians servicing Unionville, Milliken, Cornell, Angus Glen, and Thornhill Markham.
 - [Oakville Appliance Repair](https://www.appliancerepairknights.com/locations/oakville-appliance-repair): Covering Bronte, Glen Abbey, River Oaks, West Oak Trails, and Old Oakville.
 - [Scarborough Appliance Repair](https://www.appliancerepairknights.com/locations/scarborough-appliance-repair): Servicing Agincourt, Guildwood, Malvern, Rouge, and Cliffside.
+- [Richmond Hill Appliance Repair](https://www.appliancerepairknights.com/locations/richmond-hill-appliance-repair): Mobile dispatch across Oak Ridges, Bayview Hill, Langstaff, and Elgin Mills.
+- [Burlington Appliance Repair](https://www.appliancerepairknights.com/locations/burlington-appliance-repair): Local service in Aldershot, Alton Village, Millcroft, and Downtown Burlington.
+- [Hamilton Appliance Repair](https://www.appliancerepairknights.com/locations/hamilton-appliance-repair): Diagnostics and repairs across Hamilton Mountain, Ancaster, Dundas, and Stoney Creek.
+- [Kitchener Appliance Repair](https://www.appliancerepairknights.com/locations/kitchener-appliance-repair): Service across Doon, Forest Heights, Stanley Park, and Downtown Kitchener.
+- [Waterloo Appliance Repair](https://www.appliancerepairknights.com/locations/waterloo-appliance-repair): Fast repairs across Uptown Waterloo, Beechwood, Laurelwood, and Eastbridge.
+- [Cambridge Appliance Repair](https://www.appliancerepairknights.com/locations/cambridge-appliance-repair): Local technicians serving Galt, Preston, Hespeler, and surrounding communities.
+- [Guelph Appliance Repair](https://www.appliancerepairknights.com/locations/guelph-appliance-repair): Same-day service availability across South End, Kortright, Exhibition Park, and Downtown Guelph.
+- [Pickering Appliance Repair](https://www.appliancerepairknights.com/locations/pickering-appliance-repair): Serving Bay Ridges, Amberlea, Liverpool, and Seaton across Durham Region.
 - [Caledon Appliance Repair](https://www.appliancerepairknights.com/locations/caledon-appliance-repair): Serving Bolton, Caledon East, Cheltenham, and surrounding communities.
+- [Oshawa Appliance Repair](https://www.appliancerepairknights.com/locations/oshawa-appliance-repair): Local technicians covering North Oshawa, Taunton, Lakeview, and Central Oshawa.
+- [Milton Appliance Repair](https://www.appliancerepairknights.com/locations/milton-appliance-repair): Fast dispatch across Hawthorne Village, Dempsey, Timberlea, and Bronte Meadows.
+- [Barrie Appliance Repair](https://www.appliancerepairknights.com/locations/barrie-appliance-repair): Reliable service across South Barrie, Holly, Ardagh Bluffs, and Painswick.
+- [Ajax Appliance Repair](https://www.appliancerepairknights.com/locations/ajax-appliance-repair): Prompt mobile repair across Pickering Beach, Westney Heights, and Central Ajax.
 
 ---
 
 ## Supported Appliance Brands
 
-- [Brands Directory](https://www.appliancerepairknights.com/brands): Comprehensive directory of certified appliance manufacturers serviced across Toronto & GTA.
-- [Samsung Appliance Repair Guide](https://www.appliancerepairknights.com/brands/samsung-appliance-repair): Dedicated diagnostics and same-day repairs for Samsung French-door refrigerators, ice makers, VRT washers (5E/UB error codes), dryers, and ranges across Toronto & GTA.
+- [Brands Directory](https://www.appliancerepairknights.com/brands): Comprehensive directory of certified appliance manufacturers serviced across the Greater Toronto Area.
+- [Samsung Appliance Repair Guide](https://www.appliancerepairknights.com/brands/samsung-appliance-repair): Dedicated diagnostics and same-day repairs for Samsung French-door refrigerators, ice makers, VRT washers (5E/UB error codes), dryers, and ranges across the Greater Toronto Area.
+- [LG Appliance Repair Guide](https://www.appliancerepairknights.com/brands/lg-appliance-repair): Certified diagnostics and repairs for LG Linear Compressor refrigerators, Direct Drive washers, dryers, dishwashers, and ranges across the Greater Toronto Area.
+- [Bosch Appliance Repair Guide](https://www.appliancerepairknights.com/brands/bosch-appliance-repair): Specialized service for Bosch 300/500/800 Series dishwashers (E15/E24 error codes), refrigerators, laundry units, and wall ovens across the Greater Toronto Area.
+- [Whirlpool Appliance Repair Guide](https://www.appliancerepairknights.com/brands/whirlpool-appliance-repair): Same-day repairs for Whirlpool Cabrio and Duet washers, French-door refrigerators, dryers, dishwashers, and AccuBake ranges across the Greater Toronto Area.
+- [GE Appliance Repair Guide](https://www.appliancerepairknights.com/brands/ge-appliance-repair): Expert diagnostics for GE Profile, GE Cafe, and GE Monogram refrigerators, washers, dryers, dishwashers, and ovens across the Greater Toronto Area.
+- [KitchenAid Appliance Repair Guide](https://www.appliancerepairknights.com/brands/kitchenaid-appliance-repair): Professional repairs for KitchenAid Architect Series dishwashers, Preserva refrigerators, Even-Heat ranges, and cooktops across the Greater Toronto Area.
 
 Appliance Repair Knights technicians carry diagnostic tools and manufacturer-approved quality replacement parts for all major North American, European, and Asian appliance manufacturers:
 - **Mainstream Household Brands:** Whirlpool, Samsung, LG, GE (General Electric), Frigidaire, Maytag, KitchenAid, Kenmore, Amana, Electrolux, Haier, Inglis, Hotpoint.
@@ -77,8 +96,9 @@ Appliance Repair Knights technicians carry diagnostic tools and manufacturer-app
 - [Appliance Repair Tips & Safety Guide](https://www.appliancerepairknights.com/blog/appliance-repair-tips): Essential electrical safety precautions, basic breaker and supply checks, and distinguishing between simple maintenance and licensed technician diagnosis.
 - [Repair or Replace? The Real Math on a 7–10 Year Old Appliance](https://www.appliancerepairknights.com/blog/repair-or-replace-7-10-year-old-appliance): Practical decision framework applying the 50% rule, real costs of replacement vs. targeted component repairs, component longevity breakdown, and our waived diagnostic fee policy.
 - [Dryer Burning Smell? Stop Using It & Call a Repair Pro](https://www.appliancerepairknights.com/blog/dryer-burning-smell-causes): Safety-first guide explaining common causes of burning odours in clothes dryers—lint buildup near heating elements, worn drum rollers or belts, and seized blower motors—and why immediate shutdown prevents fire hazards.
-- [Preparing Your Kitchen Appliances for Winter & Holiday Hosting in the GTA](https://www.appliancerepairknights.com/blog/preparing-kitchen-appliances-winter-holiday-hosting-gta): Seasonal pre-hosting checklist for Toronto and GTA homes covering oven bake tests, garage refrigerator cold-weather thresholds, dishwasher filter checks, and clearing snow or ice from exterior dryer vents.
+- [Preparing Your Kitchen Appliances for Winter & Holiday Hosting in the GTA](https://www.appliancerepairknights.com/blog/preparing-kitchen-appliances-winter-holiday-hosting-gta): Seasonal pre-hosting checklist for Greater Toronto Area homes covering oven bake tests, garage refrigerator cold-weather thresholds, dishwasher filter checks, and clearing snow or ice from exterior dryer vents.
 - [Dishwasher Leaking Water Onto Your Kitchen Floor? Why It Happens & What to Do](https://www.appliancerepairknights.com/blog/dishwasher-leaking-water-kitchen-floor): Safety-first diagnostic guide explaining why dishwashers leak onto kitchen floors—worn door gaskets, circulation pump seals, inlet valves, float switches, and Bosch E15 leaks—plus immediate flood-prevention steps.
+- [Oven Not Heating or Stove Burner Not Working? Causes, Safety Risks & Fixes](https://www.appliancerepairknights.com/blog/oven-not-heating-stove-burner-not-working): Zero-DIY safety guide for electric, glass-top, coil, and induction ovens and stoves covering bake elements, RTD temperature sensors, thermal fuses, infinite switches, convection fans, common error codes (Whirlpool F1E0, GE F2/F3, Samsung C-20, LG F-9, Bosch E011), and 240V hazard warnings (directs gas range repairs to TSSA-certified gas technicians).
 - [Knowledge Base & Blog Index](https://www.appliancerepairknights.com/blog): Complete library of troubleshooting articles, diagnostic guides, and maintenance resources.
 
 ---
