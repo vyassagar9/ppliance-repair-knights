@@ -29,7 +29,7 @@ $custom_head_schema = <<<HTML
         "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
         "@id": "https://www.appliancerepairknights.com/#organization",
         "name": "Appliance Repair Knights Ltd.",
-        "image": "https://www.appliancerepairknights.com/img/washing-machine-repair-service.webp",
+        "image": "https://www.appliancerepairknights.com/img/washing-machine-repair-in-progress.webp",
         "url": "https://www.appliancerepairknights.com/",
         "telephone": "905-717-8905",
         "email": "info@appliancerepairknights.com",
@@ -409,14 +409,14 @@ require_once __DIR__ . '/../../head.php';
 
           <div class="lg:col-span-6">
             <div class="relative rounded-2xl overflow-hidden border border-bordercolor shadow-lg bg-slate-100">
-              <img src="../../img/washing-machine-repair-service.webp"
+              <img src="../../img/washing-machine-repair-in-progress.webp"
                    alt="Certified Technician Repairing a Front-Load Washing Machine in Vaughan"
                    title="Vaughan Washing Machine Repair & Diagnostic Service"
-                   width="1536"
-                   height="1024"
+                   width="1299"
+                   height="1211"
                    loading="lazy"
                    decoding="async"
-                   class="w-full h-auto object-cover max-h-[420px]">
+                   class="w-full h-auto object-cover object-top max-h-[420px]">
               <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-xs p-3 rounded-xl border border-slate-200/80 text-xs text-slate-700 flex items-center justify-between">
                 <span class="font-bold text-primary">Certified Field Technicians</span>
                 <span class="text-emerald-700 font-semibold flex items-center gap-1">
