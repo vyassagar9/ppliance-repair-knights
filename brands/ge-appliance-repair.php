@@ -704,7 +704,7 @@ include __DIR__ . '/../head.php';
               <span id="ge-faq-icon-3" class="text-brandOrange font-black text-lg sm:text-xl flex-shrink-0 ml-3">+</span>
             </button>
             <div id="ge-faq-3" class="hidden px-4 pb-4 pt-2.5 text-[14px] sm:text-[15px] text-slate-700 leading-relaxed border-t border-slate-200/60">
-              When a GE electric range or wall oven lights up inside but fails to reach baking temperature, a burned-out bake element, drifted RTD temperature sensor, tripped thermal fuse, or failing control board relay is usually responsible. Our certified technicians test high-voltage heating circuits safely and install genuine quality replacement parts to restore accurate preheating. (Note: for GE gas ovens, please contact a TSSA-certified gas technician.)
+              When a GE electric range or wall oven lights up inside but fails to reach baking temperature, a burned-out bake element, drifted RTD temperature sensor, tripped thermal fuse, or failing control board relay is usually responsible. Our certified technicians test high-voltage heating circuits safely and install genuine quality replacement parts to restore accurate preheating.
             </div>
           </div>
 

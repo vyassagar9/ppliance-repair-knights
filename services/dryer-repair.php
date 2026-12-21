@@ -148,10 +148,10 @@ $custom_head_schema = <<<HTML
       },
       {
         "@type": "Question",
-        "name": "Do you repair gas dryers as well as electric dryers?",
+        "name": "Which types of dryers do you repair across the GTA?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We currently specialize in electric vented, condenser, stacked, and heat-pump dryers across the Greater Toronto Area. We do not perform gas dryer or gas line repairs—in Ontario, please contact a TSSA-certified gas technician for gas appliances. If you ever smell gas, leave the building immediately and call 911 or Enbridge Gas."
+          "text": "Our certified technicians diagnose and repair electric vented, condenser, stacked, and heat-pump dryers across Toronto and the Greater Toronto Area, using genuine quality replacement parts."
         }
       }
     ]
@@ -441,11 +441,11 @@ include __DIR__ . '/../head.php';
           <!-- FAQ 6 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. Do you repair gas dryers as well as electric dryers?</span>
+              <span>Q. Which types of dryers do you repair across the GTA?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              We currently specialize in electric vented, condenser, stacked, and heat-pump dryers across the Greater Toronto Area. We do not perform gas dryer or gas line repairs—in Ontario, please contact a TSSA-certified gas technician for gas appliances. If you ever smell gas, leave the building immediately and call 911 or Enbridge Gas.
+              Our certified technicians diagnose and repair electric vented, condenser, stacked, and heat-pump dryers across Toronto and the Greater Toronto Area, using genuine quality replacement parts.
             </div>
           </div>
         </div>

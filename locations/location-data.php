@@ -614,7 +614,7 @@ return [
             ],
             [
                 'q' => 'What appliances do you repair in Caledon?',
-                'a' => 'Our Caledon technicians repair refrigerators, freezers, washing machines, electric dryers, dishwashers, electric ovens, glass-top stoves, and induction cooktops. (We do not repair gas ovens, gas stoves, or gas dryers.)'
+                'a' => 'Our Caledon technicians repair refrigerators, freezers, washing machines, electric dryers, dishwashers, electric ovens, glass-top stoves, and induction cooktops.'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Caledon?',
@@ -821,7 +821,7 @@ return [
             ],
             [
                 'q' => 'Do you repair washing machines and electric dryers in Ajax?',
-                'a' => 'Yes. We diagnose front-load and top-load washers that refuse to drain or spin, along with electric and heat-pump dryers blowing cold air or taking too long to dry. Note: we do not repair gas dryers or gas cooking appliances.'
+                'a' => 'Yes. We diagnose front-load and top-load washers that refuse to drain or spin, along with electric and heat-pump dryers blowing cold air or taking too long to dry.'
             ],
             [
                 'q' => 'Which appliance brands do you repair in Ajax?',

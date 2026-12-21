@@ -2068,7 +2068,7 @@ HTML
     'featured_image' => 'img/technician-repairing-a-modern-oven.webp',
     'featured_image_alt' => 'Certified technician testing a modern built-in oven and stove range in a Southern Ontario kitchen',
     'featured_image_title' => 'Oven & Stove Diagnostics Across the Greater Toronto Area',
-    'summary' => "Nothing disrupts dinner faster than an oven not heating or a stove burner that refuses to turn on. Here is what causes electric, glass-top, and induction cooking failures, when a gas issue requires a TSSA-certified technician, and how our certified team restores safe cooking fast.",
+    'summary' => "Nothing disrupts dinner faster than an oven not heating or a stove burner that refuses to turn on. Here is what causes electric, glass-top, and induction cooking failures and how our certified team restores safe cooking fast.",
     'quick_answer' => "When an electric oven stops heating or a stove burner fails, the most common causes are a burned-out bake element, a tripped thermal fuse, a faulty temperature sensor, or a worn infinite switch. Because ranges run on 240V power, stop using a malfunctioning unit and call 905-717-8905 for safe on-site diagnostics.",
     'faqs' => [
       [
@@ -2076,8 +2076,8 @@ HTML
         'a' => 'When the oven light and clock work but heat stays off, a burned-out bake element, tripped thermal fuse, or failed control board relay is usually to blame. Because the interior light uses 120V power while heating needs 240V power, one tripped leg on a double-pole breaker can also stop heating.'
       ],
       [
-        'q' => 'What should I do if my gas oven smells like gas or will not ignite?',
-        'a' => 'If you smell rotten eggs or sulfur, leave the building immediately without touching light switches or phones inside. Call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario) from a safe distance. For gas appliance repairs, always hire a TSSA-certified gas technician.'
+        'q' => 'What should I do if I smell gas near my oven?',
+        'a' => 'If you smell rotten eggs or sulfur, leave the building immediately without touching light switches or phones inside. Call 911 and your local gas emergency line from a safe distance.'
       ],
       [
         'q' => 'Why is one stove burner not working while the others heat normally?',
@@ -2092,8 +2092,8 @@ HTML
         'a' => 'We strongly advise against opening oven panels or servicing burner wiring yourself. Electric ranges carry lethal 240V current that can cause severe shock or hidden arcing. Our licensed technicians test and replace failed components safely using genuine quality parts.'
       ],
       [
-        'q' => 'Do you repair gas ovens and gas stoves?',
-        'a' => 'Right now we specialize strictly in electric, glass-top, coil, built-in wall, and induction ovens, stoves, and cooktops across the Greater Toronto Area, Hamilton, Guelph, Kitchener-Waterloo, Milton, Vaughan, Pickering, Oshawa, and Barrie. We do not perform gas oven or gas line repairs—please contact a TSSA-certified gas technician for gas appliances.'
+        'q' => 'Which areas do you cover for oven and stove repair?',
+        'a' => 'Our certified technicians serve homes across the Greater Toronto Area, Hamilton, Guelph, Kitchener-Waterloo, Milton, Vaughan, Pickering, Oshawa, and Barrie for electric, glass-top, coil, built-in wall, and induction ovens, stoves, and cooktops.'
       ],
       [
         'q' => 'How does pricing and warranty work for electric oven and stove repair?',
@@ -2111,23 +2111,6 @@ HTML
 
     <p>
       An <strong>oven not heating</strong> is one of the most urgent kitchen breakdowns we see across the Greater Toronto Area, Hamilton, Guelph, and Kitchener-Waterloo. In addition, cooking appliances combine extreme heat with high-voltage 240V power. Knowing the real cause helps you stay safe and book the right <a href="../services/stove-repair" class="text-brandBlue font-semibold hover:underline">electric stove and oven repair service</a> right away.
-    </p>
-  </div>
-
-  <!-- Immediate Safety Box -->
-  <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-5 sm:p-6 space-y-3">
-    <h3 class="text-lg font-heading font-bold text-amber-950 flex items-center gap-2">
-      <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
-      <span>Safety Check First: What to Do Before Calling</span>
-    </h3>
-    <ul class="space-y-2 text-sm sm:text-base text-slate-700">
-      <li><strong>Turn every knob off immediately:</strong> Leave controls in the off position so a stuck switch or relay cannot heat unexpectedly.</li>
-      <li><strong>If you own a gas range and smell an odour:</strong> Leave your home immediately without flipping light switches or using phones indoors. Call 911 and <a href="https://www.enbridgegas.com/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-semibold hover:underline">Enbridge Gas</a> (1-866-763-5427 in Ontario) from a safe distance.</li>
-      <li><strong>Check your breaker panel safely:</strong> On electric stoves, a partially tripped 240V double-pole breaker lets the clock turn on while starving the bake element. If it trips again, stop resetting it and call a licensed technician.</li>
-      <li><strong>Let the appliance cool completely:</strong> Never inspect, tilt, or reach behind a hot oven or glass cooktop.</li>
-    </ul>
-    <p class="text-xs sm:text-sm text-amber-950 bg-amber-100/70 rounded-xl px-4 py-2.5 font-medium">
-      <strong>Service Scope Note:</strong> Appliance Repair Knights currently repairs <strong>electric, coil, glass-top, built-in wall, and induction</strong> ovens and stoves. We do <em>not</em> service gas ovens or gas lines—in Ontario, always use a <a href="https://www.tssa.org/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-bold hover:underline">TSSA-certified gas technician</a> for gas appliances.
     </p>
   </div>
 
@@ -2178,9 +2161,6 @@ HTML
       </div>
     </div>
 
-    <p class="text-sm text-slate-600 bg-slate-50 border border-slate-200/80 rounded-xl p-4">
-      <strong>Have a gas oven instead?</strong> A weak glow-bar igniter or faulty gas safety valve often causes gas ovens to warm slowly or release an odour. Because Ontario law requires licensed fuel certification for gas work, always book a <a href="https://www.tssa.org/" target="_blank" rel="noopener noreferrer" class="text-brandBlue font-semibold hover:underline">TSSA-certified gas technician</a> rather than attempting any repair yourself.
-    </p>
   </section>
 
   <!-- Section 2: Stove Burner Issues -->

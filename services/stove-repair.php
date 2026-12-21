@@ -124,18 +124,10 @@ $custom_head_schema = <<<HTML
       },
       {
         "@type": "Question",
-        "name": "Do you repair gas stoves, ranges, or ovens?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. We currently specialize exclusively in electric, coil, smooth-top glass, built-in wall, and induction ovens, stoves, and cooktops. In Ontario, repairs on gas ovens, gas ranges, or gas lines must be completed by a TSSA-certified gas technician."
-        }
-      },
-      {
-        "@type": "Question",
         "name": "Is it safe to use my stove if a burner stops working or I smell gas?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Stop using the stove immediately. If you own a gas range and smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario). For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis."
+          "text": "Stop using the stove immediately. If you smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and your local gas emergency line. For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis."
         }
       },
       {
@@ -251,7 +243,7 @@ include __DIR__ . '/../head.php';
         <div class="space-y-4">
           <h2 class="text-2xl font-heading font-bold text-primary">Electric &amp; Induction Cooking Appliance Diagnostics</h2>
           <p class="text-slate-600 leading-relaxed text-sm md:text-base">
-            Electric ranges, wall ovens, and glass cooktops draw high 240V electrical currents. A failing bake element, worn infinite switch, or shorted electronic control panel calls for professional diagnostic testing. Our certified local technicians carry genuine quality elements, temperature sensors, and switches directly on the dispatch van. Note: we do not service gas ovens or gas lines—for gas cooking appliances in Ontario, please contact a TSSA-certified gas technician.
+            Electric ranges, wall ovens, and glass cooktops draw high 240V electrical currents. A failing bake element, worn infinite switch, or shorted electronic control panel calls for professional diagnostic testing. Our certified local technicians carry genuine quality elements, temperature sensors, and switches directly on the dispatch van.
           </p>
         </div>
 
@@ -408,22 +400,11 @@ include __DIR__ . '/../head.php';
           <!-- FAQ 3 -->
           <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
             <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
-              <span>Q. Do you repair gas stoves, ranges, or ovens?</span>
-              <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-            </button>
-            <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              No. We currently specialize exclusively in electric, coil, smooth-top glass, built-in wall, and induction ovens, stoves, and cooktops. In Ontario, repairs on gas ovens, gas ranges, or gas lines must be completed by a TSSA-certified gas technician.
-            </div>
-          </div>
-
-          <!-- FAQ 4 -->
-          <div class="bg-white border border-bordercolor rounded-xl overflow-hidden shadow-sm">
-            <button class="w-full px-6 py-5 text-left font-semibold text-primary flex justify-between items-center hover:text-accent focus:outline-none transition-colors" onclick="toggleFaq(this)">
               <span>Q. Is it safe to use my stove if a burner stops working or I smell gas?</span>
               <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
             </button>
             <div class="hidden px-6 pb-5 text-xs md:text-sm text-slate-600 leading-relaxed">
-              Stop using the stove immediately. If you own a gas range and smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and Enbridge Gas emergency support (1-866-763-5427 in Ontario). For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis.
+              Stop using the stove immediately. If you smell a rotten-egg odour, leave your home right away without flipping light switches, then call 911 and your local gas emergency line. For electric or induction burner faults, turn off the knob and call our certified technicians for safe diagnosis.
             </div>
           </div>
 
