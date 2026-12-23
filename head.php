@@ -124,6 +124,22 @@ $robots_meta = isset($robots_meta) ? $robots_meta : 'index, follow, max-image-pr
     "logo": "https://www.appliancerepairknights.com/img/logo.webp",
     "image": "https://www.appliancerepairknights.com/img/appliance-repair-banner.webp",
     "telephone": "905-717-8905",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-905-717-8905",
+        "contactType": "customer service",
+        "areaServed": "CA",
+        "availableLanguage": "English"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-437-422-8905",
+        "contactType": "customer service",
+        "areaServed": "CA",
+        "availableLanguage": "English"
+      }
+    ],
     "email": "info@appliancerepairknights.com",
     "priceRange": "$$",
     "currenciesAccepted": "CAD",

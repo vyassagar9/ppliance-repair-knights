@@ -3,13 +3,51 @@
 $base_url = isset($base_url) ? $base_url : '';
 ?>
   <!-- FOOTER -->
+  <style>
+    @media (max-width: 1023px) {
+      .footer-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        column-gap: 1.5rem !important;
+        row-gap: 2rem !important;
+      }
+      .footer-brand { grid-column: 1 / -1 !important; order: 1 !important; }
+      .footer-quick { grid-column: span 1 !important; order: 2 !important; }
+      .footer-areas { grid-column: span 1 !important; order: 3 !important; }
+      .footer-services { grid-column: 1 / -1 !important; order: 4 !important; }
+      .footer-services-list {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        column-gap: 1rem !important;
+        row-gap: 0.5rem !important;
+      }
+      .footer-contact { grid-column: 1 / -1 !important; order: 5 !important; }
+    }
+    @media (min-width: 1024px) {
+      .footer-grid {
+        display: grid !important;
+        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        gap: 2rem !important;
+      }
+      .footer-brand { grid-column: span 1 !important; order: 1 !important; }
+      .footer-quick { grid-column: span 1 !important; order: 2 !important; }
+      .footer-services { grid-column: span 1 !important; order: 3 !important; }
+      .footer-services-list {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+      }
+      .footer-areas { grid-column: span 1 !important; order: 4 !important; }
+      .footer-contact { grid-column: span 1 !important; order: 5 !important; }
+    }
+  </style>
   <footer class="mt-auto bg-brandNavy text-slate-300 py-12 border-t border-slate-800 text-xs">
     <div class="max-w-7xl mx-auto px-4">
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-10">
+      <div class="footer-grid mb-10">
 
         <!-- Col 1: Brand & Social -->
-        <div class="lg:col-span-1 space-y-4">
+        <div class="footer-brand space-y-4">
           <img src="<?php echo $base_url; ?>img/Appliance_Repair_Knights_Logo-white.avif" alt="Appliance Repair Knights Logo" width="723" height="345" loading="lazy" decoding="async" class="h-14 w-auto object-contain">
           <p class="text-slate-400 leading-relaxed">
             Fast, reliable and professional appliance repair services across the GTA &amp; Southern Ontario.
@@ -68,7 +106,7 @@ $base_url = isset($base_url) ? $base_url : '';
         </div>
 
         <!-- Col 2: Quick Links -->
-        <div>
+        <div class="footer-quick">
           <h4 class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-3">QUICK LINKS</h4>
           <ul class="space-y-2 text-slate-400">
             <li><a href="<?php echo $base_url ? $base_url : './'; ?>" class="hover:text-white transition-colors">Home</a></li>
@@ -82,9 +120,9 @@ $base_url = isset($base_url) ? $base_url : '';
         </div>
 
         <!-- Col 3: Services -->
-        <div>
+        <div class="footer-services">
           <h4 class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-3">SERVICES</h4>
-          <ul class="space-y-2 text-slate-400">
+          <ul class="footer-services-list text-slate-400">
             <li><a href="<?php echo $base_url; ?>services" class="text-brandOrange font-bold hover:text-white transition-colors flex items-center gap-1"><span>All Repair Services</span> &rarr;</a></li>
             <li><a href="<?php echo $base_url; ?>services/fridge-repair" class="hover:text-white transition-colors">Refrigerator Repair</a></li>
             <li><a href="<?php echo $base_url; ?>services/washer-repair" class="hover:text-white transition-colors">Washer Repair</a></li>
@@ -103,7 +141,7 @@ $base_url = isset($base_url) ? $base_url : '';
         </div>
 
         <!-- Col 4: Service Areas -->
-        <div>
+        <div class="footer-areas">
           <h4 class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-3">SERVICE AREAS</h4>
           <ul class="space-y-1.5 text-slate-400 text-xs">
             <li><a href="<?php echo $base_url; ?>locations" class="text-brandOrange font-bold hover:text-white transition-colors flex items-center gap-1"><span>All 20+ Service Areas</span> &rarr;</a></li>
@@ -138,14 +176,17 @@ $base_url = isset($base_url) ? $base_url : '';
         </div>
 
         <!-- Col 5: Contact Info -->
-        <div>
+        <div class="footer-contact">
           <h4 class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-3">CONTACT US</h4>
           <ul class="space-y-2.5 text-slate-400">
-            <li class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
               </svg>
-              <a href="tel:9057178905" class="gtm-web-call text-white font-bold hover:text-brandOrange">905-717-8905</a>
+              <div class="space-y-0.5">
+                <a href="tel:9057178905" class="gtm-web-call text-white font-bold hover:text-brandOrange block">905-717-8905</a>
+                <a href="tel:4374228905" class="gtm-web-call text-white font-bold hover:text-brandOrange block">437-422-8905</a>
+              </div>
             </li>
             <li class="flex items-start gap-2">
               <svg class="w-4 h-4 text-brandOrange flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

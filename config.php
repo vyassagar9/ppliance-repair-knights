@@ -13,6 +13,7 @@ if (!headers_sent()) {
 if (!defined('BUSINESS_NAME')) {
     define('BUSINESS_NAME', 'Appliance Repair Knights Ltd.');
     define('BUSINESS_PHONE', '905-717-8905');
+    define('BUSINESS_PHONE_SECONDARY', '437-422-8905');
     define('BUSINESS_EMAIL', 'info@appliancerepairknights.com');
     define('BUSINESS_EMAIL_SECONDARY', 'appliancerepairknights@gmail.com');
     define('BUSINESS_URL', 'https://www.appliancerepairknights.com/');

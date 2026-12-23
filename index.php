@@ -217,23 +217,23 @@ include 'head.php';
             </div>
 
             <!-- Main Hero Action Buttons -->
-            <div class="flex flex-wrap items-center gap-3 pt-2">
+            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-3 pt-2">
               <a href="#enquiry-form"
-                class="bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-6 py-3.5 rounded-xl text-sm sm:text-base transition-all shadow-md hover:shadow-lg flex items-center gap-2 uppercase tracking-wide">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                class="bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-2.5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-[11px] sm:text-base transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-1.5 sm:gap-2 uppercase tracking-wide whitespace-nowrap">
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                     d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
                 </svg>
                 BOOK REPAIR
               </a>
               <a href="tel:9057178905"
-                class="gtm-web-call bg-brandDarkBlue hover:bg-brandNavy text-white font-extrabold px-6 py-3.5 rounded-xl text-sm sm:text-base transition-all shadow-md flex items-center gap-2 uppercase tracking-wide">
-                <svg class="w-4 h-4 text-brandOrange pointer-events-none" fill="currentColor" viewBox="0 0 20 20">
+                class="gtm-web-call bg-brandDarkBlue hover:bg-brandNavy text-white font-extrabold px-2.5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-[11px] sm:text-base transition-all shadow-md flex items-center justify-center gap-1.5 sm:gap-2 uppercase tracking-wide whitespace-nowrap">
+                <svg class="w-4 h-4 flex-shrink-0 text-brandOrange pointer-events-none" fill="currentColor" viewBox="0 0 20 20">
                   <path
                     d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
                   </path>
                 </svg>
-                Call for Fast Repair
+                <span class="sm:hidden">Call for Repair</span><span class="hidden sm:inline">Call for Fast Repair</span>
               </a>
             </div>
 
@@ -321,7 +321,7 @@ include 'head.php';
         </div>
 
         <style>
-          /* Strict Google Store Carousel Styling - 5 Boxes Layout */
+          /* Strict Google Store Carousel Styling - 6 Boxes Desktop Layout */
           .google-carousel-wrap {
             position: relative;
             width: 100%;
@@ -341,7 +341,7 @@ include 'head.php';
             display: none !important;
           }
           
-          /* Strict 5-Box Card Sizing */
+          /* Card Sizing: 6-Box Layout on Desktop */
           .google-card {
             flex: 0 0 200px !important;
             width: 200px !important;
@@ -355,54 +355,54 @@ include 'head.php';
           }
           @media (min-width: 640px) {
             .google-card {
-              flex: 0 0 215px !important;
-              width: 215px !important;
-              min-width: 215px !important;
-              max-width: 215px !important;
+              flex: 0 0 calc((100% - 48px) / 4) !important;
+              width: calc((100% - 48px) / 4) !important;
+              min-width: calc((100% - 48px) / 4) !important;
+              max-width: calc((100% - 48px) / 4) !important;
             }
           }
           @media (min-width: 1024px) {
             .google-card {
-              flex: 0 0 228px !important;
-              width: 228px !important;
-              min-width: 228px !important;
-              max-width: 228px !important;
+              flex: 0 0 calc((100% - 80px) / 6) !important;
+              width: calc((100% - 80px) / 6) !important;
+              min-width: calc((100% - 80px) / 6) !important;
+              max-width: calc((100% - 80px) / 6) !important;
             }
           }
           .google-card:hover {
             transform: translateY(-4px);
           }
           
-          /* Top Image Stage - Google Store Stage with 265px Height & 45px Padding */
+          /* Top Image Stage - Crisp White Isolated Product Box */
           .google-card-stage {
             width: 100%;
-            height: 265px;
-            border-radius: 28px;
-            background: #f8f9fa;
+            aspect-ratio: 1 / 1;
+            height: auto;
+            border-radius: 12px;
+            background: #ffffff;
             position: relative;
             overflow: hidden;
-            border: 1px solid #edf0f3;
-            padding: 45px;
+            border: 1px solid #e5e7eb;
+            padding: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
             box-sizing: border-box !important;
           }
           .google-card:hover .google-card-stage {
-            background-color: #f1f3f6;
-            border-color: #e2e8f0;
-            box-shadow: 0 10px 24px rgba(10, 46, 82, 0.08);
+            background-color: #ffffff;
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 24px rgba(10, 46, 82, 0.1);
           }
           .google-img-box {
             width: 100%;
             height: 100%;
-            border-radius: 18px;
+            border-radius: 8px;
             overflow: hidden;
             position: relative;
-            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-            background: #f8f9fa;
+            background: #ffffff;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -410,18 +410,19 @@ include 'head.php';
           .google-img-box img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            object-fit: contain;
             object-position: center;
-            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: scale(1);
+            transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
           }
           .google-card:hover .google-img-box img {
-            transform: scale(1.06);
+            transform: scale(1.05);
           }
 
           /* Floating Circular Arrows matching Google Store Reference */
           .google-floating-arrow {
             position: absolute;
-            top: 132px;
+            top: 112px;
             transform: translateY(-50%);
             width: 46px;
             height: 46px;
@@ -447,6 +448,60 @@ include 'head.php';
           .google-floating-arrow:active {
             transform: translateY(-50%) scale(0.95);
           }
+
+          /* Mobile: 2-column box grid with no horizontal scroll */
+          @media (max-width: 639px) {
+            .google-carousel-track {
+              display: grid !important;
+              grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+              gap: 12px !important;
+              overflow-x: visible !important;
+              overflow-y: visible !important;
+              padding: 6px 0 12px 0 !important;
+            }
+            .google-card {
+              flex: none !important;
+              width: 100% !important;
+              min-width: 0 !important;
+              max-width: none !important;
+              background: #ffffff;
+              border: 1px solid #e5e7eb;
+              border-radius: 12px;
+              padding: 8px;
+              box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+            }
+            .google-card:last-child:nth-child(odd) {
+              grid-column: 1 / -1 !important;
+            }
+            .google-card-stage {
+              height: auto !important;
+              aspect-ratio: 1 / 1 !important;
+              padding: 8px !important;
+              border: none !important;
+              box-shadow: none !important;
+              border-radius: 8px !important;
+            }
+            .google-card:last-child:nth-child(odd) .google-card-stage {
+              aspect-ratio: 16 / 9 !important;
+            }
+            .google-img-box {
+              border-radius: 8px !important;
+            }
+            .google-card > div:last-child {
+              padding-top: 8px !important;
+              text-align: center !important;
+            }
+            .google-card h3 {
+              font-size: 13px !important;
+              line-height: 1.3 !important;
+            }
+            .google-card h3 + div {
+              display: none !important;
+            }
+            .google-floating-arrow {
+              display: none !important;
+            }
+          }
         </style>
 
         <div class="google-carousel-wrap">
@@ -470,29 +525,29 @@ include 'head.php';
             <a href="<?php echo $base_url; ?>services/fridge-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/refrigerator-repair-service.webp" alt="Refrigerator Repair in the Greater Toronto Area" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/service-card-refrigerator.webp" alt="Refrigerator Repair in the Greater Toronto Area" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Refrigerator Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Refrigerator Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
                   <span>Explore Refrigerator</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </a>
 
-            <!-- 2. Washer -->
-            <a href="<?php echo $base_url; ?>services/washer-repair" class="google-card group">
+            <!-- 2. Stove & Oven -->
+            <a href="<?php echo $base_url; ?>services/stove-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/washing-machine-studio.webp?v=5" alt="Washing Machine Repair GTA" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/service-card-stove.webp" alt="Oven and Stove Repair GTA" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Washing Machine Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
-                  <span>Explore Washer</span>
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Stove &amp; Oven Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
+                  <span>Explore Stove &amp; Oven</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
@@ -502,29 +557,29 @@ include 'head.php';
             <a href="<?php echo $base_url; ?>services/coffee-machine-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/coffee-machine-studio.webp?v=4" alt="Coffee Machine Repair Service Toronto" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/service-card-coffee.webp" alt="Coffee Machine Repair Service Toronto" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Coffee Machine Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandOrange group-hover:text-brandOrangeHover transition-colors mt-2">
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Coffee Machine Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-brandOrange group-hover:text-brandOrangeHover transition-colors mt-1.5">
                   <span>Explore Coffee Repair</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </a>
 
-            <!-- 4. Dishwasher -->
-            <a href="<?php echo $base_url; ?>services/dishwasher-repair" class="google-card group">
+            <!-- 4. Washer -->
+            <a href="<?php echo $base_url; ?>services/washer-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/open-dishwasher-repair.webp" alt="Dishwasher Diagnostic and Repair" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/service-card-washer.webp" alt="Washing Machine Repair GTA" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Dishwasher Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
-                  <span>Explore Dishwasher</span>
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Washer Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
+                  <span>Explore Washer</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
@@ -534,29 +589,29 @@ include 'head.php';
             <a href="<?php echo $base_url; ?>services/dryer-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/service-card-dryer.webp" alt="Clothes Dryer Repair Service" width="798" height="448" loading="lazy" decoding="async" class="object-contain p-1">
+                  <img src="img/service-card-dryer.webp" alt="Clothes Dryer Repair Service" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Dryer Repair &amp; Venting</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Dryer Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
                   <span>Explore Dryer</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </a>
 
-            <!-- 6. Stove & Oven -->
-            <a href="<?php echo $base_url; ?>services/stove-repair" class="google-card group">
+            <!-- 6. Dishwasher -->
+            <a href="<?php echo $base_url; ?>services/dishwasher-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/oven-stove-repair-service.webp" alt="Oven and Stove Repair GTA" width="798" height="448" loading="lazy" decoding="async">
+                  <img src="img/service-card-dishwasher.webp" alt="Dishwasher Diagnostic and Repair" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Oven &amp; Stove Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
-                  <span>Explore Oven &amp; Stove</span>
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Dishwasher Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
+                  <span>Explore Dishwasher</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
@@ -566,12 +621,12 @@ include 'head.php';
             <a href="<?php echo $base_url; ?>services/microwave-repair" class="google-card group">
               <div class="google-card-stage">
                 <div class="google-img-box">
-                  <img src="img/microwave-repair-service.webp" alt="Microwave Oven Repair Toronto" width="1536" height="1024" loading="lazy" decoding="async">
+                  <img src="img/service-card-microwave.webp" alt="Microwave Oven Repair Toronto" width="500" height="500" loading="lazy" decoding="async">
                 </div>
               </div>
-              <div class="pt-3.5 text-left">
-                <h3 class="font-heading font-extrabold text-slate-900 text-[17px] group-hover:text-brandOrange transition-colors leading-snug">Microwave Repair</h3>
-                <div class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-2">
+              <div class="pt-3 text-center">
+                <h3 class="font-heading font-extrabold text-slate-900 text-[16px] group-hover:text-brandOrange transition-colors leading-snug">Microwave Repair</h3>
+                <div class="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#1a73e8] group-hover:text-brandOrange transition-colors mt-1.5">
                   <span>Explore Microwave</span>
                   <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                 </div>
@@ -586,14 +641,8 @@ include 'head.php';
           window.slideGoogleCarousel = function(direction) {
             var track = document.getElementById('services-slider-track');
             if (!track) return;
-            var step = 244;
-            if (window.innerWidth >= 1024) {
-              step = (228 + 16) * 2; // ~488px (slide 2 cards on desktop)
-            } else if (window.innerWidth >= 640) {
-              step = (215 + 16);
-            } else {
-              step = (200 + 16);
-            }
+            var firstCard = track.querySelector('.google-card');
+            var step = firstCard ? (firstCard.offsetWidth + 16) : 220;
             track.scrollBy({
               left: direction === 'next' ? step : -step,
               behavior: 'smooth'
@@ -700,58 +749,58 @@ include 'head.php';
         </p>
         <div class="w-20 h-1 bg-brandOrange mx-auto mb-12 rounded-full"></div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 text-center">
 
           <!-- Feature 1: Same-Day Service -->
           <div
-            class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
-            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-4">
+            class="bg-white p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-3 sm:mb-4">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
               </svg>
             </div>
-            <h3 class="font-heading font-bold text-brandDarkBlue text-lg">Same-Day Service</h3>
+            <h3 class="font-heading font-bold text-brandDarkBlue text-sm sm:text-lg leading-snug">Same-Day Service</h3>
           </div>
 
           <!-- Feature 2: Transparent Fixed Pricing -->
           <div
-            class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
+            class="bg-white p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
             <div
-              class="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mb-4">
+              class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mb-3 sm:mb-4">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
                 </path>
               </svg>
             </div>
-            <h3 class="font-heading font-bold text-brandDarkBlue text-lg">Transparent Fixed Pricing</h3>
+            <h3 class="font-heading font-bold text-brandDarkBlue text-sm sm:text-lg leading-snug">Transparent Fixed Pricing</h3>
           </div>
 
           <!-- Feature 3: Licensed and Insured -->
           <div
-            class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
-            <div class="w-12 h-12 rounded-2xl bg-brandBlue/10 text-brandBlue flex items-center justify-center mb-4">
+            class="bg-white p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-brandBlue/10 text-brandBlue flex items-center justify-center mb-3 sm:mb-4">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
                 </path>
               </svg>
             </div>
-            <h3 class="font-heading font-bold text-brandDarkBlue text-lg">Licensed and Insured</h3>
+            <h3 class="font-heading font-bold text-brandDarkBlue text-sm sm:text-lg leading-snug">Licensed and Insured</h3>
           </div>
 
           <!-- Feature 4: Written Warranty -->
           <div
-            class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
-            <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-600 flex items-center justify-center mb-4">
+            class="bg-white p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200 shadow-sm hover-lift flex flex-col items-center text-center">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-purple-500/10 text-purple-600 flex items-center justify-center mb-3 sm:mb-4">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z">
                 </path>
               </svg>
             </div>
-            <h3 class="font-heading font-bold text-brandDarkBlue text-lg">Written Warranty</h3>
+            <h3 class="font-heading font-bold text-brandDarkBlue text-sm sm:text-lg leading-snug">Written Warranty</h3>
           </div>
 
         </div>

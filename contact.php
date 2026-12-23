@@ -146,7 +146,8 @@ include 'header.php';
             </div>
             <div>
               <span class="text-xs uppercase tracking-wider text-slate-400 font-bold block">Phone Dispatch</span>
-              <a href="tel:9057178905" class="gtm-web-call text-xl font-bold text-primary hover:text-accent transition-colors">905-717-8905</a>
+              <a href="tel:9057178905" class="gtm-web-call text-xl font-bold text-primary hover:text-accent transition-colors block">905-717-8905</a>
+              <a href="tel:4374228905" class="gtm-web-call text-lg font-bold text-primary hover:text-accent transition-colors block mt-0.5">437-422-8905</a>
               <span class="text-xs text-slate-500 block mt-1">Monday – Sunday: 8:00 AM – 8:00 PM</span>
             </div>
           </div>
@@ -226,7 +227,8 @@ include 'header.php';
                   <svg class="w-5 h-5 text-brandOrange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
                   <div>
                     <strong class="text-white block">Dispatch Phone:</strong>
-                    <a href="tel:9057178905" class="gtm-web-call text-brandOrange font-bold text-base hover:underline">905-717-8905</a>
+                    <a href="tel:9057178905" class="gtm-web-call text-brandOrange font-bold text-base hover:underline block">905-717-8905</a>
+                    <a href="tel:4374228905" class="gtm-web-call text-brandOrange font-bold text-base hover:underline block mt-0.5">437-422-8905</a>
                   </div>
                 </div>
 

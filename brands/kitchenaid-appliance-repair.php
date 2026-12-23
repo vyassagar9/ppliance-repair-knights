@@ -263,7 +263,7 @@ include __DIR__ . '/../head.php';
     <!-- ========================================================================= -->
     <!-- 1. HERO SECTION: Light, Modern & Minimalist Split Layout                  -->
     <!-- ========================================================================= -->
-    <section class="bg-gradient-to-b from-slate-50 via-white to-slate-50 border-b border-slate-200/80 py-6 sm:py-8 lg:py-10 relative overflow-hidden">
+    <section class="border-b border-slate-200/80 py-6 sm:py-8 lg:py-10 relative overflow-hidden" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
