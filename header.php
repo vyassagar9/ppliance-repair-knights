@@ -156,7 +156,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
 
       <!-- Mobile Menu Toggle Button -->
-      <button id="mobile-menu-btn" class="lg:hidden text-slate-700 hover:text-brandOrange p-2 focus:outline-none" aria-label="Toggle Mobile Menu">
+      <button type="button" id="mobile-menu-btn" class="lg:hidden text-slate-700 hover:text-brandOrange p-2 focus:outline-none" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>

@@ -45,7 +45,6 @@ $robots_meta = isset($robots_meta) ? $robots_meta : 'index, follow, max-image-pr
   <!-- 1. Technical Meta Tags -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="format-detection" content="telephone=no">
   <meta name="theme-color" content="#0F4C81">
 
@@ -57,7 +56,6 @@ $robots_meta = isset($robots_meta) ? $robots_meta : 'index, follow, max-image-pr
   <meta name="keywords" content="<?php echo htmlspecialchars($page_keywords); ?>">
   <?php endif; ?>
   <meta name="robots" content="<?php echo htmlspecialchars($robots_meta); ?>">
-  <meta name="language" content="English">
   <meta name="author" content="Appliance Repair Knights">
   <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>">
 
@@ -102,6 +100,7 @@ $robots_meta = isset($robots_meta) ? $robots_meta : 'index, follow, max-image-pr
   <style>
     @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('<?php echo $base_url; ?>fonts/inter-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
     @font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url('<?php echo $base_url; ?>fonts/montserrat-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,::before,::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important}}
   </style>
 
   <!-- Production Local Compiled Tailwind CSS (Fastest Load Speed & Cache-Busted) -->

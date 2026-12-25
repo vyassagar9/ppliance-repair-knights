@@ -23,24 +23,24 @@ $currentAppliance = isset($defaultAppliance) ? $defaultAppliance : '';
     
     <div>
       <label for="quote-name" class="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name *</label>
-      <input type="text" id="quote-name" name="name" required placeholder="John Doe" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+      <input type="text" id="quote-name" name="name" required autocomplete="name" placeholder="John Doe" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
       <div>
         <label for="quote-phone" class="block text-xs font-bold text-slate-700 uppercase mb-1">Phone Number *</label>
-        <input type="tel" id="quote-phone" name="phone" required placeholder="(905) 717-8905" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+        <input type="tel" id="quote-phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="(905) 717-8905" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
       </div>
       <div>
         <label for="quote-email" class="block text-xs font-bold text-slate-700 uppercase mb-1">Email Address <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-        <input type="email" id="quote-email" name="email" placeholder="john@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+        <input type="email" id="quote-email" name="email" autocomplete="email" placeholder="john@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
       </div>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
       <div>
         <label for="quote-city" class="block text-xs font-bold text-slate-700 uppercase mb-1">Your City / Area <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-        <select id="quote-city" name="city" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all bg-white">
+        <select id="quote-city" name="city" autocomplete="address-level2" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all bg-white">
           <option value="Toronto" selected>Toronto</option>
           <option value="Mississauga">Mississauga</option>
           <option value="Brampton">Brampton</option>
@@ -63,6 +63,8 @@ $currentAppliance = isset($defaultAppliance) ? $defaultAppliance : '';
         </select>
       </div>
     </div>
+
+    <div class="quote-error-msg hidden rounded-lg border bg-red-50 px-3 py-2 text-xs font-semibold" style="border-color: #fca5a5; color: #b91c1c;" role="alert" aria-live="polite"></div>
 
     <button type="submit" class="quote-btn-submit gtm-web-btn-submit w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold py-3.5 px-6 rounded-xl text-sm sm:text-base shadow-lg transition-all flex items-center justify-center gap-2 uppercase tracking-wider cursor-pointer mt-2">
       <span>Book Same-Day Repair</span>
@@ -102,8 +104,22 @@ window.handleSiteQuoteFormSubmit = async function(formEl) {
   const appliance = (applianceEl && applianceEl.value) ? applianceEl.value : 'Refrigerator';
   const submitBtn = (formEl && formEl.querySelector) ? formEl.querySelector('.quote-btn-submit') : document.querySelector('.quote-btn-submit');
 
+  const errorBox = (formEl && formEl.querySelector) ? formEl.querySelector('.quote-error-msg') : document.querySelector('.quote-error-msg');
+  const showError = function(msg) {
+    if (errorBox) {
+      errorBox.textContent = msg;
+      errorBox.classList.remove('hidden');
+    } else {
+      alert(msg);
+    }
+  };
+  if (errorBox) {
+    errorBox.textContent = '';
+    errorBox.classList.add('hidden');
+  }
+
   if (!name || !phone) {
-    alert('Please enter your Name and Phone Number.');
+    showError('Please enter your Name and Phone Number.');
     return;
   }
 
@@ -158,7 +174,7 @@ window.handleSiteQuoteFormSubmit = async function(formEl) {
       const successView = container.querySelector('#quote-success-msg');
       if (successView) successView.classList.remove('hidden');
     } else {
-      alert('Error sending request: ' + (resData.message || 'Server error. Please call 905-717-8905.'));
+      showError('Error sending request: ' + (resData.message || 'Server error. Please call 905-717-8905.'));
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.innerHTML = '<span>Book Same-Day Repair</span>';
@@ -166,7 +182,7 @@ window.handleSiteQuoteFormSubmit = async function(formEl) {
     }
   } catch (err) {
     console.error('Submission error:', err);
-    alert('Network error: Could not reach server. Please check your internet or call 905-717-8905.');
+    showError('Network error: Could not reach server. Please check your internet or call 905-717-8905.');
     if (submitBtn) {
       submitBtn.disabled = false;
       submitBtn.innerHTML = '<span>Book Same-Day Repair</span>';

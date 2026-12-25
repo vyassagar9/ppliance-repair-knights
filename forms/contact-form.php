@@ -22,17 +22,17 @@
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
       <div>
         <label for="contact-name" class="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name *</label>
-        <input type="text" id="contact-name" name="name" required placeholder="John Doe" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+        <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="John Doe" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
       </div>
       <div>
         <label for="contact-phone" class="block text-xs font-bold text-slate-700 uppercase mb-1">Phone Number *</label>
-        <input type="tel" id="contact-phone" name="phone" required placeholder="(905) 717-8905" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+        <input type="tel" id="contact-phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="(905) 717-8905" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
       </div>
     </div>
 
     <div>
       <label for="contact-email" class="block text-xs font-bold text-slate-700 uppercase mb-1">Email Address *</label>
-      <input type="email" id="contact-email" name="email" required placeholder="john@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
+      <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="john@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-slate-800 text-sm focus:ring-2 focus:ring-brandBlue outline-none transition-all">
     </div>
 
     <div>

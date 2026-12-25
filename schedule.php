@@ -130,21 +130,21 @@ include 'header.php';
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label for="fname" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">First name *</label>
-                <input type="text" id="fname" required class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+                <input type="text" id="fname" required autocomplete="given-name" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
               </div>
               <div>
                 <label for="lname" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">Last name <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-                <input type="text" id="lname" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+                <input type="text" id="lname" autocomplete="family-name" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
               </div>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label for="phone" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">Phone number *</label>
-                <input type="tel" id="phone" required placeholder="e.g. 905-123-4567" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+                <input type="tel" id="phone" required autocomplete="tel" inputmode="tel" placeholder="e.g. 905-123-4567" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
               </div>
               <div>
                 <label for="email" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">Email address <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-                <input type="email" id="email" placeholder="e.g. john@example.com" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+                <input type="email" id="email" autocomplete="email" placeholder="e.g. john@example.com" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
               </div>
             </div>
           </div>
@@ -154,12 +154,12 @@ include 'header.php';
             <h3 class="font-heading font-bold text-sm text-primary uppercase tracking-wider border-b border-bordercolor pb-2">2. Service Location <span class="text-slate-400 font-normal lowercase text-xs">(optional)</span></h3>
             <div>
               <label for="street" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">Street address <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-              <input type="text" id="street" placeholder="e.g. 123 King Street West" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+              <input type="text" id="street" autocomplete="street-address" placeholder="e.g. 123 King Street West" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div>
                 <label for="city" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">City <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-                <select id="city" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm text-secondary bg-white transition-all-300">
+                <select id="city" autocomplete="address-level2" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm text-secondary bg-white transition-all-300">
                   <option value="" selected>Select city (optional)</option>
                   <option value="Toronto">Toronto</option>
                   <option value="Mississauga">Mississauga</option>
@@ -180,7 +180,7 @@ include 'header.php';
               </div>
               <div>
                 <label for="postal" class="block text-xs font-bold text-primary uppercase tracking-wide mb-1">Postal code <span class="text-slate-400 font-normal lowercase">(optional)</span></label>
-                <input type="text" id="postal" placeholder="e.g. M5V 1A1" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
+                <input type="text" id="postal" autocomplete="postal-code" placeholder="e.g. M5V 1A1" class="w-full px-4 py-2.5 border border-bordercolor rounded-lg focus:outline-none focus:border-accent text-sm transition-all-300">
               </div>
             </div>
           </div>

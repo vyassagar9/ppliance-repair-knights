@@ -289,7 +289,8 @@ $base_url = isset($base_url) ? $base_url : '';
     const mobileMenu = document.getElementById('mobile-menu');
     if (mobileBtn && mobileMenu) {
       mobileBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
       });
     }
 
