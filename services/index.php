@@ -350,60 +350,63 @@ require_once __DIR__ . '/../head.php';
   </nav>
 
   <!-- HERO SECTION -->
-  <section class="bg-primary text-white py-12 md:py-16 overflow-hidden relative">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-      <div class="inline-flex items-center gap-2 bg-brandOrange/20 border border-brandOrange/40 text-accent text-xs md:text-sm font-bold uppercase tracking-widest px-3.5 py-1 rounded-full mb-4">
-        <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
-        CERTIFIED RESIDENTIAL &amp; COMMERCIAL APPLIANCE REPAIR
+  <section class="border-b border-slate-200/80 py-12 md:py-16 overflow-hidden relative" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+    <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+      <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit mx-auto mb-5">
+        <span class="relative flex h-2 w-2 flex-shrink-0">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+        </span>
+        <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Certified Service &bull; <span class="text-brandOrange">Residential &amp; Commercial Repair</span></span>
       </div>
 
-      <h1 class="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-        Appliance Repair Services in the Greater Toronto Area
+      <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900 max-w-4xl mx-auto">
+        <span class="text-brandBlue">Appliance Repair Services</span> in the Greater Toronto Area
       </h1>
 
-      <p class="text-slate-300 text-base md:text-lg max-w-3xl mx-auto mt-4 leading-relaxed">
-        Prompt, reliable diagnostics and factory-grade repairs for all major household and commercial appliances. Backed by our <strong class="text-white font-semibold">written parts and labour warranty</strong>, with our <strong class="text-white font-semibold">diagnostic service fee completely waived</strong> when you proceed with the repair.
+      <p class="text-[14px] sm:text-base text-slate-700 max-w-3xl mx-auto mt-4 leading-relaxed font-normal">
+        Prompt, reliable diagnostics and factory-grade repairs for all major household and commercial appliances. Backed by our <strong class="text-slate-900 font-semibold">written parts and labour warranty</strong>, with our <strong class="text-slate-900 font-semibold">diagnostic service fee completely waived</strong> when you proceed with the repair.
       </p>
 
       <!-- Trust Badges Strip -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto mt-8 text-left">
-        <div class="bg-slate-900/60 border border-slate-700/60 rounded-xl p-3.5 flex items-center gap-3">
-          <div class="w-10 h-10 rounded-lg bg-brandOrange/20 text-brandOrange flex items-center justify-center flex-shrink-0">
+        <div class="bg-white border border-slate-200/90 shadow-xs rounded-xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-orange-50 text-brandOrange flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
           </div>
           <div>
-            <div class="text-xs font-bold text-white uppercase tracking-wider">Prompt Dispatch</div>
-            <div class="text-xs text-slate-300">Same-Day Availability</div>
+            <div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Prompt Dispatch</div>
+            <div class="text-xs text-slate-600">Same-Day Availability</div>
           </div>
         </div>
 
-        <div class="bg-slate-900/60 border border-slate-700/60 rounded-xl p-3.5 flex items-center gap-3">
-          <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+        <div class="bg-white border border-slate-200/90 shadow-xs rounded-xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
           </div>
           <div>
-            <div class="text-xs font-bold text-white uppercase tracking-wider">Written Warranty</div>
-            <div class="text-xs text-slate-300">Parts &amp; Labour Guarantee</div>
+            <div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Written Warranty</div>
+            <div class="text-xs text-slate-600">Parts &amp; Labour Guarantee</div>
           </div>
         </div>
 
-        <div class="bg-slate-900/60 border border-slate-700/60 rounded-xl p-3.5 flex items-center gap-3">
-          <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center flex-shrink-0">
+        <div class="bg-white border border-slate-200/90 shadow-xs rounded-xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-blue-50 text-brandBlue flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
           </div>
           <div>
-            <div class="text-xs font-bold text-white uppercase tracking-wider">Fee Waived</div>
-            <div class="text-xs text-slate-300">When Repair Proceeds</div>
+            <div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Fee Waived</div>
+            <div class="text-xs text-slate-600">When Repair Proceeds</div>
           </div>
         </div>
 
-        <div class="bg-slate-900/60 border border-slate-700/60 rounded-xl p-3.5 flex items-center gap-3">
-          <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0">
+        <div class="bg-white border border-slate-200/90 shadow-xs rounded-xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-500 flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
           </div>
           <div>
-            <div class="text-xs font-bold text-white uppercase tracking-wider">5.0 Star Rating</div>
-            <div class="text-xs text-slate-300">Google Verified Reviews</div>
+            <div class="text-xs font-bold text-slate-900 uppercase tracking-wider">5.0 Star Rating</div>
+            <div class="text-xs text-slate-600">Google Verified Reviews</div>
           </div>
         </div>
       </div>
@@ -414,7 +417,7 @@ require_once __DIR__ . '/../head.php';
           <svg class="w-4 h-4 pointer-events-none" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
           <span>CALL FOR IMMEDIATE SERVICE: 905-717-8905</span>
         </a>
-        <a href="<?php echo $base_url; ?>schedule" class="bg-white/10 hover:bg-white/20 text-white font-bold text-sm px-6 py-3.5 rounded-xl border border-white/20 transition-all flex items-center gap-2">
+        <a href="<?php echo $base_url; ?>schedule" class="bg-white hover:bg-slate-50 text-slate-800 shadow-2xs font-bold text-sm px-6 py-3.5 rounded-xl border border-slate-300 transition-all flex items-center gap-2">
           <span>SCHEDULE DIAGNOSTICS ONLINE</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
         </a>

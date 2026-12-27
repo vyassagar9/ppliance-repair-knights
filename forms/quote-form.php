@@ -47,7 +47,8 @@ $currentAppliance = isset($defaultAppliance) ? $defaultAppliance : '';
           <option value="Hamilton">Hamilton</option>
           <option value="Kitchener">Kitchener-Waterloo</option>
           <option value="Oshawa">Oshawa / Durham</option>
-          <option value="Burlington">Burlington & Oakville</option>
+          <option value="Burlington">Burlington &amp; Oakville</option>
+          <option value="Other">Other</option>
         </select>
       </div>
       <div>
@@ -60,6 +61,7 @@ $currentAppliance = isset($defaultAppliance) ? $defaultAppliance : '';
           <option value="Oven & Stove" <?php echo ($currentAppliance === 'Oven & Stove') ? 'selected' : ''; ?>>Oven / Stove / Range</option>
           <option value="Microwave" <?php echo ($currentAppliance === 'Microwave') ? 'selected' : ''; ?>>Microwave</option>
           <option value="Coffee Machine" <?php echo ($currentAppliance === 'Coffee Machine') ? 'selected' : ''; ?>>Coffee Machine (Home / Office)</option>
+          <option value="Other" <?php echo ($currentAppliance === 'Other') ? 'selected' : ''; ?>>Other</option>
         </select>
       </div>
     </div>

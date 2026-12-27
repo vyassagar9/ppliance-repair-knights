@@ -206,59 +206,62 @@ include __DIR__ . '/../head.php';
   <main class="flex-grow">
     
     <!-- SERVICE HERO -->
-    <section class="bg-primary text-white py-12 md:py-16 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 border border-accent/40 text-accent text-xs md:text-sm font-bold uppercase tracking-wider">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2a2 2 0 00-2 2v8a2 2 0 002 2h7.09c.39 1.14 1.48 2 2.91 2 1.66 0 3-1.34 3-3V4a2 2 0 00-2-2H4zm10 2h1a1 1 0 011 1v6a1 1 0 01-1 1h-1V4z"/></svg>
-            <span>Residential &amp; Commercial Coffee Solutions</span>
+    <section class="border-b border-slate-200/80 py-10 md:py-14 overflow-hidden relative" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit">
+            <span class="relative flex h-2 w-2 flex-shrink-0">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+            </span>
+            <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Same-Day Dispatch &bull; <span class="text-brandOrange">Residential &amp; Commercial Coffee</span></span>
           </div>
 
-          <h1 class="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white tracking-tight leading-tight">
-            Coffee Machine Repair, <br><span class="text-accent">Servicing &amp; Maintenance</span>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900">
+            <span class="text-brandBlue">Coffee Machine Repair,</span> <br>Servicing &amp; Maintenance
           </h1>
 
-          <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
+          <p class="text-[14px] sm:text-base text-slate-700 max-w-xl leading-relaxed font-normal">
             Professional on-site diagnostics, urgent breakdown repairs, and preventative maintenance across the Greater Toronto Area. From luxury built-in kitchen coffee systems to high-volume office breakroom espresso brewers, we keep your coffee flowing flawlessly.
           </p>
 
           <!-- Dual Target Indicator Pills -->
           <div class="flex flex-wrap gap-2 pt-1">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 text-xs font-semibold text-white border border-white/10">
-              <svg class="w-3.5 h-3.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-xs font-semibold text-slate-800 border border-slate-200 shadow-2xs">
+              <svg class="w-3.5 h-3.5 text-brandOrange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
               Home Built-In &amp; Countertop Espresso
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 text-xs font-semibold text-white border border-white/10">
-              <svg class="w-3.5 h-3.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-xs font-semibold text-slate-800 border border-slate-200 shadow-2xs">
+              <svg class="w-3.5 h-3.5 text-brandOrange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
               Office Breakroom &amp; Commercial Systems
             </span>
           </div>
 
-          <div class="space-y-3 pt-2">
-            <div class="flex items-center gap-2.5 text-slate-200 text-sm">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+          <div class="space-y-2.5 pt-1 text-sm sm:text-base">
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
               <span>Repairs for Gaggia, Mastrena, Bunn, Breville, De'Longhi, Bravilor, Saeco &amp; more</span>
             </div>
-            <div class="flex items-center gap-2.5 text-slate-200 text-sm">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
               <span>Same-day breakdown fixes, deep descaling, and scheduled maintenance</span>
             </div>
-            <div class="flex items-center gap-2.5 text-slate-200 text-sm">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
               <span>Service call fee completely waived when you proceed with repair</span>
             </div>
-            <div class="flex items-center gap-2.5 text-slate-200 text-sm">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
               <span>Comprehensive written warranty on parts and labour</span>
             </div>
           </div>
 
-          <div class="flex flex-col sm:flex-row gap-4 pt-4">
-            <a href="tel:9057178905" class="gtm-web-call bg-accent hover:bg-accent-hover text-white font-bold px-8 py-4 rounded-xl transition-all text-center flex items-center justify-center gap-2 shadow-lg cursor-pointer">
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="tel:9057178905" class="gtm-web-call bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-8 py-4 rounded-xl transition-all text-center flex items-center justify-center gap-2 shadow-md cursor-pointer">
               <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
               Call 905-717-8905
             </a>
-            <a href="#machine-types" class="bg-white/10 hover:bg-white/20 text-white font-bold px-6 py-4 rounded-xl transition-all text-center flex items-center justify-center border border-white/20 text-sm">
+            <a href="#machine-types" class="bg-white hover:bg-slate-50 text-slate-800 shadow-2xs font-bold px-6 py-4 rounded-xl transition-all text-center flex items-center justify-center border border-slate-300 text-sm">
               Explore Machine Types &darr;
             </a>
           </div>

@@ -180,28 +180,34 @@ include __DIR__ . '/../head.php';
   <main class="flex-grow">
     
     <!-- SERVICE HERO -->
-    <section class="bg-primary text-white py-12 md:py-16 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7 space-y-6">
-          <span class="text-accent text-sm md:text-base font-bold uppercase tracking-widest block">Dryer Specialists</span>
-          <h1 class="text-3xl md:text-5xl font-heading font-bold text-white tracking-tight leading-tight">
-            Expert Dryer Repair <br><span class="text-accent">& Vent Cleaning Services</span>
+    <section class="border-b border-slate-200/80 py-10 md:py-14 overflow-hidden relative" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit">
+            <span class="relative flex h-2 w-2 flex-shrink-0">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+            </span>
+            <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Same-Day Dispatch &bull; <span class="text-brandOrange">Dryer Specialists</span></span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900">
+            Expert <span class="text-brandBlue">Dryer Repair</span> <br>&amp; Vent Cleaning Services
           </h1>
-          <p class="text-slate-300 text-base md:text-lg max-w-xl leading-relaxed">
+          <p class="text-[14px] sm:text-base text-slate-700 max-w-xl leading-relaxed font-normal">
             Is your clothes dryer spinning but blowing cold air, making grinding sounds, or running excessively hot? We repair electric, condenser, and heat-pump dryers and clear blocked exhausts for fire safety.
           </p>
-          <div class="space-y-3">
-            <div class="flex items-center gap-2.5 text-slate-200">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+          <div class="space-y-2.5 text-sm sm:text-base">
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
               <span>Common heating coils, thermal fuses, and roller belts stocked</span>
             </div>
-            <div class="flex items-center gap-2.5 text-slate-200">
-              <svg class="w-4 h-4 text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-              <span>Repair with written warranty on labour & parts</span>
+            <div class="flex items-center gap-2.5 text-slate-700 font-medium">
+              <svg class="w-4 h-4 text-brandOrange flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+              <span>Repair with written warranty on labour &amp; parts</span>
             </div>
           </div>
-          <div class="flex pt-4">
-            <a href="tel:9057178905" class="gtm-web-call bg-accent hover:bg-accent-hover text-white font-bold px-8 py-4 rounded-lg transition-all-300 text-center flex items-center justify-center gap-2 cursor-pointer shadow-md">
+          <div class="flex pt-2">
+            <a href="tel:9057178905" class="gtm-web-call bg-brandOrange hover:bg-brandOrangeHover text-white font-extrabold px-8 py-4 rounded-xl transition-all text-center flex items-center justify-center gap-2 cursor-pointer shadow-md">
               <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
               Call 905-717-8905
             </a>

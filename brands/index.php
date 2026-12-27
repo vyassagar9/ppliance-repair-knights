@@ -104,15 +104,19 @@ include __DIR__ . '/../head.php';
   <main class="flex-grow">
     
     <!-- MASTER BRANDS HERO -->
-    <section class="bg-primary text-white py-12 md:py-16">
-      <div class="max-w-5xl mx-auto px-4 text-center space-y-6">
-        <span class="inline-block bg-blue-900/60 border border-blue-400/30 px-3.5 py-1.5 rounded-full text-xs font-bold text-blue-200">
-          Certified Multi-Brand Specialists
-        </span>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight">
-          Major Appliance Brands We Repair in the <span class="text-brandOrange">Greater Toronto Area</span>
+    <section class="border-b border-slate-200/80 py-12 md:py-16 relative overflow-hidden" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+      <div class="max-w-5xl mx-auto px-4 text-center space-y-5 relative z-10">
+        <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit mx-auto">
+          <span class="relative flex h-2 w-2 flex-shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+          </span>
+          <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Same-Day Dispatch &bull; <span class="text-brandOrange">Certified Multi-Brand Specialists</span></span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900">
+          Major Appliance Brands We Repair in the <span class="text-brandBlue">Greater Toronto Area</span>
         </h1>
-        <p class="text-slate-300 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
+        <p class="text-[14px] sm:text-base text-slate-700 max-w-3xl mx-auto leading-relaxed font-normal">
           Looking for reliable appliance repair near you? We provide fast, dependable same-day diagnostics and repairs for Samsung, LG, Whirlpool, Bosch, GE, KitchenAid, and all leading North American and European appliance brands.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
@@ -120,7 +124,7 @@ include __DIR__ . '/../head.php';
             <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
             <span>Call 905-717-8905</span>
           </a>
-          <a href="#brands-list" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-7 py-4 rounded-xl transition-all text-sm">
+          <a href="#brands-list" class="w-full sm:w-auto bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 shadow-2xs font-bold px-7 py-4 rounded-xl transition-all text-sm">
             Explore Brands &rarr;
           </a>
         </div>

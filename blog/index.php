@@ -123,38 +123,41 @@ require_once __DIR__ . '/../head.php';
     </div>
   </nav>
 
-  <!-- UNIFIED HERO SECTION (Exact dark navy style matching Services & Locations) -->
-  <section class="bg-primary text-white py-12 md:py-16 overflow-hidden relative">
+  <!-- UNIFIED HERO SECTION (Light diagonal style matching Locations, Brands & About) -->
+  <section class="border-b border-slate-200/80 py-12 md:py-16 overflow-hidden relative" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
     <div class="max-w-7xl mx-auto px-4 text-center">
-      <div class="inline-flex items-center gap-2 bg-brandOrange/20 border border-brandOrange/40 text-accent text-xs md:text-sm font-bold uppercase tracking-widest px-3.5 py-1 rounded-full mb-4">
-        <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
-        APPLIANCE REPAIR KNOWLEDGE BASE
+      <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit mx-auto mb-5">
+        <span class="relative flex h-2 w-2 flex-shrink-0">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+        </span>
+        <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Expert Guides &bull; <span class="text-brandOrange">Knowledge Base</span></span>
       </div>
-      <h1 class="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight max-w-3xl mx-auto">
-        Appliance Repair Guides &amp; Homeowner Tips
+      <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900 max-w-3xl mx-auto">
+        <span class="text-brandBlue">Appliance Repair Guides</span> &amp; Homeowner Tips
       </h1>
-      <p class="text-slate-300 text-base md:text-lg max-w-2xl mx-auto mt-4 leading-relaxed">
+      <p class="text-[14px] sm:text-base text-slate-700 max-w-2xl mx-auto mt-4 leading-relaxed font-normal">
         Expert troubleshooting advice, repair vs. replace breakdowns, and transparent guidance directly from certified GTA service technicians.
       </p>
 
-      <!-- Category Filter Pills (High-contrast on dark navy) -->
+      <!-- Category Filter Pills (High-contrast on light hero) -->
       <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mt-8">
-        <a href="?category=all" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'all') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=all" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'all') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           All Guides (<?php echo count($all_posts); ?>)
         </a>
-        <a href="?category=tips" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'tips') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=tips" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'tips') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           Repair Tips
         </a>
-        <a href="?category=fridge" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'fridge') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=fridge" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'fridge') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           Refrigerator
         </a>
-        <a href="?category=washer" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'washer' || $selected_cat === 'dryer') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=washer" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'washer' || $selected_cat === 'dryer') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           Washer &amp; Dryer
         </a>
-        <a href="?category=dishwasher" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'dishwasher') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=dishwasher" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'dishwasher') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           Dishwasher
         </a>
-        <a href="?category=stove" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'stove') ? 'bg-accent text-white shadow-lg' : 'bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700'; ?>">
+        <a href="?category=stove" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all <?php echo ($selected_cat === 'stove') ? 'bg-accent text-white shadow-lg' : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 shadow-2xs'; ?>">
           Oven &amp; Stove
         </a>
       </div>

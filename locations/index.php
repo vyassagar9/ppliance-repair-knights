@@ -244,42 +244,42 @@ require_once __DIR__ . '/../head.php';
     </div>
   </nav>
 
-  <!-- UNIFIED HERO SECTION (Exact Dark Navy Brand Design Tokens) -->
-  <section class="bg-primary text-white py-12 md:py-16 overflow-hidden relative">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-      <div
-        class="inline-flex items-center gap-2 bg-brandOrange/20 border border-brandOrange/40 text-accent text-xs md:text-sm font-bold uppercase tracking-widest px-3.5 py-1 rounded-full mb-4">
-        <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
-        20 COMMUNITIES ACROSS TORONTO, THE GTA &amp; SOUTHERN ONTARIO
+  <!-- UNIFIED HERO SECTION (Light diagonal style matching Locations, Brands, About, Blog & Contact) -->
+  <section class="border-b border-slate-200/80 py-12 md:py-16 overflow-hidden relative" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+    <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+      <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit mx-auto mb-5">
+        <span class="relative flex h-2 w-2 flex-shrink-0">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+        </span>
+        <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">20 Communities &bull; <span style="color: #C2410C;">Toronto, GTA &amp; Southern Ontario</span></span>
       </div>
 
-      <h1
-        class="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-        Appliance Repair Service Areas Across the GTA
+      <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900 max-w-4xl mx-auto" style="text-wrap: balance;">
+        <span class="text-brandBlue">Appliance Repair</span> Service Areas Across the GTA
       </h1>
 
-      <p class="text-slate-300 text-base md:text-lg max-w-3xl mx-auto mt-4 leading-relaxed">
-        Looking for reliable appliance repair near you? We provide fast, dependable same-day diagnostics for refrigerators, washers, dryers, dishwashers, and stoves across 20 Southern Ontario communities. Select your municipality below to view local service coverage, and learn how our <strong
-          class="text-white font-semibold">service call fee is waived with repair</strong>.
+      <p class="text-[15px] sm:text-base text-slate-800 max-w-2xl mx-auto mt-4 leading-relaxed font-normal" style="text-wrap: balance;">
+        Same-day diagnostics and repairs across 20 Southern Ontario communities. Pick your city below to view local coverage &mdash; your <strong class="text-slate-900 font-semibold">service call fee is waived with repair</strong>.
       </p>
 
       <!-- Trust Badges Strip -->
       <div
-        class="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 pt-8 border-t border-slate-800/80 text-xs font-semibold text-slate-300">
+        class="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 pt-8 border-t border-slate-200/80 text-xs font-semibold text-slate-700">
         <div class="flex items-center justify-center gap-2">
-          <span class="text-accent">✓</span>
+          <span class="text-brandOrange">✓</span>
           <span>Service Fee Waived w/ Repair</span>
         </div>
         <div class="flex items-center justify-center gap-2">
-          <span class="text-accent">✓</span>
+          <span class="text-brandOrange">✓</span>
           <span>Same-Day Priority Dispatch</span>
         </div>
         <div class="flex items-center justify-center gap-2">
-          <span class="text-accent">✓</span>
+          <span class="text-brandOrange">✓</span>
           <span>Parts &amp; Labour Warranty</span>
         </div>
         <div class="flex items-center justify-center gap-2">
-          <span class="text-accent">✓</span>
+          <span class="text-brandOrange">✓</span>
           <span>5.0★ Google Rated (GTA)</span>
         </div>
       </div>

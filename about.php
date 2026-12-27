@@ -105,13 +105,19 @@ include 'header.php';
   <main class="flex-grow">
     
     <!-- HERO SECTION -->
-    <section class="bg-primary text-white py-16 md:py-24 relative overflow-hidden">
-      <div class="max-w-4xl mx-auto px-4 text-center space-y-6 relative z-10">
-        <span class="text-accent text-sm font-bold uppercase tracking-widest block">Our Company</span>
-        <h1 class="text-3xl md:text-5xl font-heading font-bold text-white tracking-tight">
-          About Appliance Repair Knights
+    <section class="border-b border-slate-200/80 py-16 md:py-24 relative overflow-hidden" style="background: linear-gradient(122deg, #ffffff 0%, #ffffff 34%, #f1f5fa 34%, #f1f5fa 100%);">
+      <div class="max-w-4xl mx-auto px-4 text-center space-y-5 relative z-10">
+        <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-50 via-amber-50/60 to-orange-50 border border-brandOrange/25 shadow-2xs w-fit mx-auto">
+          <span class="relative flex h-2 w-2 flex-shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandOrange opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-brandOrange"></span>
+          </span>
+          <span class="text-xs font-black tracking-wider uppercase text-brandDarkBlue">Trusted Local Technicians &bull; <span class="text-brandOrange">Our Company</span></span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.18] text-slate-900">
+          About <span class="text-brandBlue">Appliance Repair Knights</span>
         </h1>
-        <p class="text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+        <p class="text-[14px] sm:text-base text-slate-700 max-w-2xl mx-auto leading-relaxed font-normal">
           We are dedicated to providing same-day appliance repair services across the Greater Toronto Area, Hamilton, Oshawa, and Kitchener-Waterloo.
         </p>
       </div>

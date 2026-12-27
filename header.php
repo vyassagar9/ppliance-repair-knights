@@ -22,6 +22,145 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </aside>
 
 <!-- MAIN NAVIGATION HEADER -->
+<style>
+  .mobile-subheader-cta {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  @media (min-width: 768px) {
+    .mobile-subheader-cta {
+      display: none;
+    }
+  }
+  .mobile-subheader-book {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    background-color: #0F4C81;
+    color: #ffffff;
+    margin: 0;
+    padding: 0.6rem 0.65rem;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.15s ease;
+    white-space: nowrap;
+  }
+  .mobile-subheader-book:hover {
+    background-color: #0A2E52;
+  }
+  .mobile-subheader-call-wrap {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    background-color: #FF6B00;
+    color: #ffffff;
+    min-width: 0;
+  }
+  .mobile-subheader-call {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    background-color: #FF6B00;
+    color: #ffffff;
+    margin: 0;
+    padding: 0.55rem 0.45rem 0.55rem 0.55rem;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+  .mobile-subheader-call:hover {
+    background-color: #E05E00;
+  }
+  .mobile-subheader-call-toggle {
+    flex: 0 0 auto;
+    width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E05E00;
+    color: #ffffff;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+  }
+  .mobile-subheader-call-toggle:hover {
+    background-color: #C95300;
+  }
+  .mobile-subheader-call-toggle svg {
+    transition: transform 0.2s ease;
+  }
+  .mobile-subheader-call-toggle[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+  }
+  .mobile-phone-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    min-width: 210px;
+    background-color: #E05E00;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.22);
+    z-index: 60;
+  }
+  .mobile-phone-dropdown.hidden {
+    display: none;
+  }
+  .mobile-phone-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.7rem 0.9rem;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+  .mobile-phone-dropdown-item:hover {
+    background-color: #C95300;
+  }
+  @keyframes subtlePhonePulse {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    12% { transform: rotate(-10deg) scale(1.08); }
+    24% { transform: rotate(10deg) scale(1.08); }
+    36% { transform: rotate(-6deg) scale(1.04); }
+    48% { transform: rotate(0deg) scale(1); }
+  }
+  .mobile-subheader-call svg {
+    animation: subtlePhonePulse 2.4s ease-in-out infinite;
+    transform-origin: center;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mobile-subheader-call svg {
+      animation: none;
+    }
+  }
+  .mobile-subheader-call-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.15;
+    color: rgba(255, 255, 255, 0.92);
+  }
+  .mobile-subheader-call-num {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #ffffff;
+    white-space: nowrap;
+  }
+</style>
 <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brandBorder shadow-sm">
   <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
 
@@ -144,7 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Right CTAs -->
     <div class="flex items-center gap-2 sm:gap-3">
       <!-- Phone Call Button CTA -->
-      <a href="tel:9057178905" class="gtm-web-call gtm-web-call-header bg-brandDarkBlue hover:bg-brandNavy text-white font-black px-3 py-1.5 sm:px-5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm transition-all flex items-center gap-1.5 sm:gap-2 shadow-md whitespace-nowrap">
+      <a href="tel:9057178905" class="gtm-web-call gtm-web-call-header hidden md:flex bg-brandDarkBlue hover:bg-brandNavy text-white font-black px-3 py-1.5 sm:px-5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm transition-all items-center gap-1.5 sm:gap-2 shadow-md whitespace-nowrap">
         <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brandOrange pointer-events-none flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
         <span class="hidden sm:inline pointer-events-none">CALL:</span> 
         <span class="pointer-events-none">905-717-8905</span>
@@ -284,4 +423,79 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
     </div>
   </div>
+
+  <!-- Mobile 2-Button Subheader Action Bar (< 768px) -->
+  <div class="mobile-subheader-cta">
+    <a href="<?php echo $base_url; ?>schedule" class="gtm-web-lead-header mobile-subheader-book">
+      <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+      </svg>
+      <span>Book An Appointment</span>
+    </a>
+
+    <div class="mobile-subheader-call-wrap">
+      <a href="tel:9057178905" class="gtm-web-call gtm-web-call-header mobile-subheader-call">
+        <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
+          <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
+        </svg>
+        <span>
+          <span class="mobile-subheader-call-label">Toronto</span>
+          <span class="mobile-subheader-call-num">905-717-8905</span>
+        </span>
+      </a>
+      <button type="button" id="mobile-phone-toggle" class="mobile-subheader-call-toggle" aria-label="Show more phone numbers" aria-expanded="false" aria-controls="mobile-phone-dropdown">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+        </svg>
+      </button>
+
+      <div id="mobile-phone-dropdown" class="mobile-phone-dropdown hidden" role="menu" aria-label="Phone numbers">
+        <a href="tel:9057178905" class="gtm-web-call mobile-phone-dropdown-item" role="menuitem">
+          <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
+            <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
+          </svg>
+          <span>
+            <span class="mobile-subheader-call-label">Toronto</span>
+            <span class="mobile-subheader-call-num">905-717-8905</span>
+          </span>
+        </a>
+        <a href="tel:4374228905" class="gtm-web-call mobile-phone-dropdown-item" role="menuitem">
+          <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
+            <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
+          </svg>
+          <span>
+            <span class="mobile-subheader-call-label">Mississauga</span>
+            <span class="mobile-subheader-call-num">437-422-8905</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
 </header>
+<script>
+  (function () {
+    const toggle = document.getElementById('mobile-phone-toggle');
+    const menu = document.getElementById('mobile-phone-dropdown');
+    if (!toggle || !menu) return;
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      const isHidden = menu.classList.toggle('hidden');
+      toggle.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    });
+    document.addEventListener('click', function (e) {
+      if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !toggle.contains(e.target)) {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>
