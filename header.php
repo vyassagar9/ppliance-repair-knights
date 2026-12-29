@@ -109,7 +109,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     top: 100%;
     right: 0;
     width: 100%;
-    min-width: 210px;
+    min-width: 255px;
+    max-width: 100vw;
     background-color: #E05E00;
     box-shadow: 0 12px 24px rgba(15, 23, 42, 0.22);
     z-index: 60;
@@ -151,6 +152,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     font-weight: 500;
     line-height: 1.15;
     color: rgba(255, 255, 255, 0.92);
+  }
+  .mobile-subheader-call .mobile-subheader-call-label {
+    font-size: 10px;
   }
   .mobile-subheader-call-num {
     display: block;
@@ -434,14 +438,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
 
     <div class="mobile-subheader-call-wrap">
-      <a href="tel:9057178905" class="gtm-web-call gtm-web-call-header mobile-subheader-call">
+      <a href="tel:2899491048" class="gtm-web-call gtm-web-call-header mobile-subheader-call">
         <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
           <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
           <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
         </svg>
         <span>
-          <span class="mobile-subheader-call-label">Toronto</span>
-          <span class="mobile-subheader-call-num">905-717-8905</span>
+          <span class="mobile-subheader-call-label">Toronto &amp; Eastern GTA</span>
+          <span class="mobile-subheader-call-num">289-949-1048</span>
         </span>
       </a>
       <button type="button" id="mobile-phone-toggle" class="mobile-subheader-call-toggle" aria-label="Show more phone numbers" aria-expanded="false" aria-controls="mobile-phone-dropdown">
@@ -451,14 +455,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </button>
 
       <div id="mobile-phone-dropdown" class="mobile-phone-dropdown hidden" role="menu" aria-label="Phone numbers">
-        <a href="tel:9057178905" class="gtm-web-call mobile-phone-dropdown-item" role="menuitem">
+        <a href="tel:2899491048" class="gtm-web-call mobile-phone-dropdown-item" role="menuitem">
           <svg class="w-4 h-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
             <rect x="6.5" y="2.5" width="11" height="19" rx="2"></rect>
             <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
           </svg>
           <span>
-            <span class="mobile-subheader-call-label">Toronto</span>
-            <span class="mobile-subheader-call-num">905-717-8905</span>
+            <span class="mobile-subheader-call-label">Toronto &amp; Eastern GTA</span>
+            <span class="mobile-subheader-call-num">289-949-1048</span>
           </span>
         </a>
         <a href="tel:4374228905" class="gtm-web-call mobile-phone-dropdown-item" role="menuitem">
@@ -467,7 +471,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" stroke-width="2.2"></line>
           </svg>
           <span>
-            <span class="mobile-subheader-call-label">Mississauga</span>
+            <span class="mobile-subheader-call-label">Western GTA &amp; Waterloo Region</span>
             <span class="mobile-subheader-call-num">437-422-8905</span>
           </span>
         </a>
